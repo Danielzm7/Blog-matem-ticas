@@ -142,9 +142,9 @@ R.puntos = function(box, d){
   items = n;
   var pts = d.pts.map(function(p, i){
     var vx = p[0] - cx, vy = p[1] - cy, l = Math.hypot(vx, vy) || 1, ox = p[0] + vx / l * 6.5, oy = p[1] + vy / l * 6.5 + 1.6;
-    return '<g class="pt" data-i="' + i + '" tabindex="0" role="button" aria-label="Punto ' + d.etiquetas[i] + '"><circle r="7" cx="' + p[0] + '" cy="' + p[1] + '" fill="transparent"/><circle class="v" cx="' + p[0] + '" cy="' + p[1] + '" r="3.4"/><text x="' + ox.toFixed(1) + '" y="' + oy.toFixed(1) + '" text-anchor="middle">' + d.etiquetas[i] + '</text></g>';
+    return '<g class="pt" data-i="' + i + '" tabindex="0" role="button" aria-label="Punto ' + d.etiquetas[i] + '"><circle r="5" cx="' + p[0] + '" cy="' + p[1] + '" fill="transparent"/><circle class="v" cx="' + p[0] + '" cy="' + p[1] + '" r="3.4"/><text x="' + ox.toFixed(1) + '" y="' + oy.toFixed(1) + '" text-anchor="middle">' + d.etiquetas[i] + '</text></g>';
   }).join('');
-  box.innerHTML = '<svg class="pts" viewBox="0 0 100 100" role="group" aria-label="Dibujo para unir con puntos"><polygon class="relleno" points="' + d.pts.map(function(p){ return p.join(','); }).join(' ') + '" fill="' + col + '" stroke="none"/><polyline class="tr" points=""/>' + pts + '</svg><p class="msg" id="msg"></p>';
+  box.innerHTML = '<svg class="pts" viewBox="-8 -6 116 112" role="group" aria-label="Dibujo para unir con puntos"><polygon class="relleno" points="' + d.pts.map(function(p){ return p.join(','); }).join(' ') + '" fill="' + col + '" stroke="none"/><polyline class="tr" points=""/>' + pts + '</svg><p class="msg" id="msg"></p>';
   var svg = $('svg.pts', box), tr = $('.tr', svg);
   function marca(){ $$('.pt', svg).forEach(function(g, i){ g.classList.toggle('hecho', i < sig); g.classList.toggle('sig', i === sig); }); }
   marca(); msg('Empieza en el número ' + d.etiquetas[0] + '.');

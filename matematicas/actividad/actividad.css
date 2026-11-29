@@ -211,7 +211,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* ---------- crucinúmeros ---------- */
 .cru{display:grid;gap:22px;justify-items:center}
-.tabc{display:grid;grid-template-columns:repeat(var(--cc),var(--cs));--cs:clamp(24px,calc((100vw - 72px) / var(--cc)),46px);justify-content:center}
+.tabc{display:grid;grid-template-columns:repeat(var(--cc),var(--cs));--cs:clamp(24px,calc((100vw - 72px) / var(--cc)),58px);justify-content:center}
 .tabc .x{width:var(--cs);height:var(--cs)}
 .tabc .k{position:relative;width:var(--cs);height:var(--cs)}
 .tabc .k input{width:100%;height:100%;border:2px solid var(--ink);margin:0;padding:0;border-radius:0;background:#fff;text-align:center;text-transform:uppercase;font:800 calc(var(--cs) * .56) var(--display);color:var(--ink);caret-color:transparent}

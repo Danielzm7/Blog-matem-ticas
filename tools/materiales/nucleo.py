@@ -136,8 +136,8 @@ def curva_corazon(n):
 
 def curva_pez(n):
     # cuerpo (elipse abierta a la derecha) + cola
-    cuerpo = ell(42, 50, 34, 22, 64, 0, 28, 332)
-    cola = [[98, 70], [84, 50], [98, 30]]
+    cuerpo = ell(38, 50, 32, 22, 64, 0, 28, 332)
+    cola = [[92, 70], [80, 50], [92, 30]]
     ctos = cuerpo + cola
     return resample(ctos, n, cerrado=True)
 
