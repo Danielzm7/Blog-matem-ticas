@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Actividad | Semillas de Conocimiento</title>
+<meta name="description" content="Actividades de matemáticas para niños: se resuelven en la página o se descargan en PDF para imprimir.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/matematicas/actividad/actividad.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="atras" id="atras" href="/matematicas/#materiales" aria-label="Volver a la biblioteca de actividades">
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Biblioteca</span>
+    </a>
+    <div class="edad" id="edad" role="group" aria-label="Edad del niño o la niña"></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <noscript><p class="aviso">Para jugar necesitas activar JavaScript. También puedes descargar el PDF desde la biblioteca.</p></noscript>
+  <section class="cab" id="cab"></section>
+  <section class="juego" id="juego" aria-live="polite"></section>
+  <section class="pie" id="pie"></section>
+</main>
+
+<div class="fin" id="fin" role="dialog" aria-modal="true" aria-labelledby="fin-t" hidden></div>
+
+<script src="/matematicas/actividad/catalogo.js"></script>
+<script src="/matematicas/actividad/actividad.js"></script>
+</body>
+</html>

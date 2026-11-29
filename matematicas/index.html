@@ -582,6 +582,42 @@ main{overflow-x:clip}
 .mc .ty{position:absolute;right:12px;top:12px;background:var(--ink);color:#fff;border-radius:8px;padding:5px 9px;font:500 11px/1 var(--mono)}
 .mc .row{display:flex;gap:8px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
 
+
+/* biblioteca de actividades */
+.mlib{margin-top:30px}
+.medad{background:var(--sun);border:2px solid var(--ink);border-radius:28px;padding:18px 20px 22px;box-shadow:0 6px 0 rgba(32,45,74,.14);text-align:center}
+.mq{font:800 clamp(20px,3.4vw,28px)/1.1 var(--display);margin:0 0 14px}
+.mbtns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.mbtns button{all:unset;box-sizing:border-box;cursor:pointer;width:clamp(72px,17vw,112px);padding:10px 6px 12px;background:#fff;border:2px solid var(--ink);border-radius:24px;box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .18s ease,box-shadow .18s ease,background-color .18s}
+.mbtns button:hover{transform:translateY(-3px);box-shadow:0 8px 0 var(--ink)}
+.mbtns button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.mbtns button svg{width:clamp(30px,7vw,46px);height:clamp(30px,7vw,46px)}
+.mbtns button b{font:800 clamp(30px,6.4vw,46px)/1 var(--display)}
+.mbtns button small{font:700 13px/1 var(--body);color:var(--ink-2)}
+.mbtns button[aria-pressed="true"]{background:var(--sun-d);transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+.mrec{margin:18px auto 0;max-width:760px;text-align:center;font:600 17px/1.45 var(--body);color:var(--ink-2)}
+.mrec b{color:var(--ink)}
+.mtipos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.mtipos button{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:8px 14px;font:700 14px/1 var(--body);cursor:pointer;color:var(--ink)}
+.mtipos button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.ml2{display:grid;gap:20px;margin-top:24px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.ac{background:#fff;border:2px solid var(--ink);border-radius:28px;display:flex;flex-direction:column;box-shadow:0 6px 0 rgba(32,45,74,.14);overflow:hidden;transition:transform .3s ease}
+.ac:hover{transform:translateY(-6px)}
+.ac .art{height:140px;background:var(--t);border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:center;gap:6px;position:relative;font:800 38px/1 var(--display);color:var(--ink)}
+.ac .art svg{width:54px;height:54px}
+.ac .art .edtag{position:absolute;right:12px;top:12px;background:var(--ink);color:#fff;border-radius:999px;padding:6px 11px;font:700 12px/1 var(--body)}
+.ac .art .hu{display:inline-grid;place-items:center;width:46px;height:46px;border:2.5px dashed var(--ink);border-radius:12px;background:#fff}
+.ac .art .sq{display:inline-grid;place-items:center;width:46px;height:46px;border:2.5px solid var(--ink);border-radius:12px;background:#fff}
+.ac .bd{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ac h3{font-size:21px}
+.ac p{font-size:14.5px;color:var(--ink-2);line-height:1.45}
+.ac .obj{display:block;font-size:13.5px;border-left:4px solid var(--t);padding-left:10px}
+.ac .row{display:flex;gap:8px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
+.ac .row .btn{flex:1 1 130px;white-space:normal;text-align:center;padding:11px 14px;font-size:15px}
+.ac.otra{opacity:.78}
+.mot{margin-top:34px}
+.mot h3{font:800 22px/1.2 var(--display);margin-bottom:4px}
+
 /* exploración libre */
 .free{display:grid;gap:20px;margin-top:34px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .fr{all:unset;box-sizing:border-box;cursor:pointer;background:var(--t);border:2px solid var(--ink);border-radius:30px;padding:24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 0 rgba(32,45,74,.14);transition:transform .3s ease}
@@ -1131,7 +1167,14 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
   <div class="wrap">
     <div class="sec-h"><span class="eyebrow" style="--c:var(--sky-d)"><i></i>Para imprimir y usar</span>
     <h2 class="h2">Mi rincón de materiales</h2>
-    <p class="lead" style="margin-top:14px">Fichas, guías y tarjetas para seguir jugando en casa o en el aula.</p></div>
+    <p class="lead" style="margin-top:14px">Actividades para resolver aquí mismo o imprimir en PDF. Elige la edad y te mostramos las mejores para ti.</p></div>
+    <div class="mlib">
+      <div class="medad" role="group" aria-label="Edad del niño o la niña"><p class="mq">¿Cuántos años tienes?</p><div class="mbtns" id="mEdad"></div></div>
+      <p class="mrec" id="mRec" aria-live="polite"></p>
+      <div class="mtipos" id="mTipos" role="group" aria-label="Tipo de actividad"></div>
+      <div class="ml2" id="mCards"></div>
+      <div id="mOtras"></div>
+    </div>
     <div class="ml" id="ml"></div>
   </div>
 </section>
@@ -1203,6 +1246,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 <script src="data/datos.js"></script>
 <script src="data/sitio-datos.js"></script>
 <script src="js/reto.js"></script>
+<script src="/matematicas/actividad/catalogo.js"></script>
 <script>
 /* ============ CONFIGURACIÓN: edita solo esta parte ============ */
 const CONFIG = {
@@ -1953,8 +1997,59 @@ function renderMats(){
   $('#ml').innerHTML = DATA.mats.map((m, i) => `<article class="mc" style="--t:${col(m.col)[0]};--c:${col(m.col)[1]}">
     <div class="doc"><span class="ty">${esc(m.tipo)}</span><div class="sheet"><i></i><i></i><i></i><i></i></div></div>
     <div class="bd"><h3>${esc(m.titulo)}</h3><p>${esc(m.desc)}</p><div class="mchips"><span>${esc(m.edad)}</span><span>${esc(catById(m.cat).nombre)}</span></div>
-    <div class="row"><button class="btn sm" type="button" data-prev="${i}">Vista previa</button><button class="btn dark sm" type="button" data-down="${i}">Descargar</button></div></div></article>`).join('') || '<div class="empty">Pronto habrá materiales.</div>';
+    <div class="row"><button class="btn sm" type="button" data-prev="${i}">Vista previa</button><button class="btn dark sm" type="button" data-down="${i}">Descargar</button></div></div></article>`).join('');
+  $('#ml').hidden = !DATA.mats.length;
 }
+/* ============ biblioteca de actividades (interactivas + PDF) ============ */
+const MB = {tipo:'todas'};
+function mbForma(f){ const fill = f.fill || 'none', st = f.stroke ? ` stroke="${f.stroke}" stroke-width="${f.sw||2}" stroke-linejoin="round" stroke-linecap="round"` : '';
+  if (f.t === 'circle') return `<circle cx="${f.cx}" cy="${f.cy}" r="${f.r}" fill="${fill}"${st}/>`;
+  if (f.t === 'rect') return `<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="${f.r||0}" fill="${fill}"${st}/>`;
+  if (f.t === 'line') return `<polyline points="${f.pts.map(p=>p.join(',')).join(' ')}" fill="none"${st}/>`;
+  return `<polygon points="${f.pts.map(p=>p.join(',')).join(' ')}" fill="${fill}"${st}/>`; }
+const mbFig = (formas) => `<svg viewBox="0 0 100 100" aria-hidden="true">${formas.map(mbForma).join('')}</svg>`;
+const MB_EDADES = {3:'manzana', 4:'globo', 5:'flor', 6:'estrella', 7:'gato'};
+function mbEdad(){ const e = +store.get('sc_mate_edad', 0); return e >= 3 && e <= 7 ? e : ((PREF && PREF.age >= 3 && PREF.age <= 7) ? PREF.age : 4); }
+function mbArte(id, M){
+  const F = n => mbFig(M.figuras[n]), G = n => mbFig(M.geo[n]);
+  return ({
+    puntos: F('estrella') + '<span>1·2·3</span>', cuenta: F('manzana') + F('manzana') + F('manzana') + '<span>=3</span>',
+    comparar: F('gato') + '<span>&gt;</span>' + F('gato'), series: '<span class="sq">1</span><span class="sq">2</span><span class="hu"></span><span class="sq">4</span>',
+    problemas: F('pelota') + '<span>+</span>' + F('pelota') + '<span>=?</span>', sopa: '<span class="sq">S</span><span class="sq">O</span><span class="sq">P</span><span class="sq">A</span>',
+    pinta: F('flor') + F('pez'), figuras: G('circulo') + G('triangulo') + G('cuadrado'), memoria: '<span class="sq">?</span><span class="sq">?</span><span class="sq">?</span>'
+  })[id] || '';
+}
+function mbTarjeta(a, e, M, otra){
+  const [t, c] = col(a.color), ok = a.edades.includes(e), ed = ok ? e : a.edades[0];
+  const rango = a.edades.length > 1 ? `${a.edades[0]} a ${a.edades[a.edades.length-1]} años` : `${a.edades[0]} años`;
+  const url = `/matematicas/actividad/?a=${a.id}&e=${ed}`;
+  const acc = ok ? `<a class="btn dark" href="${url}">▶ Realizar aquí</a><a class="btn" href="${a.pdf[ed]}" download>⬇ Descargar PDF</a>`
+    : `<button class="btn dark" type="button" data-medad="${ed}">Ver para ${ed} años</button>`;
+  return `<article class="ac${ok ? '' : ' otra'}" style="--t:${t};--c:${c}"><div class="art">${mbArte(a.id, M)}<span class="edtag">${ok ? e + ' años' : rango}</span></div>
+    <div class="bd"><h3>${esc(a.nombre)}</h3><p>${esc(a.desc)}</p>
+    <p class="obj"><b>Aprende:</b> ${esc(ok ? a.objetivo[e] : a.objetivo[ed])}</p>
+    <div class="mchips"><span>${esc(a.tipo)}</span><span>${esc(a.tiempo)}</span>${ok ? '' : `<span>${rango}</span>`}</div>
+    <div class="row">${acc}</div></div></article>`;
+}
+function renderMateriales(){
+  const M = window.MATERIALES, box = $('#mCards'); if (!M || !box) return;
+  const e = mbEdad();
+  $('#mEdad').innerHTML = [3,4,5,6,7].map(n => `<button type="button" data-medad="${n}" aria-pressed="${n === e}" aria-label="${n} años">${mbFig(M.figuras[MB_EDADES[n]])}<b>${n}</b><small>años</small></button>`).join('');
+  const tipos = ['todas', ...new Set(M.actividades.map(a => a.tipo))];
+  if (!tipos.includes(MB.tipo)) MB.tipo = 'todas';
+  $('#mTipos').innerHTML = tipos.map(t => `<button type="button" data-mtipo="${esc(t)}" aria-pressed="${t === MB.tipo}">${t === 'todas' ? 'Todas' : esc(t)}</button>`).join('');
+  const lista = M.actividades.filter(a => MB.tipo === 'todas' || a.tipo === MB.tipo);
+  const si = lista.filter(a => a.edades.includes(e)), no = lista.filter(a => !a.edades.includes(e));
+  $('#mRec').innerHTML = `Para <b>${e} años</b> hay <b>${M.actividades.filter(a => a.edades.includes(e)).length} actividades</b>. Cada una se puede jugar en la pantalla o imprimir; la dificultad y las instrucciones se ajustan a la edad.`;
+  box.innerHTML = si.map(a => mbTarjeta(a, e, M)).join('') || '<div class="empty">No hay actividades de este tipo para esta edad todavía.</div>';
+  $('#mOtras').innerHTML = no.length ? `<div class="mot"><h3>También hay para otras edades</h3><p style="color:var(--ink-2)">Toca el botón para cambiar la edad.</p><div class="ml2">${no.map(a => mbTarjeta(a, e, M, true)).join('')}</div></div>` : '';
+}
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-medad]'); if (b){ store.set('sc_mate_edad', +b.dataset.medad); renderMateriales(); return; }
+  const t = ev.target.closest('[data-mtipo]'); if (t){ MB.tipo = t.dataset.mtipo; renderMateriales(); }
+});
+window.addEventListener('storage', ev => { if (ev.key === 'sc_mate_edad') renderMateriales(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) renderMateriales(); });
 let vTimer;
 function closeVM(){ clearInterval(vTimer); vTimer = null; const vm = $('#vm'); $('#vbox').innerHTML = ''; vm.classList.remove('open'); vm.setAttribute('aria-hidden','true'); }
 function openVM(html){ const vm = $('#vm'); $('#vbox').innerHTML = html; vm.classList.add('open'); vm.setAttribute('aria-hidden','false'); const b = $('#vbox [data-closevm]'); if (b) b.focus(); }
@@ -2006,7 +2101,7 @@ function renderFam(sel){
 }
 function renderAll(){
   const fs = $('#fam-sel') ? $('#fam-sel').value : null;
-  renderHero(); renderCats(); renderFilters(); renderGames(); buildWheel(); renderReto(); renderLogros(); renderVideos(); renderMats(); renderFree(); renderFam(fs); updateStars();
+  renderHero(); renderCats(); renderFilters(); renderGames(); buildWheel(); renderReto(); renderLogros(); renderVideos(); renderMats(); renderMateriales(); renderFree(); renderFam(fs); updateStars();
   $$('[data-nombre-corto]').forEach(e => e.textContent = CONFIG.nombreCorto);
 }
 
