@@ -466,6 +466,50 @@ main{overflow-x:clip}
 .gc .tagsoon{position:absolute;left:10px;top:10px;z-index:2;background:var(--ink);color:#fff;border-radius:999px;padding:6px 12px;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .empty{padding:30px;text-align:center;background:#fff;border:2px dashed var(--ink);border-radius:26px;grid-column:1/-1}
 
+
+/* reto del día v2: selector, visuales y sopa */
+.rsel{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:2px 0 14px}
+.rsel .grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rsel .grp>b{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-right:4px}
+.rsel button{min-height:38px;min-width:38px;padding:6px 12px;border-radius:999px;border:2px solid var(--ink);background:#fff;font:700 14px/1 var(--body);color:var(--ink);transition:transform .15s,background-color .15s}
+.rsel button:hover{transform:translateY(-2px);background:var(--sky)}
+.rsel button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.rsel button.hecho::after{content:" ✓";color:var(--mint-d)}
+.rsel button.hecho[aria-pressed="true"]::after{color:#fff}
+.rtype{display:inline-flex;align-items:center;gap:6px;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.reto .opt.txt{font-size:24px;min-width:0;padding:14px 22px}
+.reto .opt.shape{padding:8px 12px;min-width:84px}
+.reto .opt.sol{background:var(--mint-d);animation:pop .4s}
+.rvis{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:150px;width:100%;background:#fff;border:2px solid var(--ink);border-radius:26px;padding:40px 18px 18px}
+.rvis:empty{display:none}
+.rvis .rv-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.rvis .rv-o svg,.rvis .rv-row>svg{width:52px;height:52px}
+.rvis .rv-row.many .rv-o svg{width:38px;height:38px}
+.rvis .rv-o.gone{opacity:.22;filter:grayscale(1)}
+.rvis .rv-op{font:800 40px/1 var(--display)}
+.rvis .rv-big{font:800 clamp(38px,6vw,60px)/1 var(--display);color:var(--ink)}
+.rvis .rv-q2{width:96px;height:96px;display:grid;place-items:center;border:3px dashed var(--ink);border-radius:24px;background:var(--sun)}
+.rvis .rv-q,.rvis .rv-chip{display:inline-grid;place-items:center;min-width:54px;height:54px;padding:0 10px;border:2px solid var(--ink);border-radius:16px;background:var(--sky);font:800 24px/1 var(--display)}
+.rvis .rv-q{background:var(--sun);border-style:dashed}
+.rvis .rv-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.rvis .rv-g{border:2px dashed var(--ink);border-radius:18px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:8px;min-height:120px}
+.rvis .rv-g .rv-o svg{width:36px;height:36px}
+.rvis .rv-tag{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:999px;padding:5px 10px}
+.rvis .rv-eq{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;font:800 clamp(34px,5vw,52px)/1 var(--display)}
+.rvis .rv-blank{display:inline-grid;place-items:center;min-width:64px;height:64px;border:3px dashed var(--ink);border-radius:18px;background:var(--sun);font-size:36px}
+.rvis .rv-clock,.rvis .rv-pie{width:min(220px,60vw);height:auto}
+.rvis .rv-coin{width:62px;height:62px}
+.rvis .rv-story{display:flex;gap:10px;align-items:center;font:800 24px/1 var(--display)}
+.rvis .rv-story svg{width:64px;height:64px}
+.sopa{display:grid;gap:6px;justify-content:center}
+.sopa button{width:clamp(40px,11vw,54px);height:clamp(40px,11vw,54px);border:2px solid var(--ink);border-radius:12px;background:#fff;font:800 22px/1 var(--display);color:var(--ink);transition:transform .12s,background-color .12s}
+.sopa button:hover{background:var(--sky)}
+.sopa button.sel{background:var(--sun);transform:scale(1.08)}
+.sopa button.ok{background:var(--mint-d)}
+.sopa-bar{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:6px}
+.reto .rhint{margin-top:8px}
+@media(max-width:560px){.reto .opt{min-width:64px;min-height:64px;font-size:28px}.reto .opt.txt{font-size:20px}.rvis{padding:14px}}
+
 /* ruleta */
 .rl{display:grid;gap:40px;align-items:center;margin-top:36px}
 @media(min-width:900px){.rl{grid-template-columns:1fr 1fr;gap:64px}}
@@ -1152,6 +1196,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 
 <script src="data/datos.js"></script>
 <script src="data/sitio-datos.js"></script>
+<script src="js/reto.js"></script>
 <script>
 /* ============ CONFIGURACIÓN: edita solo esta parte ============ */
 const CONFIG = {
@@ -2008,21 +2053,68 @@ function renderGames(){
   }).join('') : `<div class="empty"><div style="display:flex;justify-content:center">${mascot('think', 110)}</div><b style="font:800 22px var(--display)">Ups, por aquí no hay juegos</b><p style="margin-top:6px;color:var(--ink-2)">Prueba con otros filtros.</p><button class="btn sm" type="button" id="f-reset2" style="margin-top:14px">Quitar filtros</button></div>`;
 }
 
+/* ---- reto del día: elige edad y dificultad; cada día cambia solo ---- */
+const localDay = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const RNIV = ['Explorador', 'Descubridor', 'Desafío'];
+let RP = store.get('sc_mate_reto', {age: 5, lvl: 0}), RC = null, RSEL = [];
+P.retoK = P.retoK || {};
+const retoKey = (age, lvl) => localDay() + '|' + age + '|' + lvl;
 function renderReto(){
-  const R = DATA.reto, done = !!P.reto[today()], opts = String(R.opciones).split(',').map(x => x.trim()).filter(Boolean);
+  RC = RetoDia.generar(localDay(), RP.age, RP.lvl); RSEL = [];
+  const done = !!P.retoK[retoKey(RP.age, RP.lvl)];
+  const chips = (arr, cur, attr, hecho) => arr.map(v => `<button type="button" ${attr}="${v[0]}" aria-pressed="${v[0] === cur}"${attr === 'data-rage' ? ' aria-label="' + v[0] + ' años"' : ''} class="${hecho(v[0]) ? 'hecho' : ''}">${v[1]}</button>`).join('');
+  const sel = `<div class="rsel"><div class="grp"><b>Edad en años</b>${chips([3,4,5,6,7,8,9].map(a => [a, a]), RP.age, 'data-rage', a => P.retoK[retoKey(a, RP.lvl)])}</div>
+    <div class="grp"><b>Nivel</b>${chips(RNIV.map((n, i) => [i, n]), RP.lvl, 'data-rlvl', l => P.retoK[retoKey(RP.age, l)])}</div></div>`;
+  const ch = RC, txt = ch.kind === 'opts' && ch.opts.every(o => !/</.test(o.h || ''));
+  const longTxt = ch.opts && ch.opts.some(o => String(o.h).length > 6 && !/</.test(o.h));
+  const opts = ch.kind === 'opts' ? `<div class="opts" role="group" aria-label="Respuestas">${ch.opts.map(o => `<button class="opt${/</.test(o.h || '') && /svg/.test(o.h) ? ' shape' : (longTxt ? ' txt' : '')}" type="button" data-reto="${esc(o.v)}"${o.aria ? ` aria-label="${esc(o.aria)}"` : ''}>${o.h ?? esc(o.v)}</button>`).join('')}</div>` : '';
+  const sopa = ch.kind === 'sopa' ? `<div class="sopa" id="sopa" style="grid-template-columns:repeat(${ch.tam},auto)" role="group" aria-label="Sopa de letras">${ch.grid.map((f, r) => f.map((l, c) => `<button type="button" data-rcell="${r},${c}" aria-label="Letra ${l}">${l}</button>`).join('')).join('')}</div><div class="sopa-bar"><button class="linkbtn" type="button" id="sopa-clear">Borrar mi selección</button></div>` : '';
   $('#reto-box').innerHTML = `<div><span class="eyebrow" style="--c:var(--coral)"><i></i>Hoy · ${new Date().toLocaleDateString('es-CO',{day:'numeric',month:'long'})}</span>
-    <h3>${esc(R.pregunta)}</h3>
-    <div class="opts" role="group" aria-label="Respuestas">${opts.map(o => `<button class="opt" type="button" data-reto="${esc(o)}">${esc(o)}</button>`).join('')}</div>
-    <div class="fb" id="reto-fb" role="status" aria-live="polite">${done ? '¡Ya resolviste el reto de hoy! Mañana habrá uno nuevo.' : ''}</div></div>
-    <div class="rside"><div id="reto-m">${mascot(done ? 'cheer' : 'think', 130)}</div><div class="objs" aria-hidden="true">${objsRow(R.objeto, +R.a)}${+R.b ? '<b style="font:800 44px var(--display)">+</b>' + objsRow(R.objeto, +R.b) : ''}</div></div>`;
+    ${sel}<span class="rtype">${esc(ch.etiqueta)}</span>
+    <h3>${ch.kind === 'sopa' ? ch.pregunta : esc(ch.pregunta)}</h3>
+    ${opts}
+    <div class="fb" id="reto-fb" role="status" aria-live="polite">${done ? '¡Ya resolviste este reto! Prueba otra edad o dificultad, o vuelve mañana para uno nuevo.' : ''}</div></div>
+    <div class="rside"><div id="reto-m">${mascot(done ? 'cheer' : 'think', 130)}</div><div class="rvis" id="reto-vis">${ch.kind === 'sopa' ? sopa : ch.vis}</div></div>`;
+  if (done) { const b = ch.kind === 'opts' && $$('#reto-box [data-reto]').find(x => x.dataset.reto === String(ch.ok)); if (b) b.classList.add('sol'); }
+}
+function retoWin(host){
+  const k = retoKey(RP.age, RP.lvl), fb = $('#reto-fb'), m = $('#reto-m');
+  fb.className = 'fb ok'; fb.textContent = RC.bien || '¡Muy bien!'; S_OK(); confetti($('#reto-box')); m.innerHTML = mascot('cheer', 130);
+  if (!P.retoK[k]){
+    P.retoK[k] = 1; let extra = '';
+    if (!P.reto[localDay()]){ P.reto[localDay()] = 1; P.stars++; extra = ' ¡Ganaste 1 estrella!'; }
+    else extra = ' Ya tenías la estrella de hoy; sigue practicando.';
+    saveP(); renderLogros(); updateStars(); fb.textContent += extra;
+    $$('#reto-box [data-rage]').forEach(b => { if (+b.dataset.rage === RP.age) b.classList.add('hecho'); });
+    $$('#reto-box [data-rlvl]').forEach(b => { if (+b.dataset.rlvl === RP.lvl) b.classList.add('hecho'); });
+  }
+}
+function retoBad(btn){
+  const fb = $('#reto-fb'), m = $('#reto-m');
+  fb.className = 'fb bad'; fb.textContent = 'Casi. Pista: ' + RC.pista; S_BAD(); m.innerHTML = mascot('oops', 130);
+  if (btn) btn.classList.add('no');
+  setTimeout(() => { if (btn) btn.classList.remove('no'); m.innerHTML = mascot('think', 130); }, 900);
 }
 function answerReto(btn){
-  const R = DATA.reto, fb = $('#reto-fb'), m = $('#reto-m');
-  if (btn.dataset.reto === String(R.correcta).trim()){
-    btn.classList.add('good'); fb.className = 'fb ok'; fb.textContent = R.felicitacion || '¡Muy bien!'; S_OK(); confetti($('#reto-box')); m.innerHTML = mascot('cheer', 130);
-    if (!P.reto[today()]){ P.reto[today()] = 1; P.stars++; saveP(); renderLogros(); updateStars(); fb.textContent += ' ¡Ganaste 1 estrella!'; }
-  } else { btn.classList.add('no'); fb.className = 'fb bad'; fb.textContent = 'Casi. Cuenta otra vez y prueba con otra respuesta.'; S_BAD(); m.innerHTML = mascot('oops', 130); setTimeout(() => { btn.classList.remove('no'); m.innerHTML = mascot('think', 130); }, 900); }
+  if (RC.kind !== 'opts') return;
+  if (btn.dataset.reto === String(RC.ok)){ btn.classList.add('good'); retoWin(); } else retoBad(btn);
 }
+function sopaCell(btn){
+  if (RC.kind !== 'sopa') return;
+  const id = btn.dataset.rcell, i = RSEL.indexOf(id);
+  if (i >= 0){ RSEL.splice(i, 1); btn.classList.remove('sel'); return; }
+  RSEL.push(id); btn.classList.add('sel');
+  if (RSEL.length < RC.word.length) return;
+  const pts = RSEL.map(x => x.split(',').map(Number)), w = RC.word;
+  const dr = pts[1][0] - pts[0][0], dc = pts[1][1] - pts[0][1];
+  const recta = Math.abs(dr) <= 1 && Math.abs(dc) <= 1 && pts.every((p, k) => k === 0 || (p[0] - pts[k-1][0] === dr && p[1] - pts[k-1][1] === dc));
+  const letras = pts.map(p => RC.grid[p[0]][p[1]]).join('');
+  const bien = recta && (letras === w || letras === [...w].reverse().join(''));
+  const els = RSEL.map(x => $('#sopa [data-rcell="' + x + '"]'));
+  if (bien){ els.forEach(e => { e.classList.remove('sel'); e.classList.add('ok'); }); RSEL = []; retoWin(); }
+  else { retoBad(null); els.forEach(e => e.classList.remove('sel')); RSEL = []; }
+}
+function setReto(k, v){ RP[k] = +v; store.set('sc_mate_reto', RP); renderReto(); }
 
 function updateStars(){ $('#n-stars').textContent = P.stars; $('#n-stage').textContent = STAGES[stageOf(P.stars)].t; }
 function renderLogros(){
@@ -2507,6 +2599,10 @@ document.addEventListener('click', e => {
   if ((el = t.closest('[data-fav]'))){ const id = el.dataset.fav, i = P.favs.indexOf(id); if (i >= 0) P.favs.splice(i, 1); else P.favs.push(id); saveP(); renderGames(); renderLogros(); return; }
   if ((el = t.closest('[data-play]'))){ openGame(el.dataset.play); return; }
   if (t.closest('#spin') || t.closest('#hub')){ spinWheel(); return; }
+  if ((el = t.closest('[data-rage]'))){ setReto('age', el.dataset.rage); return; }
+  if ((el = t.closest('[data-rlvl]'))){ setReto('lvl', el.dataset.rlvl); return; }
+  if ((el = t.closest('[data-rcell]'))){ sopaCell(el); return; }
+  if (t.closest('#sopa-clear')){ RSEL = []; $$('#sopa .sel').forEach(e => e.classList.remove('sel')); return; }
   if ((el = t.closest('[data-reto]'))){ answerReto(el); return; }
   if ((el = t.closest('[data-video]'))){ openVideo(+el.dataset.video); return; }
   if ((el = t.closest('[data-prev]'))){ openPrev(+el.dataset.prev); return; }
