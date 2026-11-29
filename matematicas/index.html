@@ -2496,7 +2496,7 @@ function setHome(){
 document.addEventListener('click', e => {
   const t = e.target;
   let el;
-  if ((el = t.closest('[data-cat]'))){ F.cat = F.cat === el.dataset.cat ? null : el.dataset.cat; renderCats(); renderFilters(); renderGames(); if (F.cat) $('#juegos .sec-h').scrollIntoView({behavior:'smooth', block:'start'}); return; }
+  if ((el = t.closest('[data-cat]'))){ F.cat = F.cat === el.dataset.cat ? null : el.dataset.cat; renderCats(); renderFilters(); renderGames(); if (F.cat) $('#rcount').scrollIntoView({behavior:'smooth', block:'start'}); return; }
   if ((el = t.closest('[data-age]'))){ F.age = el.dataset.age; renderFilters(); renderGames(); return; }
   if ((el = t.closest('[data-grado]'))){ F.grado = el.dataset.grado; renderFilters(); renderGames(); return; }
   if ((el = t.closest('[data-hab]'))){ F.hab = el.dataset.hab; renderFilters(); renderGames(); return; }
