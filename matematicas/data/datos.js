@@ -126,6 +126,11 @@ window.DATOS_MATE = {
       fam:{meta:'Seguir un recorrido con flechas sobre un mapa y decir qué hay arriba, abajo y a los lados de cada lugar.', acompanar:'Que diga en voz alta cada paso («dos pasos a la derecha») antes de tocar la flecha.', materiales:'Papel cuadriculado y un muñeco pequeño para recorrer un mapa dibujado en casa.', observar:'Si distingue derecha e izquierda y si cuenta los pasos o los adivina.'}}
   ],
   reto: {pregunta:'Hay 3 manzanas en la canasta y llegan 2 más. ¿Cuántas manzanas hay ahora?', objeto:'manzana', a:3, b:2, opciones:'4,5,6', correcta:'5', felicitacion:'¡Lo lograste! Juntar 3 y 2 da 5.'},
-  videos: [],
+  videos: [
+    {id:'v1', titulo:'Cuchara, pelota y patrones', desc:'Leemos sílabas, ubicamos números en su posición y reconocemos cantidades con una cuchara y una pelota.', tipo:'archivo', archivo:'/mis-clases/videos/clase-10.mp4', poster:'/mis-clases/posters/clase-10.jpg', pic:'p-abacus', col:'sky', edad:'5 a 7 años', cat:'contemos', fecha:''},
+    {id:'v2', titulo:'Circuito de aros y figuras', desc:'Un circuito con aros y pelotas, y una hoja de figuras geométricas para colorear.', tipo:'archivo', archivo:'/mis-clases/videos/clase-06.mp4', poster:'/mis-clases/posters/clase-06.jpg', pic:'p-star', col:'sun', edad:'4 a 6 años', cat:'figuras', fecha:''},
+    {id:'v3', titulo:'Movimiento con vasos y aros', desc:'Juegos de memoria con vasos y aros, previos a los contenidos de operaciones matemáticas.', tipo:'archivo', archivo:'/mis-clases/videos/clase-05.mp4', poster:'/mis-clases/posters/clase-05.jpg', pic:'p-dice', col:'rose', edad:'4 a 6 años', cat:'patrones', fecha:''},
+    {id:'v4', titulo:'Tablero de colores y sumas', desc:'Un tablero de colores, una hoja de sumas con llevadas y un juego con aros.', tipo:'archivo', archivo:'/mis-clases/videos/clase-09.mp4', poster:'/mis-clases/posters/clase-09.jpg', pic:'p-star', col:'mint', edad:'6 a 8 años', cat:'desafios', fecha:''}
+  ],
   mats: []
 };
