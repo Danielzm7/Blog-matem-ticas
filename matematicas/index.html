@@ -913,9 +913,13 @@ main{overflow-x:clip}
 .scene3{grid-template-columns:repeat(3,var(--cell));grid-template-rows:repeat(3,var(--cell));--cell:clamp(50px,min(15vw,11vh),92px)}
 
 /* logo más grande */
-.hdr .brand .logo,.hdr .brand .logo img{width:62px;height:62px}
+.hdr .brand .logo,.hdr .brand .logo img{width:80px;height:80px}
+.hdr .brand{height:auto!important;padding:5px 0}
+.hdr{transition:transform .35s cubic-bezier(.3,.7,.3,1)}
+.hdr.oculto{transform:translateY(-110%)}
+@media(prefers-reduced-motion:reduce){.hdr{transition:none}}
 footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
-@media(max-width:480px){.hdr .brand .logo,.hdr .brand .logo img{width:54px;height:54px}}
+@media(max-width:480px){.hdr .brand .logo,.hdr .brand .logo img{width:62px;height:62px}}
 /* ícono del juego: pequeño, en la esquina izquierda, para no tapar la escena */
 .gc .th{display:block}
 .gc .th .gicon{position:absolute;left:10px;top:10px;z-index:2;width:52px;height:52px;border-width:2px;box-shadow:0 3px 0 rgba(32,45,74,.25)}
@@ -2644,6 +2648,22 @@ $('#adm').addEventListener('click', e => { if (e.target.id === 'adm') closeAdmin
 const drawer = $('#drawer'), burger = $('#burger');
 function setMenu(open){ if (open) drawer.style.top = Math.round($('.hdr').getBoundingClientRect().bottom + 8) + 'px'; drawer.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.setAttribute('aria-label', open ? 'Cerrar el menú' : 'Abrir el menú'); }
 burger.addEventListener('click', () => setMenu(!drawer.classList.contains('open')));
+
+/* el encabezado se esconde al bajar y reaparece al subir */
+(function(){
+  const hdr = $('.hdr'); let last = window.scrollY, tick = false;
+  function mover(){
+    tick = false;
+    const y = Math.max(0, window.scrollY), d = y - last;
+    if (Math.abs(d) < 6) return;
+    const abierto = drawer.classList.contains('open');
+    if (y < 120 || d < 0 || abierto) hdr.classList.remove('oculto');
+    else hdr.classList.add('oculto');
+    last = y;
+  }
+  window.addEventListener('scroll', () => { if (!tick){ tick = true; requestAnimationFrame(mover); } }, {passive: true});
+  hdr.addEventListener('focusin', () => hdr.classList.remove('oculto'));
+})();
 drawer.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
 document.addEventListener('click', e => { if (drawer.classList.contains('open') && !e.target.closest('#drawer') && !e.target.closest('#burger')) setMenu(false); });
 
