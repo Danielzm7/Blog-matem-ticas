@@ -928,6 +928,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 .win .setup .frow>b{min-width:0}
 .win .setup .note2{margin:2px 0 0;font-size:14px}
 </style>
+<script src="/matematicas/js/juego-comun.js"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -2262,11 +2263,18 @@ function closeGame(){
   gbox.classList.remove('big'); $('#g-fs').setAttribute('aria-pressed', 'false');
   try { if (document.fullscreenElement) document.exitFullscreen(); } catch(_){}
   lockScroll(); if (G.opener && G.opener.focus) G.opener.focus();
+  if (SOLO){ try { if (window.opener && !window.opener.closed){ window.opener.focus(); window.close(); } } catch(_){} }
 }
-function openGame(id){
+const SOLO = /[?&]jugar=/.test(location.search);   // esta pestaña se abrió solo para jugar
+function openGame(id, aqui){
   const g = gameById(id);
   if (!g || !isPlayable(g)){ toast('¡Este juego llega muy pronto!'); return; }
-  if (g.url){ location.href = g.url; return; }   // juegos con página propia
+  if (!aqui){   // todos los juegos se abren en una pestaña nueva, con su pantalla de carga
+    const url = g.url || ('/matematicas/?jugar=' + encodeURIComponent(g.id));
+    const w = window.open(url, '_blank');
+    if (!w) location.href = url;   // si el navegador bloquea la pestaña, se abre aquí
+    return;
+  }
   const c = catById(g.cat);
   openSession({id:g.id, gid:g.id, titulo:g.titulo, eng:ENG[g.motor], pic:g.pic, cat:g.cat, tint:col(c.col)[0], free:false});
 }
@@ -2653,6 +2661,19 @@ $('#wa-b').addEventListener('click', () => wm.classList.remove('show'));
 
 /* arranque */
 setHome(); renderAll();
+
+/* progreso compartido entre pestañas: los juegos con página propia guardan sus estrellas aquí */
+window.addEventListener('storage', e => {
+  if (e.key !== 'sc_mate_prog' || !e.newValue) return;
+  try { Object.keys(P).forEach(k => delete P[k]); Object.assign(P, JSON.parse(e.newValue)); P.retoK = P.retoK || {}; renderLogros(); updateStars(); renderGames(); renderCats(); } catch(_){}
+});
+
+/* pestaña abierta solo para jugar: ?jugar=ID abre el juego con la pantalla de carga */
+if (SOLO){
+  const id = decodeURIComponent((location.search.match(/[?&]jugar=([^&]+)/) || [])[1] || '');
+  if (window.JuegoComun) JuegoComun.cargando(id && gameById(id) ? gameById(id).titulo : '');
+  setTimeout(() => { if (gameById(id)) openGame(id, true); if (window.JuegoComun) JuegoComun.listo(); }, 250);
+}
 
 </script>
 </body>
