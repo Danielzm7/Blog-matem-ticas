@@ -181,6 +181,9 @@ DIBUJOS = {
     'barco': dict(nombre='un barco', art='un', vert=[[52, 8], [86, 54], [56, 54], [56, 62], [94, 62], [80, 88], [20, 88], [6, 62], [44, 62], [44, 54], [20, 54], [44, 24]], color='azul'),
     'pez': dict(nombre='un pez', art='un', curva=curva_pez, color='naranja'),
     'corazon': dict(nombre='un corazón', art='un', curva=curva_corazon, color='rosa'),
+    'cometa': dict(nombre='una cometa', art='una', vert=[[50, 6], [92, 44], [50, 94], [8, 44]], color='morado'),
+    'flecha': dict(nombre='una flecha', art='una', vert=[[50, 6], [88, 46], [64, 46], [64, 94], [36, 94], [36, 46], [12, 46]], color='verde'),
+    'arbol': dict(nombre='un árbol', art='un', vert=[[50, 6], [80, 40], [64, 40], [90, 72], [58, 72], [58, 94], [42, 94], [42, 72], [10, 72], [36, 40], [20, 40]], color='verde'),
     'cohete': dict(nombre='un cohete', art='un', vert=[[50, 4], [64, 24], [64, 62], [82, 82], [82, 94], [62, 84], [38, 84], [18, 94], [18, 82], [36, 62], [36, 24]], color='morado'),
 }
 

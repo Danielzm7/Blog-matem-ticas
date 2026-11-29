@@ -51,6 +51,9 @@ def dibujar(c, formas, x, y, tam, relleno=True, trazo=True, suave=.35, gris=Fals
         fill = f.get('fill') if relleno else None
         st = f.get('stroke') if trazo else None
         sw = max(.7, (f.get('sw') or 0) * k * 1.05)
+        if f['t'] == 'text':
+            c.setFont('FredokaB', f['s'] * k); c.setFillColor(col(f.get('fill') or TINTA))
+            c.drawCentredString(px(f['x']), py(f['y']) - f['s'] * k * .36, f['v']); continue
         if f['t'] == 'line':
             c.setStrokeColor(col(f['stroke'] if f['stroke'] != '#FFFFFF' else '#FFFFFF')); c.setLineWidth(sw)
             p = c.beginPath(); p.moveTo(px(f['pts'][0][0]), py(f['pts'][0][1]))
@@ -70,12 +73,12 @@ def dibujar(c, formas, x, y, tam, relleno=True, trazo=True, suave=.35, gris=Fals
 
 # ------------------------------------------------------------------ marco común
 class Hoja:
-    def __init__(self, ruta, act, edad):
+    def __init__(self, ruta, act, edad, var=None):
         self.c = canvas.Canvas(ruta, pagesize=A4)
         self.c.setTitle(f"{act['nombre']} · {edad} años · Semillas de Conocimiento")
         self.c.setAuthor('Semillas de Conocimiento')
         self.c.setSubject(act['objetivo'][edad])
-        self.act, self.edad, self.pagina = act, edad, 0
+        self.act, self.edad, self.pagina, self.var = act, edad, 0, var
 
     def marco(self, instruccion=None, titulo=None, sub=None):
         c, act, edad = self.c, self.act, self.edad
@@ -91,7 +94,7 @@ class Hoja:
         c.setFillColor(col(TINTA)); c.setFont('Fredoka', 29)
         c.drawString(48, H - 70, titulo or act['nombre'])
         c.setFont('NunitoB', 12); c.setFillColor(col('#4B5878'))
-        c.drawString(49, H - 91, sub or f"{act['tipo']}  ·  Matemáticas")
+        c.drawString(49, H - 91, sub or (f"{act['tipo']}  ·  Matemáticas" + (f"  ·  Juego {self.var}" if self.var else '')))
         # insignia de edad
         c.setFillColor(col(C['amarillo'])); c.setStrokeColor(col(TINTA)); c.setLineWidth(1.6)
         c.circle(W - 80, H - 70, 33, stroke=1, fill=1)
@@ -459,8 +462,8 @@ PDFS = dict(puntos=pdf_puntos, cuenta=pdf_cuenta, comparar=pdf_comparar, series=
             sopa=pdf_sopa, pinta=pdf_pinta, figuras=pdf_figuras, memoria=pdf_memoria)
 
 
-def crear_pdf(ruta, act, edad, datos):
-    h = Hoja(ruta, act, edad)
+def crear_pdf(ruta, act, edad, datos, var=None):
+    h = Hoja(ruta, act, edad, var)
     h.marco(instruccion=act['instr'][edad])
     PDFS[act['id']](h, datos, edad)
     h.guarda()

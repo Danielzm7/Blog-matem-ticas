@@ -611,10 +611,14 @@ main{overflow-x:clip}
 .ac .bd{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .ac h3{font-size:21px}
 .ac p{font-size:14.5px;color:var(--ink-2);line-height:1.45}
-.ac .obj{display:block;font-size:13.5px;border-left:4px solid var(--t);padding-left:10px}
+.ac .aprende{display:block;height:auto;font-size:13.5px;border-left:4px solid var(--t);padding-left:10px}
 .ac .row{display:flex;gap:8px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
 .ac .row .btn{flex:1 1 130px;white-space:normal;text-align:center;padding:11px 14px;font-size:15px}
 .ac.otra{opacity:.78}
+.ac .pdfs{display:flex;align-items:center;flex-wrap:wrap;gap:6px;flex:1 1 100%}
+.ac .pdfs span{font:700 13px var(--body);color:var(--ink-2);margin-right:2px}
+.ac .pdfs a{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);background:#fff;color:var(--ink);font:800 15px var(--display);text-decoration:none;box-shadow:0 3px 0 var(--ink)}
+.ac .pdfs a:hover{background:var(--sun-d)}
 .mot{margin-top:34px}
 .mot h3{font:800 22px/1.2 var(--display);margin-bottom:4px}
 
@@ -2016,19 +2020,22 @@ function mbArte(id, M){
     puntos: F('estrella') + '<span>1·2·3</span>', cuenta: F('manzana') + F('manzana') + F('manzana') + '<span>=3</span>',
     comparar: F('gato') + '<span>&gt;</span>' + F('gato'), series: '<span class="sq">1</span><span class="sq">2</span><span class="hu"></span><span class="sq">4</span>',
     problemas: F('pelota') + '<span>+</span>' + F('pelota') + '<span>=?</span>', sopa: '<span class="sq">S</span><span class="sq">O</span><span class="sq">P</span><span class="sq">A</span>',
-    pinta: F('flor') + F('pez'), figuras: G('circulo') + G('triangulo') + G('cuadrado'), memoria: '<span class="sq">?</span><span class="sq">?</span><span class="sq">?</span>'
+    pinta: F('flor') + F('pez'), figuras: G('circulo') + G('triangulo') + G('cuadrado'), memoria: '<span class="sq">?</span><span class="sq">?</span><span class="sq">?</span>',
+    laberinto: F('gato') + '<span>→</span>' + F('pez'), crucigrama: '<span class="sq">U</span><span class="sq">N</span><span class="sq">O</span>', bingo: '<span class="sq">3</span><span class="sq">7</span><span class="sq">5</span>',
+    sudoku: G('circulo') + G('cuadrado') + '<span class="hu"></span>', reloj: mbFig([{t:'circle',cx:50,cy:50,r:44,fill:'#fff',stroke:'#202D4A',sw:5},{t:'line',pts:[[50,50],[50,24]],stroke:'#F2574E',sw:6},{t:'line',pts:[[50,50],[68,58]],stroke:'#2FA0E6',sw:7}])
   })[id] || '';
 }
 function mbTarjeta(a, e, M, otra){
   const [t, c] = col(a.color), ok = a.edades.includes(e), ed = ok ? e : a.edades[0];
   const rango = a.edades.length > 1 ? `${a.edades[0]} a ${a.edades[a.edades.length-1]} años` : `${a.edades[0]} años`;
   const url = `/matematicas/actividad/?a=${a.id}&e=${ed}`;
-  const acc = ok ? `<a class="btn dark" href="${url}">▶ Realizar aquí</a><a class="btn" href="${a.pdf[ed]}" download>⬇ Descargar PDF</a>`
+  const nj = ok ? a.datos[e].length : 0;
+  const acc = ok ? `<a class="btn dark" href="${url}" data-mat="${a.id}">▶ Realizar aquí</a><div class="pdfs" role="group" aria-label="Descargar PDF"><span>Descargar PDF:</span>${a.pdf[e].map((u, i) => `<a href="${u}" download aria-label="PDF del juego ${i + 1}">${i + 1}</a>`).join('')}</div>`
     : `<button class="btn dark" type="button" data-medad="${ed}">Ver para ${ed} años</button>`;
   return `<article class="ac${ok ? '' : ' otra'}" style="--t:${t};--c:${c}"><div class="art">${mbArte(a.id, M)}<span class="edtag">${ok ? e + ' años' : rango}</span></div>
     <div class="bd"><h3>${esc(a.nombre)}</h3><p>${esc(a.desc)}</p>
-    <p class="obj"><b>Aprende:</b> ${esc(ok ? a.objetivo[e] : a.objetivo[ed])}</p>
-    <div class="mchips"><span>${esc(a.tipo)}</span><span>${esc(a.tiempo)}</span>${ok ? '' : `<span>${rango}</span>`}</div>
+    <p class="aprende"><b>Aprende:</b> ${esc(ok ? a.objetivo[e] : a.objetivo[ed])}</p>
+    <div class="mchips"><span>${esc(a.tipo)}</span><span>${esc(a.tiempo)}</span>${ok ? `<span>${nj} juegos</span>` : ''}${ok ? '' : `<span>${rango}</span>`}</div>
     <div class="row">${acc}</div></div></article>`;
 }
 function renderMateriales(){

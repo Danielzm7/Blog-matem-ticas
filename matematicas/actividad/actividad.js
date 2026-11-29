@@ -13,6 +13,7 @@ function cercano(lista, v){ return lista.reduce(function(m, x){ return Math.abs(
 
 /* ---------- figuras SVG ---------- */
 function forma(f){
+  if (f.t === 'text') return '<text x="' + f.x + '" y="' + f.y + '" font-size="' + f.s + '" fill="' + (f.fill || '#202D4A') + '" text-anchor="middle" dominant-baseline="central" style="font-family:var(--display);font-weight:800">' + esc(f.v) + '</text>';
   var fill = f.fill || 'none', st = f.stroke ? ' stroke="' + f.stroke + '" stroke-width="' + (f.sw || 2) + '" stroke-linejoin="round" stroke-linecap="round"' : '';
   if (f.t === 'circle') return '<circle cx="' + f.cx + '" cy="' + f.cy + '" r="' + f.r + '" fill="' + fill + '"' + st + '/>';
   if (f.t === 'rect') return '<rect x="' + f.x + '" y="' + f.y + '" width="' + f.w + '" height="' + f.h + '" rx="' + (f.r || 0) + '" fill="' + fill + '"' + st + '/>';
@@ -36,9 +37,12 @@ var qs = new URLSearchParams(location.search);
 var act = M.actividades.filter(function(a){ return a.id === qs.get('a'); })[0] || M.actividades[0];
 var edad = +qs.get('e') || +guardado('sc_mate_edad', 0) || 5;
 if (act.edades.indexOf(edad) < 0) edad = cercano(act.edades, edad);
+var juegos = function(){ return act.datos[String(edad)]; };
+var vr = Math.max(0, Math.min(juegos().length - 1, (+qs.get('v') || 1) - 1));
 var errores = 0, items = 1, terminada = false, sesion = 0;
+function guardaUrl(){ try { var u = new URL(location.href); u.searchParams.set('e', edad); u.searchParams.set('v', vr + 1); history.replaceState(null, '', u); } catch(x){} }
 
-function pdfUrl(){ return act.pdf[String(edad)]; }
+function pdfUrl(){ return act.pdf[String(edad)][vr]; }
 function nombreCorto(a){ return a.nombre; }
 
 /* ---------- cabecera, edad, instrucción ---------- */
@@ -50,7 +54,8 @@ function pintaEdad(){
 }
 function pintaCab(){
   document.title = act.nombre + ' · ' + edad + ' años | Semillas de Conocimiento';
-  $('#cab').innerHTML = '<div><span class="tipo">' + esc(act.tipo) + ' · ' + edad + ' años</span><h1>' + esc(act.nombre) + '</h1></div>'
+  $('#cab').innerHTML = '<div><span class="tipo">' + esc(act.tipo) + ' · ' + edad + ' años</span><h1>' + esc(act.nombre) + '</h1>'
+    + '<div class="juegos" role="group" aria-label="Elige un juego"><b>Juego</b>' + juegos().map(function(x, i){ return '<button type="button" data-v="' + i + '" aria-pressed="' + (i === vr) + '" aria-label="Juego ' + (i + 1) + '">' + (i + 1) + '</button>'; }).join('') + '</div></div>'
     + '<div class="acc"><a class="btn sol" href="' + pdfUrl() + '" download><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Descargar PDF</a></div>';
 }
 function pintaInstr(){
@@ -73,8 +78,10 @@ function hablar(t){
 }
 function pintaPie(){
   $('#pie').innerHTML = '<button class="btn" type="button" id="otra"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Empezar de nuevo</button>'
+    + '<button class="btn verde" type="button" id="sigj">Otro juego</button>'
     + '<a class="btn" id="vol" href="/matematicas/#materiales">Volver a la biblioteca</a>';
   $('#otra').addEventListener('click', inicia);
+  $('#sigj').addEventListener('click', otroJuego);
   $('#vol').addEventListener('click', volver);
 }
 function volver(e){
@@ -88,7 +95,7 @@ function estrellasDe(){ return errores === 0 ? 3 : errores <= Math.max(2, Math.c
 function guardaEstrellas(n){
   var P = guardado('sc_mate_prog', null); if (!P || typeof P !== 'object') P = {};
   P.stars = +P.stars || 0; P.best = P.best || {}; P.plays = +P.plays || 0; P.cats = P.cats || {}; P.reto = P.reto || {}; P.favs = P.favs || [];
-  var k = 'mat-' + act.id + '-' + edad, antes = +P.best[k] || 0, gana = Math.max(0, n - antes);
+  var k = 'mat-' + act.id + '-' + edad + '-' + (vr + 1), antes = +P.best[k] || 0, gana = Math.max(0, n - antes);
   P.best[k] = Math.max(antes, n); P.stars += gana; P.plays++; P.cats.materiales = 1;
   guarda('sc_mate_prog', P);
   return {gana: gana, total: P.stars};
@@ -113,12 +120,12 @@ function termina(){
   f.innerHTML = '<div class="tarj">' + SEMI + '<h2 id="fin-t">' + (n === 3 ? '¡Perfecto!' : n === 2 ? '¡Muy bien!' : '¡Lo lograste!') + '</h2>'
     + '<div class="est">' + [1, 2, 3].map(function(i){ return estrella(i <= n); }).join('') + '</div>'
     + '<p>' + (r.gana ? 'Ganaste ' + r.gana + (r.gana === 1 ? ' estrella' : ' estrellas') + ' para tu plantita. Ya llevas ' + r.total + '.' : 'Ya tenías estas estrellas. ¡Sigue practicando!') + '</p>'
-    + '<div class="acs"><button class="btn verde" type="button" id="f-otra">Jugar otra vez</button>'
+    + '<div class="acs"><button class="btn verde" type="button" id="f-otra">Jugar otro juego</button>'
     + (sig ? '<a class="btn" href="?a=' + sig.id + '&e=' + edad + '">Siguiente: ' + esc(sig.nombre) + '</a>' : '')
     + '<a class="btn sol" href="' + pdfUrl() + '" download>Descargar el PDF</a>'
     + '<a class="btn" id="f-vol" href="/matematicas/#materiales">Volver a la biblioteca</a></div></div>';
   f.hidden = false; confeti();
-  $('#f-otra').addEventListener('click', function(){ f.hidden = true; inicia(); });
+  $('#f-otra').addEventListener('click', function(){ f.hidden = true; otroJuego(); });
   $('#f-vol').addEventListener('click', volver);
   $('#f-otra').focus();
 }
@@ -427,21 +434,290 @@ R.memoria = function(box, d){
   msg('Voltea dos cartas y busca las parejas.');
 };
 
+/* ---- laberinto del gato ---- */
+R.laberinto = function(box, d){
+  var n = d.n, C = 20, cam = [[0, 0]], K = d.puntos.length;
+  items = 6;
+  var DIRS = [[-1, 0], [0, 1], [1, 0], [0, -1]];
+  var s = '<rect x="0" y="0" width="' + n * C + '" height="' + n * C + '" fill="#fff"/><polyline class="ruta" points=""/>';
+  d.puntos.forEach(function(p, i){
+    s += '<g class="chk" data-i="' + i + '"><circle cx="' + (p.c * C + C / 2) + '" cy="' + (p.r * C + C / 2) + '" r="6.6"/><text x="' + (p.c * C + C / 2) + '" y="' + (p.r * C + C / 2) + '">' + p.v + '</text></g>';
+  });
+  s += '<svg x="' + (d.fin[1] * C + 2.5) + '" y="' + (d.fin[0] * C + 2.5) + '" width="' + (C - 5) + '" height="' + (C - 5) + '" viewBox="0 0 100 100">' + M.figuras.pez.map(forma).join('') + '</svg>';
+  s += '<g class="cabeza"><svg x="' + (d.inicio[1] * C + 2) + '" y="' + (d.inicio[0] * C + 2) + '" width="' + (C - 4) + '" height="' + (C - 4) + '" viewBox="0 0 100 100">' + M.figuras.gato.map(forma).join('') + '</svg></g>';
+  var m = '';
+  for (var r = 0; r < n; r++) for (var c = 0; c < n; c++){
+    var w = d.muros[r][c], x = c * C, y = r * C;
+    if (w[0]) m += 'M' + x + ' ' + y + 'h' + C;
+    if (w[3]) m += 'M' + x + ' ' + y + 'v' + C;
+    if (r === n - 1 && w[2]) m += 'M' + x + ' ' + (y + C) + 'h' + C;
+    if (c === n - 1 && w[1]) m += 'M' + (x + C) + ' ' + y + 'v' + C;
+  }
+  box.innerHTML = '<div class="lab"><svg id="lab" viewBox="-2 -2 ' + (n * C + 4) + ' ' + (n * C + 4) + '" tabindex="0" role="application" aria-label="Laberinto. Usa las flechas del teclado o arrastra el dedo.">' + s + '<path class="muros" d="' + m + '"/></svg></div>'
+    + '<p class="msg" id="msg"></p><div style="text-align:center"><button class="btn" type="button" id="lreset">Volver al inicio</button></div>';
+  var svg = $('#lab', box), ruta = $('.ruta', svg), cab = $('.cabeza svg', svg);
+  function sigNum(){ var k = 0; cam.forEach(function(p){ d.puntos.forEach(function(q, i){ if (q.r === p[0] && q.c === p[1]) k++; }); }); return k; }
+  function pinta(){
+    ruta.setAttribute('points', cam.map(function(p){ return (p[1] * C + C / 2) + ',' + (p[0] * C + C / 2); }).join(' '));
+    var h = cam[cam.length - 1]; cab.setAttribute('x', h[1] * C + 2); cab.setAttribute('y', h[0] * C + 2);
+    $$('.chk', svg).forEach(function(g, i){ var q = d.puntos[i]; g.classList.toggle('ok', cam.some(function(p){ return p[0] === q.r && p[1] === q.c; })); });
+  }
+  function llego(){ var h = cam[cam.length - 1]; return h[0] === d.fin[0] && h[1] === d.fin[1]; }
+  function mueve(r, c){
+    if (terminada) return false;
+    var h = cam[cam.length - 1], dr = r - h[0], dc = c - h[1];
+    if (!dr && !dc) return false;
+    if (Math.abs(dr) + Math.abs(dc) !== 1) return false;
+    if (cam.length > 1 && cam[cam.length - 2][0] === r && cam[cam.length - 2][1] === c){ cam.pop(); pinta(); msg(''); return true; }
+    var k = DIRS.findIndex(function(v){ return v[0] === dr && v[1] === dc; });
+    if (d.muros[h[0]][h[1]][k]){ if (msg.ultimo !== 'pared'){ errores++; } msg.ultimo = 'pared'; msg('Ahí hay una pared. Busca otro camino.', 'no'); svg.classList.add('shake'); setTimeout(function(){ svg.classList.remove('shake'); }, 350); return false; }
+    if (cam.some(function(p){ return p[0] === r && p[1] === c; })) return false;
+    var idx = d.puntos.findIndex(function(q){ return q.r === r && q.c === c; });
+    if (idx >= 0 && idx !== sigNum()){
+      errores++; msg.ultimo = 'orden'; msg('Primero pasa por el ' + d.puntos[sigNum()].v + '.', 'no'); return false;
+    }
+    cam.push([r, c]); msg.ultimo = ''; pinta();
+    if (llego()){
+      if (sigNum() === K){ msg('¡El gato llegó al pez!', 'ok'); setTimeout(termina, 1100); }
+      else { msg('Te faltan números: pasa por el ' + d.puntos[sigNum()].v + '.', 'no'); }
+    } else msg('');
+    return true;
+  }
+  function celdaDe(e){
+    var b = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal;
+    var x = (e.clientX - b.left) / b.width * vb.width + vb.x, y = (e.clientY - b.top) / b.height * vb.height + vb.y;
+    var c = Math.floor(x / C), r = Math.floor(y / C);
+    return (r >= 0 && r < n && c >= 0 && c < n) ? [r, c] : null;
+  }
+  var abajo = false;
+  function sigue(e){
+    var t = celdaDe(e); if (!t) return;
+    for (var paso = 0; paso < 6; paso++){
+      var h = cam[cam.length - 1], dr = t[0] - h[0], dc = t[1] - h[1];
+      if (!dr && !dc) return;
+      var m_ = Math.abs(dr) >= Math.abs(dc) ? [Math.sign(dr), 0] : [0, Math.sign(dc)];
+      if (!mueve(h[0] + m_[0], h[1] + m_[1])) return;
+    }
+  }
+  svg.addEventListener('pointerdown', function(e){ abajo = true; try { svg.setPointerCapture(e.pointerId); } catch(x){} svg.focus({preventScroll: true}); e.preventDefault(); sigue(e); });
+  svg.addEventListener('pointermove', function(e){ if (abajo) sigue(e); });
+  svg.addEventListener('pointerup', function(){ abajo = false; });
+  svg.addEventListener('pointercancel', function(){ abajo = false; });
+  svg.addEventListener('keydown', function(e){
+    var k = {ArrowUp: 0, ArrowRight: 1, ArrowDown: 2, ArrowLeft: 3}[e.key]; if (k === undefined) return;
+    e.preventDefault(); var h = cam[cam.length - 1]; mueve(h[0] + DIRS[k][0], h[1] + DIRS[k][1]);
+  });
+  $('#lreset', box).addEventListener('click', function(){ cam = [[0, 0]]; pinta(); msg(''); });
+  pinta();
+  msg(K ? 'Pasa por ' + d.puntos.map(function(p){ return p.v; }).join(', ') + ' y llega al pez.' : 'Arrastra el dedo desde el gato hasta el pez.');
+};
+
+/* ---- crucinúmeros ---- */
+R.crucigrama = function(box, d){
+  var F = d.filas, Cn = d.cols, hechas = false;
+  items = d.palabras.length * 2;
+  var inicio = {};
+  d.palabras.forEach(function(p){ inicio[p.r + ',' + p.c] = p.n; });
+  var celdas = '';
+  for (var r = 0; r < F; r++) for (var c = 0; c < Cn; c++){
+    if (!d.celdas[r][c]){ celdas += '<div class="x"></div>'; continue; }
+    celdas += '<div class="k" data-r="' + r + '" data-c="' + c + '">' + (inicio[r + ',' + c] ? '<b>' + inicio[r + ',' + c] + '</b>' : '')
+      + '<input type="text" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Fila ' + (r + 1) + ', columna ' + (c + 1) + '"></div>';
+  }
+  function pistaHtml(p){ return '<li data-n="' + p.n + '" data-d="' + p.dir + '"><b>' + p.n + '</b><span class="pf">' + cara(p.pista) + '</span></li>'; }
+  box.innerHTML = '<div class="cru"><div class="tabc" id="tabc" style="--cc:' + Cn + '">' + celdas + '</div>'
+    + '<div class="pistas"><div><h3>Horizontales (de lado)</h3><ul>' + d.palabras.filter(function(p){ return p.dir === 'h'; }).map(pistaHtml).join('') + '</ul></div>'
+    + '<div><h3>Verticales (hacia abajo)</h3><ul>' + d.palabras.filter(function(p){ return p.dir === 'v'; }).map(pistaHtml).join('') + '</ul></div></div>'
+    + (d.banco.length ? '<p class="banco"><b>Banco de palabras:</b> ' + d.banco.join(' · ') + '</p>' : '') + '</div>'
+    + '<p class="msg" id="msg"></p><div style="text-align:center;display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button class="btn verde" type="button" id="crev">Revisar mis respuestas</button><button class="btn" type="button" id="cpista">Dame una pista</button></div>';
+  var tab = $('#tabc', box);
+  function inp(r, c){ var k = $('.k[data-r="' + r + '"][data-c="' + c + '"] input', tab); return k; }
+  var pal = null; // palabra activa
+  function celdasDe(p){ var o = []; for (var i = 0; i < p.w.length; i++) o.push([p.r + (p.dir === 'v' ? i : 0), p.c + (p.dir === 'h' ? i : 0)]); return o; }
+  function activa(p){
+    pal = p;
+    $$('.k', tab).forEach(function(k){ k.classList.remove('act'); });
+    celdasDe(p).forEach(function(q){ inp(q[0], q[1]).parentNode.classList.add('act'); });
+    $$('.pistas li', box).forEach(function(li){ li.classList.toggle('act', +li.dataset.n === p.n && li.dataset.d === p.dir); });
+  }
+  function palabrasEn(r, c){ return d.palabras.filter(function(p){ return celdasDe(p).some(function(q){ return q[0] === r && q[1] === c; }); }); }
+  tab.addEventListener('focusin', function(e){
+    var k = e.target.closest('.k'); if (!k) return;
+    var r = +k.dataset.r, c = +k.dataset.c, ps = palabrasEn(r, c);
+    if (!ps.length) return;
+    if (pal && ps.indexOf(pal) >= 0) { if (e.target._toca) activa(ps.length > 1 && ps[0] === pal ? ps[1] : ps[0]); return; }
+    activa(ps[0]);
+  });
+  tab.addEventListener('pointerdown', function(e){ var i = e.target.closest('input'); if (i) i._toca = (document.activeElement === i); });
+  function sig(r, c, dir){ var p = pal; if (!p) return; var cs = celdasDe(p), i = cs.findIndex(function(q){ return q[0] === r && q[1] === c; }); if (i >= 0 && i < cs.length - 1) inp(cs[i + 1][0], cs[i + 1][1]).focus(); }
+  function ant(r, c){ var p = pal; if (!p) return; var cs = celdasDe(p), i = cs.findIndex(function(q){ return q[0] === r && q[1] === c; }); if (i > 0) inp(cs[i - 1][0], cs[i - 1][1]).focus(); }
+  tab.addEventListener('input', function(e){
+    var i = e.target; var v = i.value.toUpperCase().replace(/[^A-ZÑ]/g, ''); i.value = v.slice(-1);
+    i.parentNode.classList.remove('mal', 'bien');
+    if (i.value){ var k = i.parentNode; sig(+k.dataset.r, +k.dataset.c); }
+    compruebaTodo(false);
+  });
+  tab.addEventListener('keydown', function(e){
+    var i = e.target; if (i.tagName !== 'INPUT') return; var k = i.parentNode, r = +k.dataset.r, c = +k.dataset.c;
+    if (e.key === 'Backspace' && !i.value){ e.preventDefault(); ant(r, c); return; }
+    var dd = {ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1]}[e.key];
+    if (dd){ e.preventDefault(); var t = null, rr = r + dd[0], cc = c + dd[1]; while (rr >= 0 && rr < F && cc >= 0 && cc < Cn){ if (d.celdas[rr][cc]){ t = inp(rr, cc); break; } rr += dd[0]; cc += dd[1]; } if (t) t.focus(); }
+    if (e.key === 'Enter'){ e.preventDefault(); revisa(); }
+  });
+  $$('.pistas li', box).forEach(function(li){ li.addEventListener('click', function(){
+    var p = d.palabras.filter(function(q){ return q.n === +li.dataset.n && q.dir === li.dataset.d; })[0]; activa(p);
+    var cs = celdasDe(p), vacia = cs.filter(function(q){ return !inp(q[0], q[1]).value; })[0] || cs[0]; inp(vacia[0], vacia[1]).focus();
+  }); });
+  function todas(){ var ok = true, llenas = true; $$('.k', tab).forEach(function(k){ var v = k.querySelector('input').value; if (!v) llenas = false; else if (v !== d.celdas[+k.dataset.r][+k.dataset.c]) ok = false; }); return {ok: ok, llenas: llenas}; }
+  function compruebaTodo(manual){
+    var t = todas();
+    if (t.llenas && t.ok && !hechas){ hechas = true; $$('.k', tab).forEach(function(k){ k.classList.add('bien'); k.querySelector('input').readOnly = true; }); ganar(); return true; }
+    if (t.llenas && !t.ok && !manual) msg('Ya llenaste todo, pero hay letras que no son. Toca “Revisar mis respuestas”.');
+    return false;
+  }
+  function revisa(){
+    if (hechas) return;
+    if (compruebaTodo(true)) return;
+    var mal = 0, vacias = 0;
+    $$('.k', tab).forEach(function(k){
+      var v = k.querySelector('input').value, esp = d.celdas[+k.dataset.r][+k.dataset.c];
+      k.classList.remove('mal', 'bien');
+      if (!v){ vacias++; } else if (v !== esp){ k.classList.add('mal'); mal++; }
+    });
+    if (mal){ errores++; msg('Las letras en rojo no son. Revisa el banco de palabras o cuenta otra vez.', 'no'); }
+    else if (vacias) msg('Todo lo escrito va bien. Todavía faltan letras.');
+  }
+  $('#crev', box).addEventListener('click', revisa);
+  $('#cpista', box).addEventListener('click', function(){
+    if (hechas) return;
+    var p = pal || d.palabras[0], cs = celdasDe(p), q = cs.filter(function(x){ return inp(x[0], x[1]).value !== d.celdas[x[0]][x[1]]; })[0];
+    if (!q){ var o = d.palabras.filter(function(w){ return celdasDe(w).some(function(x){ return inp(x[0], x[1]).value !== d.celdas[x[0]][x[1]]; }); })[0]; if (!o) return; activa(o); q = celdasDe(o).filter(function(x){ return inp(x[0], x[1]).value !== d.celdas[x[0]][x[1]]; })[0]; }
+    var i = inp(q[0], q[1]); i.value = d.celdas[q[0]][q[1]]; i.parentNode.classList.remove('mal'); i.parentNode.classList.add('pista'); errores++; msg('Te ayudé con una letra.'); compruebaTodo(false);
+  });
+  activa(d.palabras[0]);
+  msg('Toca una casilla y escribe. También puedes tocar una pista.');
+};
+
+/* ---- bingo ---- */
+R.bingo = function(box, d){
+  var paso = 0, N = d.llamadas.length; items = N;
+  var cartas = d.celdas.map(function(f, i){ return '<button type="button" class="bc" data-i="' + i + '" aria-label="Casilla ' + (i + 1) + '"><span class="cf">' + cara(f) + '</span><i class="sello" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 5l7.4 17.6 19 1.6-14.4 12.4 4.4 18.5L32 44.8 15.6 55.1l4.4-18.5L5.6 24.2l19-1.6z" fill="#FFC83D" stroke="#202D4A" stroke-width="3" stroke-linejoin="round"/></svg></i></button>'; }).join('');
+  box.innerHTML = '<div class="bg"><div class="llama" id="llama" aria-live="polite"></div><div class="cart" style="--cols:' + d.cols + '">' + cartas + '</div></div><p class="msg" id="msg"></p>';
+  var ll = $('#llama', box);
+  function muestra(){
+    ll.innerHTML = '<span class="nl">Tarjeta ' + (paso + 1) + ' de ' + N + '</span><div class="cf grande">' + cara(d.llamadas[paso].pista) + '</div>' + prog(N, paso);
+  }
+  box.addEventListener('click', function(e){
+    var b = e.target.closest('.bc'); if (!b || b.classList.contains('ok') || terminada) return;
+    var L = d.llamadas[paso];
+    if (+b.dataset.i === L.ok){
+      b.classList.add('ok'); b.disabled = true; paso++;
+      if (paso === N){ ll.innerHTML = '<div class="bingo">¡BINGO!</div>'; msg('', 'ok'); ganar(); }
+      else { msg('¡Bien!', 'ok'); muestra(); }
+    } else {
+      b.classList.add('mal'); setTimeout(function(){ b.classList.remove('mal'); }, 450);
+      fallo(L.pista.k === 'num' ? 'Busca la casilla con esa cantidad de dibujos.' : L.pista.k === 'objs' ? 'Cuenta los dibujos de la tarjeta otra vez.' : 'Resuelve la operación con calma y busca su resultado.');
+    }
+  });
+  muestra(); msg('Mira la tarjeta y toca su pareja en el cartón.');
+};
+
+/* ---- sudoku ---- */
+R.sudoku = function(box, d){
+  var n = d.n, g = d.dado.map(function(r){ return r.slice(); }), sel = null, celda = null, faltan = 0;
+  g.forEach(function(r){ r.forEach(function(v){ if (v < 0) faltan++; }); });
+  items = faltan;
+  function simb(f){
+    if (f.k === 'num') return '<span class="n">' + f.v + '</span>';
+    if (f.k === 'geo') return svgFig(M.geo[f.g], 'geo');
+    return icono(f.fig);
+  }
+  var cs = '';
+  for (var r = 0; r < n; r++) for (var c = 0; c < n; c++){
+    var cls = 'sc' + (r % d.bh === 0 && d.bh > 1 ? ' bt' : '') + (c % d.bw === 0 && d.bw > 1 ? ' bl' : '') + (d.dado[r][c] >= 0 ? ' dado' : '');
+    cs += '<button type="button" class="' + cls + '" data-r="' + r + '" data-c="' + c + '" aria-label="Fila ' + (r + 1) + ', columna ' + (c + 1) + '">' + (d.dado[r][c] >= 0 ? simb(d.simbolos[d.dado[r][c]]) : '') + '</button>';
+  }
+  var pal = d.simbolos.map(function(f, i){ return '<button type="button" class="ps" data-s="' + i + '" aria-pressed="false" aria-label="' + (f.k === 'num' ? 'Número ' + f.v : f.k === 'geo' ? M.geoNombre[f.g] : M.nombres[f.fig].uno) + '">' + simb(f) + '</button>'; }).join('');
+  box.innerHTML = '<div class="sud"><div class="sg" id="sg" style="--n:' + n + '">' + cs + '</div><div class="spal"><p>Elige una pieza y toca una casilla vacía:</p><div class="pp">' + pal + '<button type="button" class="ps bor" id="sbor" aria-label="Borrar">Borrar</button></div></div></div><p class="msg" id="msg"></p>';
+  var sg = $('#sg', box), pp = $('.pp', box);
+  function bt(r, c){ return $('.sc[data-r="' + r + '"][data-c="' + c + '"]', sg); }
+  function eligePieza(i){ sel = i; $$('.ps[data-s]', pp).forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.s === i); }); $('#sbor', box).setAttribute('aria-pressed', 'false'); }
+  function marcaCelda(r, c){ $$('.sc.cur', sg).forEach(function(x){ x.classList.remove('cur'); }); celda = r === null ? null : [r, c]; if (celda) bt(r, c).classList.add('cur'); }
+  function pon(r, c, v){
+    if (d.dado[r][c] >= 0) { msg('Esa casilla ya viene puesta.'); return; }
+    if (g[r][c] >= 0 && v === g[r][c]) return;
+    if (v === d.sol[r][c]){
+      var era = g[r][c] >= 0; g[r][c] = v; var b = bt(r, c); b.innerHTML = simb(d.simbolos[v]); b.classList.add('mia'); b.classList.remove('mal'); if (!era) faltan--;
+      msg(faltan ? '¡Bien!' : '', 'ok'); marcaCelda(null);
+      if (!faltan) ganar();
+    } else {
+      var b2 = bt(r, c); b2.classList.add('mal'); setTimeout(function(){ b2.classList.remove('mal'); }, 500);
+      var fila = false, colu = false, cuad = false, by = Math.floor(r / d.bh) * d.bh, bx = Math.floor(c / d.bw) * d.bw;
+      for (var i = 0; i < n; i++){ if (g[r][i] === v) fila = true; if (g[i][c] === v) colu = true; }
+      if (d.bh > 1) for (var y = by; y < by + d.bh; y++) for (var x = bx; x < bx + d.bw; x++) if (g[y][x] === v) cuad = true;
+      fallo(fila ? 'Esa pieza ya está en esta fila.' : colu ? 'Esa pieza ya está en esta columna.' : cuad ? 'Esa pieza ya está en este cuadro.' : 'Ahí no va. Mira lo que falta en su fila y su columna.');
+    }
+  }
+  pp.addEventListener('click', function(e){
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.id === 'sbor'){
+      if (celda && g[celda[0]][celda[1]] >= 0 && d.dado[celda[0]][celda[1]] < 0){ var bb = bt(celda[0], celda[1]); bb.innerHTML = ''; bb.classList.remove('mia'); g[celda[0]][celda[1]] = -1; faltan++; msg('Borrado.'); }
+      else { eligePieza(null); b.setAttribute('aria-pressed', 'true'); sel = -1; msg('Toca una casilla que hayas llenado para borrarla.'); }
+      return;
+    }
+    var i = +b.dataset.s;
+    if (celda){ pon(celda[0], celda[1], i); return; }
+    eligePieza(i);
+  });
+  sg.addEventListener('click', function(e){
+    var b = e.target.closest('.sc'); if (!b) return; var r = +b.dataset.r, c = +b.dataset.c;
+    if (sel === -1){ if (d.dado[r][c] < 0 && g[r][c] >= 0){ b.innerHTML = ''; b.classList.remove('mia'); g[r][c] = -1; faltan++; } return; }
+    if (sel !== null){ pon(r, c, sel); return; }
+    if (d.dado[r][c] >= 0){ msg('Esa casilla ya viene puesta.'); return; }
+    marcaCelda(r, c); msg('Ahora elige la pieza que va ahí.');
+  });
+  msg('Elige una pieza y toca una casilla vacía.');
+};
+
+/* ---- ¿qué hora es? ---- */
+R.reloj = function(box, d){
+  var ronda = 0; items = d.items.length;
+  function pinta(){
+    var it = d.items[ronda];
+    box.innerHTML = prog(d.items.length, ronda) + '<div class="rel2"><div class="rj">' + svgFig(it.formas, 'reloj') + '</div><div class="ops" role="group" aria-label="Elige la hora">'
+      + it.opciones.map(function(o, j){ return '<button type="button" data-j="' + j + '">' + o + '</button>'; }).join('') + '</div></div><p class="msg" id="msg"></p>';
+    msg(edad <= 6 ? 'La manecilla corta y azul señala la hora; la larga y roja, los minutos.' : '¿Qué hora marca el reloj?');
+    $('.ops', box).addEventListener('click', function(e){
+      var b = e.target.closest('button'); if (!b || b.disabled) return;
+      if (+b.dataset.j === it.ok){
+        b.classList.add('bien'); $$('.ops button', box).forEach(function(x){ x.disabled = true; }); msg('¡Correcto!', 'ok');
+        setTimeout(function(){ ronda++; if (ronda >= d.items.length) ganar(); else pinta(); }, 900);
+      } else { b.classList.add('mal'); b.disabled = true; fallo(it.m === 0 ? 'Mira la manecilla corta: señala la hora.' : 'Mira primero la manecilla corta y luego la larga.'); }
+    });
+  }
+  pinta();
+};
+
 /* =========================================================== arranque */
 function inicia(){
   errores = 0; terminada = false; sesion++;
   var box = $('#juego'); box.innerHTML = '';
-  R[act.id](box, act.datos[String(edad)]);
+  R[act.id](box, juegos()[vr]);
   box.scrollTop = 0;
 }
 function cambiaEdad(e){
   if (e === edad || act.edades.indexOf(e) < 0) return;
-  edad = e; guarda('sc_mate_edad', e);
-  try { var u = new URL(location.href); u.searchParams.set('e', e); history.replaceState(null, '', u); } catch(x){}
-  pintaEdad(); pintaCab(); pintaInstr(); inicia();
+  edad = e; guarda('sc_mate_edad', e); vr = Math.min(vr, juegos().length - 1);
+  guardaUrl(); pintaEdad(); pintaCab(); pintaInstr(); inicia();
 }
+function eligeJuego(i){
+  if (i === vr || i < 0 || i >= juegos().length) return;
+  vr = i; guardaUrl(); pintaCab(); inicia(); window.scrollTo(0, 0);
+}
+function otroJuego(){ eligeJuego((vr + 1) % juegos().length); }
+$('#cab').addEventListener('click', function(ev){ var b = ev.target.closest('button[data-v]'); if (b) eligeJuego(+b.dataset.v); });
 $('#edad').addEventListener('click', function(ev){ var b = ev.target.closest('button[data-e]'); if (b && !b.disabled) cambiaEdad(+b.dataset.e); });
 $('#atras').addEventListener('click', volver);
-guarda('sc_mate_edad', edad);
+guarda('sc_mate_edad', edad); guardaUrl();
 pintaEdad(); pintaCab(); pintaInstr(); pintaPie(); inicia();
 })();

@@ -7,8 +7,11 @@ EDADES = [3, 4, 5, 6, 7]
 NOMBRES = ['Sofía', 'Mateo', 'Luna', 'Tomás', 'Valentina', 'Samuel', 'Camila', 'Emiliano']
 
 
+SEMILLA = [0]   # índice del juego que se está generando (0, 1, 2, ...)
+
+
 def rng(act, edad):
-    return random.Random(f'{act}-{edad}-semillas')
+    return random.Random(f'{act}-{edad}-{SEMILLA[0]}-semillas')
 
 
 def art_cuantos(fig):
@@ -16,10 +19,22 @@ def art_cuantos(fig):
 
 
 # =============================================================== Une los puntos
+PUNTOS_VAR = {
+    3: [('casa', 5, 0), ('cometa', 5, 0), ('casa', 5, 2), ('cometa', 5, 2), ('casa', 5, 3), ('cometa', 5, 1)],
+    4: [('estrella', 10, 0), ('flecha', 10, 0), ('casa', 10, 0), ('cometa', 10, 0), ('flecha', 10, 3), ('estrella', 10, 4)],
+    5: [('barco', 15, 0), ('cohete', 15, 0), ('arbol', 15, 0), ('flecha', 15, 0), ('casa', 15, 0), ('estrella', 15, 0)],
+    6: [('pez', 20, 0), ('corazon', 20, 0), ('barco', 20, 0), ('cohete', 20, 0), ('arbol', 20, 0), ('estrella', 20, 0)],
+    7: [('corazon', 20, 0), ('pez', 20, 0), ('barco', 20, 0), ('estrella', 20, 0), ('cohete', 20, 0), ('arbol', 20, 0)],
+}
+
+
 def d_puntos(edad):
-    cfg = {3: ('casa', 5, 1), 4: ('estrella', 10, 1), 5: ('barco', 15, 1), 6: ('pez', 20, 1), 7: ('corazon', 20, 2)}[edad]
-    dib, n, paso = cfg
+    lista = PUNTOS_VAR[edad]
+    dib, n, rot = lista[SEMILLA[0] % len(lista)]
+    paso = 2 if edad == 7 else 1
     pts = puntos_de(dib, n)
+    if rot:
+        pts = pts[rot:] + pts[:rot]
     d = DIBUJOS[dib]
     return dict(dibujo=dib, nombre=d['nombre'], art=d['art'], color=d['color'], pts=pts,
                 etiquetas=[paso * (i + 1) for i in range(n)], paso=paso)
@@ -212,33 +227,50 @@ def d_sopa(edad):
 
 
 # =============================================================== Pinta por números
-def _escena_casita():
-    return dict(titulo='La casita', paleta=[dict(n=1, c='rojo'), dict(n=2, c='amarillo'), dict(n=3, c='azul')], regiones=[
-        dict(forma=poly([[12, 52], [50, 20], [88, 52]], None), k=1), dict(forma=rect(66, 26, 10, 18, 1, None), k=1),
-        dict(forma=rect(20, 52, 60, 40, 1, None), k=2), dict(forma=circ(84, 14, 9, None), k=2),
-        dict(forma=rect(62, 66, 16, 26, 1, None), k=3), dict(forma=rect(25, 55, 12, 11, 1, None), k=3),
-        dict(forma=rect(42, 55, 12, 11, 1, None), k=3)])
-
-
-def _escena_barco():
-    return dict(titulo='El barquito', paleta=[dict(n=1, c='rojo'), dict(n=2, c='azul'), dict(n=3, c='amarillo'), dict(n=4, c='verde'), dict(n=5, c='naranja')], regiones=[
-        dict(forma=circ(84, 14, 9, None), k=3), dict(forma=poly([[48, 12], [48, 58], [18, 58]], None), k=3),
-        dict(forma=poly([[54, 22], [54, 58], [82, 58]], None), k=5), dict(forma=poly([[48, 12], [48, 4], [60, 8]], None), k=1),
-        dict(forma=poly([[12, 62], [88, 62], [76, 84], [24, 84]], None), k=1), dict(forma=rect(0, 84, 100, 16, 0, None), k=2),
-        dict(forma=poly(ell(18, 76, 8, 4, 16), None), k=4), dict(forma=poly(ell(88, 92, 9, 4, 16), None), k=4)])
-
-
-def _escena_jardin():
-    return dict(titulo='El jardín de sumas', paleta=[dict(n=2, c='rosa'), dict(n=3, c='azul'), dict(n=4, c='verde'), dict(n=5, c='amarillo'), dict(n=6, c='naranja')], regiones=[
-        dict(forma=circ(86, 14, 10, None), k=6, label='5 + 1'),
-        dict(forma=circ(24, 40, 14, None), k=2, label='1 + 1'), dict(forma=rect(21, 54, 6, 38, 1, None), k=4, label='3 + 1'),
-        dict(forma=circ(52, 28, 14, None), k=3, label='2 + 1'), dict(forma=rect(49, 42, 6, 50, 1, None), k=4, label='2 + 2'),
-        dict(forma=circ(80, 46, 14, None), k=5, label='1 + 4'), dict(forma=rect(77, 60, 6, 32, 1, None), k=4, label='1 + 3'),
-        dict(forma=rect(0, 92, 100, 8, 0, None), k=4, label='2 + 2')])
+# cada región: (forma, grupo 0..4). Los grupos se convierten en números/colores según la edad.
+ESCENAS = [
+    ('La casita', [
+        (poly([[12, 52], [50, 20], [88, 52]], None), 0), (rect(66, 26, 10, 18, 1, None), 0), (rect(20, 52, 60, 40, 1, None), 1),
+        (circ(84, 14, 9, None), 2), (rect(62, 66, 16, 26, 1, None), 3), (rect(25, 55, 12, 11, 1, None), 4), (rect(42, 55, 12, 11, 1, None), 4)]),
+    ('El barquito', [
+        (circ(84, 14, 9, None), 2), (poly([[48, 12], [48, 58], [18, 58]], None), 2), (poly([[54, 22], [54, 58], [82, 58]], None), 3),
+        (poly([[48, 12], [48, 4], [60, 8]], None), 0), (poly([[12, 62], [88, 62], [76, 84], [24, 84]], None), 0), (rect(0, 84, 100, 16, 0, None), 1),
+        (poly(ell(18, 76, 8, 4, 16), None), 4), (poly(ell(88, 92, 9, 4, 16), None), 4)]),
+    ('El jardín', [
+        (circ(86, 14, 10, None), 4), (circ(24, 40, 14, None), 0), (rect(21, 54, 6, 38, 1, None), 2), (circ(52, 28, 14, None), 1),
+        (rect(49, 42, 6, 50, 1, None), 2), (circ(80, 46, 14, None), 3), (rect(77, 60, 6, 32, 1, None), 2), (rect(0, 92, 100, 8, 0, None), 2)]),
+    ('El cohete', [
+        (poly([[34, 46], [10, 84], [34, 76]], None), 1), (poly([[66, 46], [90, 84], [66, 76]], None), 1), (poly([[50, 6], [67, 30], [67, 72], [33, 72], [33, 30]], None), 0),
+        (circ(50, 40, 9, None), 2), (poly([[36, 72], [64, 72], [50, 99]], None), 3), (circ(86, 18, 9, None), 4), (circ(14, 24, 8, None), 4), (circ(84, 56, 6, None), 4)]),
+    ('El pez', [
+        (rect(0, 88, 100, 12, 0, None), 4), (poly([[76, 50], [96, 28], [96, 72]], None), 1),
+        (poly(ell(46, 52, 32, 22, 30), None), 0), (poly([[38, 32], [52, 16], [62, 34]], None), 1), (circ(32, 46, 5, None), 2),
+        (circ(86, 20, 7, None), 3), (circ(72, 10, 4.5, None), 3)]),
+]
+COLORES_PINTA = ['rojo', 'amarillo', 'azul', 'verde', 'naranja', 'rosa', 'morado']
 
 
 def d_pinta(edad):
-    return {3: _escena_casita, 4: _escena_barco, 5: _escena_jardin}[edad]()
+    r = rng('pinta', edad)
+    titulo, regs = ESCENAS[SEMILLA[0] % len(ESCENAS)]
+    if edad == 3:
+        ngr, base = 3, 1
+    elif edad == 4:
+        ngr, base = 5, 1
+    else:
+        ngr, base = 5, 2
+    num = lambda g: g % ngr + base
+    cols = r.sample(COLORES_PINTA, ngr)
+    paleta = [dict(n=base + i, c=cols[i]) for i in range(ngr)]
+    regiones = []
+    for forma, g in regs:
+        k = num(g)
+        reg = dict(forma=forma, k=k)
+        if edad == 5:
+            a = r.randint(1, k - 1)
+            reg['label'] = f'{a} + {k - a}'
+        regiones.append(reg)
+    return dict(titulo=titulo + (' de sumas' if edad == 5 else ''), paleta=paleta, regiones=regiones)
 
 
 # =============================================================== Cazadores de figuras
@@ -296,8 +328,12 @@ def d_memoria(edad):
         for n in r.sample(range(1, 6), 4):
             pares.append(dict(a=dict(k='num', v=n), b=dict(k='objs', n=n, fig=r.choice(list(FIGURAS)))))
     elif edad == 5:
-        for g in ['circulo', 'cuadrado', 'triangulo', 'rectangulo', 'rombo', 'hexagono']:
-            pares.append(dict(a=dict(k='geo', g=g), b=dict(k='txt', v=GEO_NOMBRE[g])))
+        if SEMILLA[0] % 2 == 0:
+            for g in r.sample(GEO, 6):
+                pares.append(dict(a=dict(k='geo', g=g), b=dict(k='txt', v=GEO_NOMBRE[g])))
+        else:
+            for n in r.sample(range(1, 11), 6):
+                pares.append(dict(a=dict(k='num', v=n), b=dict(k='objs', n=n, fig=r.choice(list(FIGURAS)))))
     elif edad == 6:
         usados = set()
         while len(pares) < 6:
@@ -351,6 +387,6 @@ ACTIVIDADES = [
          instr={3: 'Toca las figuras que te pida cada ronda.', 4: 'Toca solo las figuras que te pida cada ronda.', 5: 'Encuentra todas las figuras que te pida cada ronda.', 6: 'Cuenta los lados y toca las figuras que cumplan la regla.'}),
     dict(id='memoria', nombre='Memoria matemática', tipo='Memoria y lógica', edades=[3, 4, 5, 6, 7], color='sun', icono='memoria', gen=d_memoria, tiempo='4 min',
          desc='Descubre las parejas: número y cantidad, figura y nombre, operación y resultado.',
-         objetivo={3: 'Relacionar el número con su cantidad (1 a 3).', 4: 'Relacionar el número con su cantidad (1 a 5).', 5: 'Relacionar figuras geométricas con su nombre.', 6: 'Relacionar sumas con su resultado.', 7: 'Relacionar multiplicaciones con su resultado.'},
-         instr={3: 'Voltea dos cartas. Busca el número y su cantidad.', 4: 'Voltea dos cartas. Busca el número y sus dibujos.', 5: 'Voltea dos cartas y busca cada figura con su nombre.', 6: 'Voltea dos cartas y une cada suma con su resultado.', 7: 'Voltea dos cartas y une cada multiplicación con su resultado.'}),
+         objetivo={3: 'Relacionar el número con su cantidad (1 a 3).', 4: 'Relacionar el número con su cantidad (1 a 5).', 5: 'Relacionar figuras con su nombre y números con su cantidad.', 6: 'Relacionar sumas con su resultado.', 7: 'Relacionar multiplicaciones con su resultado.'},
+         instr={3: 'Voltea dos cartas. Busca el número y su cantidad.', 4: 'Voltea dos cartas. Busca el número y sus dibujos.', 5: 'Voltea dos cartas y busca cada pareja: figura y nombre, o número y dibujos.', 6: 'Voltea dos cartas y une cada suma con su resultado.', 7: 'Voltea dos cartas y une cada multiplicación con su resultado.'}),
 ]
