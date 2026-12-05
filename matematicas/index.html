@@ -631,12 +631,21 @@ main{overflow-x:clip}
 .fr h3{font-size:24px}.fr p{font-size:15px;color:var(--ink-2)}
 
 /* familias */
-.fam{margin-top:30px;background:#fff;border:2px solid var(--ink);border-radius:30px;padding:24px;display:grid;gap:18px}
-@media(min-width:900px){.fam{grid-template-columns:.7fr 1.3fr;padding:32px}}
-.fam select{width:100%;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;font:600 16px/1.3 var(--body);background:var(--cream);color:var(--ink)}
-.fam dl{margin:0;display:grid;gap:12px}
-.fam dt{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:4px}
-.fam dd{margin:0;font-size:15.5px;line-height:1.5}
+.fam{margin-top:30px;background:var(--sun);border:2px solid var(--ink);border-radius:30px;padding:22px;display:grid;gap:22px;box-shadow:0 6px 0 rgba(32,45,74,.14)}
+@media(min-width:900px){.fam{grid-template-columns:.8fr 1.2fr;padding:30px;align-items:start}}
+.fq{display:block;margin:0 0 10px;font:800 18px/1.2 var(--display);color:var(--ink)}
+.fam select{width:100%;border:2px solid var(--ink);border-radius:16px;padding:14px 16px;font:700 17px/1.3 var(--body);background:#fff;color:var(--ink);box-shadow:0 4px 0 var(--ink);cursor:pointer}
+.fam select optgroup{font:800 14px var(--body);color:var(--ink-2);background:#F4EEE4;font-style:normal}
+.fam select option{font:600 16px var(--body);color:var(--ink);background:#fff;padding:6px 10px}
+.fl{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:18px}
+.fth{margin-top:16px;border:2px solid var(--ink);border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:var(--sky)}
+.fth svg{width:100%;height:100%;display:block}
+.ftit{margin:14px 0 10px;font:800 24px/1.15 var(--display)}
+.fbs{display:grid;gap:12px}
+.fb{display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--ink);border-left:10px solid var(--c);border-radius:20px;padding:14px 16px}
+.fb .fi{flex:0 0 46px;height:46px;border-radius:14px;background:var(--t);border:2px solid var(--ink);display:grid;place-items:center;font-size:24px}
+.fb h4{margin:0 0 4px;font:800 16px/1.2 var(--display)}
+.fb p{margin:0;font-size:15.5px;line-height:1.5;color:var(--ink-2)}
 
 /* ventana de juego */
 .gov{position:fixed;inset:0;z-index:90;background:rgba(32,45,74,.62);display:none;padding:10px}
@@ -2101,10 +2110,18 @@ const FREE = [
 function renderFam(sel){
   const gs = visibleGames(); if (!gs.length){ $('#fam').innerHTML = ''; return; }
   const g = gs.find(x => x.id === sel) || gs[0], f = g.fam || {};
-  $('#fam').innerHTML = `<div><label for="fam-sel" style="font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);display:block;margin-bottom:8px">Elige un juego</label>
-    <select id="fam-sel">${gs.map(x => `<option value="${esc(x.id)}" ${x.id === g.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select>
-    <div class="mchips" style="margin-top:14px"><span>${esc(agesTxt(g))}</span><span>${esc(catById(g.cat).nombre)}</span><span class="lv" style="--t2:${col(lvlById(g.nivel).col)[1]}">${esc(lvlById(g.nivel).nombre)}</span></div></div>
-    <dl><div><dt>Habilidad que trabaja</dt><dd>${esc(g.habilidad)}</dd></div><div><dt>Meta de aprendizaje</dt><dd>${esc(f.meta || '')}</dd></div><div><dt>Cómo acompañar</dt><dd>${esc(f.acompanar || '')}</dd></div><div><dt>Materiales para casa o aula</dt><dd>${esc(f.materiales || '')}</dd></div><div><dt>Qué observar</dt><dd>${esc(f.observar || '')}</dd></div></dl>`;
+  const grupos = DATA.cats.map(c => ({c, l: gs.filter(x => x.cat === c.id)})).filter(x => x.l.length);
+  const opts = grupos.map(x => `<optgroup label="${esc(x.c.nombre)}">${x.l.map(y => `<option value="${esc(y.id)}" ${y.id === g.id ? 'selected' : ''}>${esc(y.titulo)}</option>`).join('')}</optgroup>`).join('');
+  const arte = (PORTADAS[g.portada] ? PORTADAS[g.portada]() : catScene(g.cat));
+  const bloques = [
+    ['Habilidad que trabaja', g.habilidad, 'sky', '🎯'], ['Meta de aprendizaje', f.meta, 'mint', '🌱'], ['Cómo acompañar', f.acompanar, 'sun', '🤝'],
+    ['Materiales para casa o aula', f.materiales, 'rose', '✂️'], ['Qué observar', f.observar, 'lilac', '👀']
+  ].map(([t, d, c, ic]) => `<div class="fb" style="--t:${col(c)[0]};--c:${col(c)[1]}"><span class="fi" aria-hidden="true">${ic}</span><div><h4>${t}</h4><p>${esc(d || '—')}</p></div></div>`).join('');
+  $('#fam').innerHTML = `<div class="fl"><label for="fam-sel" class="fq">1 · Elige un juego</label>
+    <select id="fam-sel">${opts}</select>
+    <div class="fth" aria-hidden="true">${arte}</div><h4 class="ftit">${esc(g.titulo)}</h4>
+    <div class="mchips"><span>${esc(agesTxt(g))}</span><span>${esc(catById(g.cat).nombre)}</span><span class="lv" style="--t2:${col(lvlById(g.nivel).col)[1]}">${esc(lvlById(g.nivel).nombre)}</span></div></div>
+    <div class="fr2"><p class="fq">2 · Así acompañas</p><div class="fbs">${bloques}</div></div>`;
 }
 function renderAll(){
   const fs = $('#fam-sel') ? $('#fam-sel').value : null;
