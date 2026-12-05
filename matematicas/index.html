@@ -632,12 +632,18 @@ main{overflow-x:clip}
 
 /* familias */
 .fam{margin-top:30px;background:var(--sun);border:2px solid var(--ink);border-radius:30px;padding:22px;display:grid;gap:22px;box-shadow:0 6px 0 rgba(32,45,74,.14)}
-@media(min-width:900px){.fam{grid-template-columns:.8fr 1.2fr;padding:30px;align-items:start}}
+@media(min-width:900px){.fam{padding:30px}.fl+.fr2{}.fam{grid-template-columns:.8fr 1.2fr}.fp{grid-column:1/-1}}
+.fp{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:16px 18px}
 .fq{display:block;margin:0 0 10px;font:800 18px/1.2 var(--display);color:var(--ink)}
-.fam select{width:100%;border:2px solid var(--ink);border-radius:16px;padding:14px 16px;font:700 17px/1.3 var(--body);background:#fff;color:var(--ink);box-shadow:0 4px 0 var(--ink);cursor:pointer}
-.fam select optgroup{font:800 14px var(--body);color:var(--ink-2);background:#F4EEE4;font-style:normal}
-.fam select option{font:600 16px var(--body);color:var(--ink);background:#fff;padding:6px 10px}
-.fl{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:18px}
+.fts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.ft{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:6px 11px;font:800 13px/1 var(--body);color:var(--ink);cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.ft i{font:700 11px/1 var(--mono);font-style:normal;background:var(--cream);border-radius:999px;padding:3px 6px}
+.ft[aria-pressed="true"]{background:var(--ink);color:#fff}.ft[aria-pressed="true"] i{background:var(--sun-d);color:var(--ink)}
+.fgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;max-height:172px;overflow-y:auto;padding:2px 4px 6px 2px;scrollbar-width:thin}
+.fg{text-align:left;border:2px solid #D9DEE8;background:#fff;border-radius:12px;padding:9px 12px;font:700 15px/1.25 var(--body);color:var(--ink);cursor:pointer}
+.fg:hover{border-color:var(--ink);background:#FFFAEB}
+.fg[aria-pressed="true"]{border-color:var(--ink);background:var(--sun-d);box-shadow:0 3px 0 var(--ink)}
+.fl{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:18px;align-self:start}
 .fth{margin-top:16px;border:2px solid var(--ink);border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:var(--sky)}
 .fth svg{width:100%;height:100%;display:block}
 .ftit{margin:14px 0 10px;font:800 24px/1.15 var(--display)}
@@ -2107,24 +2113,29 @@ const FREE = [
 ];
 
 /* familias */
+const FAM = {sel: null, cat: null};
 function renderFam(sel){
   const gs = visibleGames(); if (!gs.length){ $('#fam').innerHTML = ''; return; }
-  const g = gs.find(x => x.id === sel) || gs[0], f = g.fam || {};
+  if (sel) FAM.sel = sel;
+  const g = gs.find(x => x.id === FAM.sel) || gs[0], f = g.fam || {};
+  FAM.sel = g.id; if (!FAM.cat || !gs.some(x => x.cat === FAM.cat)) FAM.cat = g.cat;
   const grupos = DATA.cats.map(c => ({c, l: gs.filter(x => x.cat === c.id)})).filter(x => x.l.length);
-  const opts = grupos.map(x => `<optgroup label="${esc(x.c.nombre)}">${x.l.map(y => `<option value="${esc(y.id)}" ${y.id === g.id ? 'selected' : ''}>${esc(y.titulo)}</option>`).join('')}</optgroup>`).join('');
+  const tabs = grupos.map(x => `<button type="button" class="ft" data-fcat="${esc(x.c.id)}" aria-pressed="${x.c.id === FAM.cat}">${esc(x.c.nombre)}<i>${x.l.length}</i></button>`).join('');
+  const lista = (grupos.find(x => x.c.id === FAM.cat) || grupos[0]).l.map(y => `<button type="button" class="fg" data-fgame="${esc(y.id)}" aria-pressed="${y.id === g.id}">${esc(y.titulo)}</button>`).join('');
   const arte = (PORTADAS[g.portada] ? PORTADAS[g.portada]() : catScene(g.cat));
   const bloques = [
     ['Habilidad que trabaja', g.habilidad, 'sky', '🎯'], ['Meta de aprendizaje', f.meta, 'mint', '🌱'], ['Cómo acompañar', f.acompanar, 'sun', '🤝'],
     ['Materiales para casa o aula', f.materiales, 'rose', '✂️'], ['Qué observar', f.observar, 'lilac', '👀']
   ].map(([t, d, c, ic]) => `<div class="fb" style="--t:${col(c)[0]};--c:${col(c)[1]}"><span class="fi" aria-hidden="true">${ic}</span><div><h4>${t}</h4><p>${esc(d || '—')}</p></div></div>`).join('');
-  $('#fam').innerHTML = `<div class="fl"><label for="fam-sel" class="fq">1 · Elige un juego</label>
-    <select id="fam-sel">${opts}</select>
+  $('#fam').innerHTML = `<div class="fp"><p class="fq">1 · Elige un juego</p>
+    <div class="fts" role="group" aria-label="Mundos">${tabs}</div><div class="fgs" role="group" aria-label="Juegos">${lista}</div></div>
+    <div class="fl">
     <div class="fth" aria-hidden="true">${arte}</div><h4 class="ftit">${esc(g.titulo)}</h4>
     <div class="mchips"><span>${esc(agesTxt(g))}</span><span>${esc(catById(g.cat).nombre)}</span><span class="lv" style="--t2:${col(lvlById(g.nivel).col)[1]}">${esc(lvlById(g.nivel).nombre)}</span></div></div>
-    <div class="fr2"><p class="fq">2 · Así acompañas</p><div class="fbs">${bloques}</div></div>`;
+    <div class="fr2"><p class="fq">2 · Así acompañas · <span id="fnom">${esc(g.titulo)}</span></p><div class="fbs">${bloques}</div></div>`;
 }
 function renderAll(){
-  const fs = $('#fam-sel') ? $('#fam-sel').value : null;
+  const fs = FAM.sel;
   renderHero(); renderCats(); renderFilters(); renderGames(); buildWheel(); renderReto(); renderLogros(); renderVideos(); renderMats(); renderMateriales(); renderFree(); renderFam(fs); updateStars();
   $$('[data-nombre-corto]').forEach(e => e.textContent = CONFIG.nombreCorto);
 }
@@ -2753,7 +2764,10 @@ document.addEventListener('click', e => {
 });
 $('#ab').addEventListener('input', e => { if (e.target.dataset.list && e.target.type !== 'file' && e.target.tagName !== 'SELECT' && e.target.type !== 'checkbox') setField(e.target); });
 $('#ab').addEventListener('change', e => { if (e.target.dataset.list) setField(e.target); });
-document.addEventListener('change', e => { if (e.target.id === 'fam-sel') renderFam(e.target.value); });
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-fcat]'); if (c){ FAM.cat = c.dataset.fcat; renderFam(); return; }
+  const g = e.target.closest('[data-fgame]'); if (g) renderFam(g.dataset.fgame);
+});
 document.addEventListener('keydown', e => {
   if (e.key !== 'Escape') return;
   if ($('#vm').classList.contains('open')) closeVM();
