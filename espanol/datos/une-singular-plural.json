@@ -1,0 +1,34 @@
+{
+ "id": "une-singular-plural",
+ "titulo": "Une singular con plural",
+ "grado": "3º",
+ "tema": "singular-plural",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "lápiz",
+   "etiqueta": "lápices"
+  },
+  {
+   "visual": "flor",
+   "etiqueta": "flores"
+  },
+  {
+   "visual": "luz",
+   "etiqueta": "luces"
+  },
+  {
+   "visual": "papel",
+   "etiqueta": "papeles"
+  },
+  {
+   "visual": "pez",
+   "etiqueta": "peces"
+  },
+  {
+   "visual": "canción",
+   "etiqueta": "canciones"
+  }
+ ]
+}

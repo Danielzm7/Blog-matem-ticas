@@ -1,0 +1,34 @@
+{
+ "id": "une-mayusculas",
+ "titulo": "Une mayúsculas con minúsculas",
+ "grado": "1º y 2º",
+ "tema": "mayusculas",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "MESA",
+   "etiqueta": "mesa"
+  },
+  {
+   "visual": "SOL",
+   "etiqueta": "sol"
+  },
+  {
+   "visual": "LUNA",
+   "etiqueta": "luna"
+  },
+  {
+   "visual": "PATO",
+   "etiqueta": "pato"
+  },
+  {
+   "visual": "NUBE",
+   "etiqueta": "nube"
+  },
+  {
+   "visual": "RIO",
+   "etiqueta": "río"
+  }
+ ]
+}

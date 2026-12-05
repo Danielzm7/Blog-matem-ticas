@@ -1,0 +1,34 @@
+{
+ "id": "une-palabra-imagen",
+ "titulo": "Une cada dibujo con su nombre",
+ "grado": "Preescolar y 1º",
+ "tema": "vocabulario",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "🍎",
+   "etiqueta": "manzana"
+  },
+  {
+   "visual": "🐶",
+   "etiqueta": "perro"
+  },
+  {
+   "visual": "🚌",
+   "etiqueta": "bus"
+  },
+  {
+   "visual": "🌻",
+   "etiqueta": "flor"
+  },
+  {
+   "visual": "⚽",
+   "etiqueta": "pelota"
+  },
+  {
+   "visual": "🍞",
+   "etiqueta": "pan"
+  }
+ ]
+}

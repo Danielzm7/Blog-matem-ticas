@@ -1,0 +1,76 @@
+{
+ "id": "comprension-inferencias",
+ "titulo": "Lectura: lo que el texto no dice",
+ "grado": "4º y 5º",
+ "tema": "comprension",
+ "mecanica": "cuestionario",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "Sara llegó a la escuela con los zapatos llenos de barro y el paraguas roto. Se sacudió el cabello y colgó el abrigo empapado en la percha.",
+   "pregunta": "¿Qué pasó ese día en el camino?",
+   "opciones": [
+    "Hacía un sol radiante",
+    "Llovía con fuerza",
+    "Había mucha niebla"
+   ],
+   "correcta": 1,
+   "tipo": "inferencia"
+  },
+  {
+   "texto": "Mateo miró el reloj por tercera vez. Faltaban pocos minutos para el timbre y todavía le quedaban dos ejercicios. Apretó el lápiz y escribió más rápido.",
+   "pregunta": "¿Qué significa «apretó el lápiz»?",
+   "opciones": [
+    "Que estaba tranquilo",
+    "Que tenía prisa y se concentró",
+    "Que quería dormirse"
+   ],
+   "correcta": 1,
+   "tipo": "vocabulario"
+  },
+  {
+   "texto": "La abuela abrió la ventana y olió el aire. «Hoy habrá tormenta», dijo, mientras recogía la ropa del tendedero a toda prisa.",
+   "pregunta": "¿Por qué la abuela recogió la ropa?",
+   "opciones": [
+    "Porque ya estaba seca",
+    "Porque creía que iba a llover",
+    "Porque quería lavarla otra vez"
+   ],
+   "correcta": 1,
+   "tipo": "inferencia"
+  },
+  {
+   "texto": "El río Claro nace en lo alto de la montaña. Al principio es un hilo de agua; después, con otros arroyos, se vuelve ancho y llega al mar.",
+   "pregunta": "¿Dónde termina el río Claro?",
+   "opciones": [
+    "En la montaña",
+    "En un lago pequeño",
+    "En el mar"
+   ],
+   "correcta": 2,
+   "tipo": "literal"
+  },
+  {
+   "texto": "Un huerto escolar necesita luz, agua y cuidado. Los niños de quinto riegan las plantas por la mañana y arrancan la maleza los viernes.",
+   "pregunta": "¿Cuál sería un buen título para el texto?",
+   "opciones": [
+    "Los viernes de quinto",
+    "Cómo cuidar el huerto escolar",
+    "El agua del mar"
+   ],
+   "correcta": 1,
+   "tipo": "idea principal"
+  },
+  {
+   "texto": "La palabra «veloz» se usa para algo que se mueve muy rápido: el guepardo es un animal veloz y la bicicleta de Julián también lo es.",
+   "pregunta": "¿Qué palabra significa lo contrario de «veloz»?",
+   "opciones": [
+    "Ligero",
+    "Lento",
+    "Fuerte"
+   ],
+   "correcta": 1,
+   "tipo": "vocabulario"
+  }
+ ]
+}

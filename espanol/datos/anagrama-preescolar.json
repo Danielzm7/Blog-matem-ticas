@@ -1,0 +1,42 @@
+{
+ "id": "anagrama-preescolar",
+ "titulo": "Ordena las letras: palabras cortas",
+ "grado": "Preescolar",
+ "tema": "lectura-letras",
+ "mecanica": "anagrama",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🐻",
+   "palabra": "oso"
+  },
+  {
+   "imagen": "☀️",
+   "palabra": "sol"
+  },
+  {
+   "imagen": "🍞",
+   "palabra": "pan"
+  },
+  {
+   "imagen": "🐟",
+   "palabra": "pez"
+  },
+  {
+   "imagen": "🌊",
+   "palabra": "mar"
+  },
+  {
+   "imagen": "🐭",
+   "palabra": "rata"
+  },
+  {
+   "imagen": "🌙",
+   "palabra": "luna"
+  },
+  {
+   "imagen": "🍎",
+   "palabra": "uva"
+  }
+ ]
+}

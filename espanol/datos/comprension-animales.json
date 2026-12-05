@@ -1,0 +1,65 @@
+{
+ "id": "comprension-animales",
+ "titulo": "Lee y responde: animales",
+ "grado": "1º y 2º",
+ "tema": "comprension",
+ "mecanica": "cuestionario",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "Bruno es un perro grande y peludo. Todas las mañanas corre por el parque y le ladra a las palomas, pero nunca les hace daño.",
+   "pregunta": "¿Qué hace Bruno por las mañanas?",
+   "opciones": [
+    "Duerme en su cama",
+    "Corre por el parque",
+    "Nada en el río"
+   ],
+   "correcta": 1,
+   "tipo": "literal"
+  },
+  {
+   "texto": "La tortuga Tina camina muy despacio. Mientras sus amigos ya llegaron al lago, ella todavía va por la mitad del camino, pero no se rinde.",
+   "pregunta": "¿Cómo camina Tina?",
+   "opciones": [
+    "Muy rápido",
+    "Dando saltos",
+    "Muy despacio"
+   ],
+   "correcta": 2,
+   "tipo": "literal"
+  },
+  {
+   "texto": "En el gallinero, la gallina Clara cuida cinco huevos. Los calienta con sus plumas y no se levanta ni para comer.",
+   "pregunta": "¿Cuántos huevos cuida Clara?",
+   "opciones": [
+    "Tres",
+    "Cinco",
+    "Siete"
+   ],
+   "correcta": 1,
+   "tipo": "literal"
+  },
+  {
+   "texto": "Cuando llueve, los caracoles salen de sus escondites. Les gusta el agua porque su cuerpo necesita estar húmedo.",
+   "pregunta": "¿Cuándo salen los caracoles?",
+   "opciones": [
+    "Cuando llueve",
+    "Cuando hace calor",
+    "Cuando es de noche"
+   ],
+   "correcta": 0,
+   "tipo": "literal"
+  },
+  {
+   "texto": "Mimí, la gata, se esconde debajo de la mesa cuando suena el trueno. Tiene las orejas pegadas a la cabeza y no quiere salir.",
+   "pregunta": "¿Cómo se siente Mimí?",
+   "opciones": [
+    "Con miedo",
+    "Muy contenta",
+    "Con hambre"
+   ],
+   "correcta": 0,
+   "tipo": "inferencia"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "ahorcado-animales",
+ "titulo": "Ahorcado con globos: animales",
+ "grado": "1º",
+ "tema": "lectura-palabras",
+ "mecanica": "ahorcado",
+ "tiempo": null,
+ "items": [
+  {
+   "pista": "Hace «miau» y le gusta la leche.",
+   "palabra": "gato",
+   "imagen": "🐱"
+  },
+  {
+   "pista": "Vive en el agua y tiene aletas.",
+   "palabra": "pez",
+   "imagen": "🐟"
+  },
+  {
+   "pista": "Es el rey de la selva.",
+   "palabra": "león",
+   "imagen": "🦁"
+  },
+  {
+   "pista": "Da la lana para los abrigos.",
+   "palabra": "oveja",
+   "imagen": "🐑"
+  },
+  {
+   "pista": "Salta y le encantan las zanahorias.",
+   "palabra": "conejo",
+   "imagen": "🐰"
+  },
+  {
+   "pista": "Es muy grande y tiene trompa.",
+   "palabra": "elefante",
+   "imagen": "🐘"
+  },
+  {
+   "pista": "Nos da huevos y canta: «cocorocó».",
+   "palabra": "gallina",
+   "imagen": "🐔"
+  },
+  {
+   "pista": "Tiene rayas negras y blancas.",
+   "palabra": "cebra",
+   "imagen": "🦓"
+  }
+ ],
+ "globos": 7
+}

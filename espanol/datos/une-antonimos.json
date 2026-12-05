@@ -1,0 +1,34 @@
+{
+ "id": "une-antonimos",
+ "titulo": "Une los antónimos",
+ "grado": "3º, 4º y 5º",
+ "tema": "antonimos",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "grande",
+   "etiqueta": "pequeño"
+  },
+  {
+   "visual": "alto",
+   "etiqueta": "bajo"
+  },
+  {
+   "visual": "rápido",
+   "etiqueta": "lento"
+  },
+  {
+   "visual": "día",
+   "etiqueta": "noche"
+  },
+  {
+   "visual": "alegre",
+   "etiqueta": "triste"
+  },
+  {
+   "visual": "limpio",
+   "etiqueta": "sucio"
+  }
+ ]
+}

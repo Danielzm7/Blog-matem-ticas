@@ -1,0 +1,43 @@
+{
+ "id": "ahorcado-escuela",
+ "titulo": "Ahorcado con globos: la escuela",
+ "grado": "3º",
+ "tema": "ortografia",
+ "mecanica": "ahorcado",
+ "tiempo": null,
+ "items": [
+  {
+   "pista": "Se usa para escribir y se borra con la goma.",
+   "palabra": "lápiz"
+  },
+  {
+   "pista": "Lugar donde se guardan los libros.",
+   "palabra": "biblioteca"
+  },
+  {
+   "pista": "Persona que enseña en el colegio.",
+   "palabra": "maestro"
+  },
+  {
+   "pista": "Se escribe en ella con tiza o marcador.",
+   "palabra": "pizarra"
+  },
+  {
+   "pista": "Hora de jugar en el patio.",
+   "palabra": "recreo"
+  },
+  {
+   "pista": "Libro donde se escriben las tareas.",
+   "palabra": "cuaderno"
+  },
+  {
+   "pista": "Mapa redondo que representa la Tierra.",
+   "palabra": "globo"
+  },
+  {
+   "pista": "Instrumento para trazar líneas rectas.",
+   "palabra": "regla"
+  }
+ ],
+ "globos": 7
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Español | Semillas de Conocimiento</title>
+<meta name="description" content="Juegos de español para niños: lectura, vocabulario, ortografía y comprensión, de preescolar a quinto.">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/espanol/espanol.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/">← Semillas de Conocimiento</a><a class="btn sol" href="/matematicas/">Matemáticas</a></div></header>
+<main class="wrap">
+  <section class="hero"><span class="eyebrow">Español</span><h1>Jugamos con las palabras</h1>
+  <p>Lee, escribe y descubre. Elige el grado y encuentra juegos para practicar letras, palabras, ortografía y comprensión.</p>
+  <div class="grados" id="grados" role="group" aria-label="Grado"></div></section>
+  <section class="cat" id="cat" aria-live="polite"></section>
+  <section class="prox"><h2>Muy pronto</h2><p>Palabras magnéticas, sopa de letras con definiciones, abrecajas, observar y recordar, rueda de preguntas y cartas.</p></section>
+</main>
+<script src="/espanol/catalogo.js"></script>
+<script>
+(function(){
+var J = window.ESPANOL.juegos;
+var MEC = {cuestionario:['Comprensión','#BFE3F7'],'verdadero-falso':['Verdadero o falso','#C3EBDC'],ahorcado:['Ahorcado con globos','#FBC4C0'],anagrama:['Anagrama','#FCE4A6'],une:['Une las parejas','#D9D0F6']};
+var GR = ['Todos','Preescolar','1º','2º','3º','4º','5º'];
+var g = 'Todos';
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function pinta(){
+  document.getElementById('grados').innerHTML = GR.map(function(x){ return '<button type="button" data-g="' + x + '" aria-pressed="' + (x === g) + '">' + x + '</button>'; }).join('');
+  var l = J.filter(function(j){ return g === 'Todos' || j.grado.indexOf(g) >= 0; });
+  document.getElementById('cat').innerHTML = l.map(function(j){ var m = MEC[j.mecanica];
+    return '<article class="jc" style="--t:' + m[1] + '"><div class="art" aria-hidden="true">' + esc(j.icono) + '</div><div class="bd"><h3>' + esc(j.titulo) + '</h3><p>' + esc(j.desc) + '</p><div class="chips"><span>' + esc(j.grado) + '</span><span>' + m[0] + '</span></div><a class="btn dark" href="/espanol/jugar/?j=' + j.id + '">▶ Jugar</a></div></article>';
+  }).join('') || '<p>Todavía no hay juegos para este grado.</p>';
+}
+document.getElementById('grados').addEventListener('click', function(e){ var b = e.target.closest('button'); if (b){ g = b.dataset.g; pinta(); } });
+pinta();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+ "id": "vf-animales",
+ "titulo": "Verdadero o falso: animales y plantas",
+ "grado": "2º y 3º",
+ "tema": "verdadero-falso",
+ "mecanica": "verdadero-falso",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🐄",
+   "oracion": "La vaca nos da leche.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🦆",
+   "oracion": "El pato nace de un huevo.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🐧",
+   "oracion": "El pingüino vuela muy alto.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🐝",
+   "oracion": "Las abejas hacen miel.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🌵",
+   "oracion": "El cactus necesita mucha agua.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🐘",
+   "oracion": "El elefante es más pequeño que el ratón.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🦋",
+   "oracion": "La mariposa antes fue oruga.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🐢",
+   "oracion": "La tortuga lleva su casa en la espalda.",
+   "esVerdadera": true
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "anagrama-primero",
+ "titulo": "Ordena las letras: palabras y oraciones",
+ "grado": "1º y 2º",
+ "tema": "lectura-palabras",
+ "mecanica": "anagrama",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🏠",
+   "palabra": "casa"
+  },
+  {
+   "imagen": "🐸",
+   "palabra": "rana"
+  },
+  {
+   "imagen": "🚲",
+   "palabra": "bici"
+  },
+  {
+   "imagen": "🌳",
+   "palabra": "árbol"
+  },
+  {
+   "imagen": "🍌",
+   "palabra": "banana"
+  },
+  {
+   "imagen": "🐱",
+   "palabra": "el gato"
+  },
+  {
+   "imagen": "🌞",
+   "palabra": "sol hoy"
+  },
+  {
+   "imagen": "🐶",
+   "palabra": "mi perro"
+  }
+ ]
+}

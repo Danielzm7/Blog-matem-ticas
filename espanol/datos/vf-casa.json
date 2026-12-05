@@ -1,0 +1,50 @@
+{
+ "id": "vf-casa",
+ "titulo": "Verdadero o falso: la casa",
+ "grado": "Preescolar y 1º",
+ "tema": "verdadero-falso",
+ "mecanica": "verdadero-falso",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🏠",
+   "oracion": "La casa tiene techo.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🐟",
+   "oracion": "El pez vive en el agua.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🌞",
+   "oracion": "El sol sale de noche.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🚗",
+   "oracion": "El carro tiene alas.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🍎",
+   "oracion": "La manzana es una fruta.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🐱",
+   "oracion": "El gato ladra.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🌳",
+   "oracion": "El árbol tiene hojas.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "⚽",
+   "oracion": "La pelota es cuadrada.",
+   "esVerdadera": false
+  }
+ ]
+}
