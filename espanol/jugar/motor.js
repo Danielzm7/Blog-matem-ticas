@@ -11,6 +11,7 @@ function lee(k, d){ try { var v = localStorage.getItem(k); return v == null ? d 
 function guarda(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 
 /* ---------------- configuración (ajustable) ---------------- */
+var CONJUNTO = {une: 1, sopa: 1, magneticas: 1, abrecajas: 1, rueda: 1, cartas: 1};   // juegos de una sola pantalla (el total son los elementos del conjunto)
 var CONFIG = {pausaAcierto: 1400, pausaFallo: 2300, globos: 7};
 var NOMBRE = {cuestionario: 'Comprensión lectora', 'verdadero-falso': 'Verdadero o falso', ahorcado: 'Ahorcado con globos', anagrama: 'Anagrama', une: 'Une las parejas'};
 var INSTR = {cuestionario: 'Lee el texto y elige la respuesta.', 'verdadero-falso': 'Lee la oración, mira el dibujo y decide si es verdadera.', ahorcado: 'Toca las letras para adivinar la palabra. Cada error revienta un globo.', anagrama: 'Ordena las letras para formar la palabra. Toca o arrastra las fichas.', une: 'Arrastra cada nombre a su pareja, o toca el nombre y luego su casilla. Después toca «Enviar respuestas».'};
@@ -65,6 +66,7 @@ var ctx = {
   suena: function(n){ SON[n] && SON[n](); },
   msg: msg, esc: esc, baraja: baraja, norm: norm, config: CONFIG,
   error: function(){ E.errores++; },
+  datos: function(){ return E.datos; },
   fin: function(aciertos){ E.aciertos = aciertos; hud(); setTimeout(final, 1100); }
 };
 function siguiente(){
@@ -78,7 +80,7 @@ function siguiente(){
 }
 function inicia(){
   E.sesion++; clearTimeout(E.pend); E.idx = 0; E.aciertos = 0; E.errores = 0; E.seg = 0; E.bloq = false; E.pausado = false; $('#velo').hidden = true; $('#b-pausa').textContent = '⏸';
-  var m = E.juego.mecanica; E.conjunto = (m === 'une');
+  var m = E.juego.mecanica; E.conjunto = !!CONJUNTO[m];
   E.items = E.conjunto ? E.datos.items.slice() : baraja(E.datos.items);
   E.total = E.items.length; arranca(); siguiente();
 }
@@ -90,7 +92,7 @@ function final(){
   var estr = E.aciertos === E.total ? '🌟🌟🌟' : E.aciertos >= E.total * .6 ? '🌟🌟' : '🌟';
   var velo = $('#velo'); velo.hidden = false;
   velo.innerHTML = '<div class="tarj"><h2>' + (E.aciertos === E.total ? '¡Perfecto!' : '¡Terminaste!') + '</h2><div style="font-size:40px" aria-hidden="true">' + estr + '</div>'
-    + '<div class="stats"><div><b>' + E.aciertos + ' / ' + E.total + '</b><small>aciertos</small></div><div><b>' + fmt(E.seg) + '</b><small>tiempo</small></div></div>'
+    + '<div class="stats"><div><b>' + E.aciertos + ' / ' + E.total + '</b><small>aciertos</small></div><div><b>' + fmt(E.seg) + '</b><small>tiempo</small></div>' + (E.errores ? '<div><b>' + E.errores + '</b><small>intentos por mejorar</small></div>' : '') + '</div>'
     + (nuevo ? '<p><b>¡Nuevo mejor resultado!</b></p>' : '<p>Tu mejor: ' + M[id].a + ' de ' + E.total + ' en ' + fmt(M[id].s) + '.</p>')
     + '<div class="acs"><button class="btn verde" id="v-rep" type="button">Repetir</button><a class="btn" href="/espanol/">Elegir otro juego</a></div></div>';
   $('#v-rep').addEventListener('click', inicia); $('#v-rep').focus();
@@ -262,14 +264,16 @@ MEC.une = function(box, pares, c){
   dibuja();
 };
 
+window.EspanolMotor = {MEC: MEC, E: E, CONFIG: CONFIG, NOMBRE: NOMBRE, INSTR: INSTR, SON: SON, $: $, $$: $$, esc: esc, baraja: baraja, norm: norm, arrastrable: arrastrable, fmt: fmt, hud: hud};
+
 /* ---------------- arranque ---------------- */
 var id = new URLSearchParams(location.search).get('j');
 var ficha = (window.ESPANOL.juegos || []).filter(function(j){ return j.id === id; })[0];
 if (!ficha){ $('#t-tit').textContent = 'No encontramos este juego'; escena.innerHTML = '<p style="text-align:center"><a class="btn dark" href="/espanol/">Ver todos los juegos</a></p>'; }
 else {
   document.title = ficha.titulo + ' | Español | Semillas de Conocimiento';
-  $('#t-mec').textContent = NOMBRE[ficha.mecanica] + ' · ' + ficha.grado; $('#t-tit').textContent = ficha.titulo; E.juego = ficha;
-  fetch('/espanol/datos/' + id + '.json').then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(d){ E.datos = d; CONFIG.globos = d.globos || CONFIG.globos; inicia(); })
+  $('#t-tit').textContent = ficha.titulo; E.juego = ficha;
+  fetch('/espanol/datos/' + id + '.json').then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(d){ $('#t-mec').textContent = NOMBRE[ficha.mecanica] + ' · ' + ficha.grado; E.datos = d; CONFIG.globos = d.globos || CONFIG.globos; inicia(); })
     .catch(function(){ escena.innerHTML = '<p class="msg no">No pudimos cargar el juego. Revisa tu conexión e inténtalo otra vez.</p>'; });
 }
 /* ---------------- controles ---------------- */

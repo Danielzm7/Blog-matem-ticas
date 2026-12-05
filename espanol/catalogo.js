@@ -96,6 +96,102 @@ window.ESPANOL = {
    "mecanica": "une",
    "desc": "Cada palabra tiene una que significa lo contrario.",
    "icono": "↔️"
+  },
+  {
+   "id": "sopa-animales",
+   "titulo": "Sopa de animales",
+   "grado": "1º y 2º",
+   "mecanica": "sopa",
+   "desc": "Lee la pista y encuentra el animal escondido.",
+   "icono": "🔎"
+  },
+  {
+   "id": "sopa-naturaleza",
+   "titulo": "Sopa de la naturaleza",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "sopa",
+   "desc": "Definiciones más largas y palabras en tres direcciones.",
+   "icono": "🌿"
+  },
+  {
+   "id": "magneticas-ma-me-mi",
+   "titulo": "Palabras con sílabas",
+   "grado": "Preescolar y 1º",
+   "mecanica": "magneticas",
+   "desc": "Junta las sílabas para formar cada palabra.",
+   "icono": "🧲"
+  },
+  {
+   "id": "magneticas-c",
+   "titulo": "Sílabas con c",
+   "grado": "1º y 2º",
+   "mecanica": "magneticas",
+   "desc": "Arma palabras con ca, co, cu y ci.",
+   "icono": "🧩"
+  },
+  {
+   "id": "abrecajas-letras",
+   "titulo": "Abrecajas de letras",
+   "grado": "Preescolar y 1º",
+   "mecanica": "abrecajas",
+   "desc": "Abre cada caja y di una palabra con esa letra.",
+   "icono": "📦"
+  },
+  {
+   "id": "abrecajas-hablar",
+   "titulo": "Abrecajas para hablar",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "abrecajas",
+   "desc": "Retos orales de comprensión y expresión.",
+   "icono": "🗣️"
+  },
+  {
+   "id": "rueda-preguntas-1",
+   "titulo": "Rueda de preguntas",
+   "grado": "1º y 2º",
+   "mecanica": "rueda",
+   "desc": "Gira y responde preguntas sencillas en voz alta.",
+   "icono": "🎡"
+  },
+  {
+   "id": "rueda-preguntas-2",
+   "titulo": "Rueda de lectura",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "rueda",
+   "desc": "Preguntas para pensar sobre lo que leemos.",
+   "icono": "🎯"
+  },
+  {
+   "id": "cartas-palabras",
+   "titulo": "Cartas de palabras",
+   "grado": "Preescolar y 1º",
+   "mecanica": "cartas",
+   "desc": "Saca una carta y di la palabra en voz alta.",
+   "icono": "🃏"
+  },
+  {
+   "id": "cartas-cuentos",
+   "titulo": "Cartas para inventar",
+   "grado": "2º a 5º",
+   "mecanica": "cartas",
+   "desc": "Usa la carta para inventar una oración o un cuento.",
+   "icono": "✨"
+  },
+  {
+   "id": "observar-objetos",
+   "titulo": "Observar y recordar",
+   "grado": "Preescolar y 1º",
+   "mecanica": "observar",
+   "desc": "Mira lo que pasa y elige lo que viste.",
+   "icono": "👀"
+  },
+  {
+   "id": "observar-palabras",
+   "titulo": "Recuerda las palabras",
+   "grado": "2º a 5º",
+   "mecanica": "observar",
+   "desc": "Lee las palabras y luego elige las que viste.",
+   "icono": "📝"
   }
  ]
 };

@@ -1,0 +1,34 @@
+{
+ "id": "rueda-preguntas-2",
+ "titulo": "Rueda de lectura",
+ "grado": "3º, 4º y 5º",
+ "tema": "rueda-preguntas-2",
+ "mecanica": "rueda",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "Menciona un personaje de un cuento y cómo es."
+  },
+  {
+   "texto": "¿Qué es un sinónimo? Da un ejemplo."
+  },
+  {
+   "texto": "¿Qué significa «enorme»?"
+  },
+  {
+   "texto": "Di una oración con un adjetivo."
+  },
+  {
+   "texto": "¿Para qué sirve un título?"
+  },
+  {
+   "texto": "Cuenta con tus palabras un cuento corto."
+  },
+  {
+   "texto": "¿Qué palabra rima con «corazón»?"
+  },
+  {
+   "texto": "Di el plural de «lápiz»."
+  }
+ ]
+}

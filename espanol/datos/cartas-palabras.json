@@ -1,0 +1,50 @@
+{
+ "id": "cartas-palabras",
+ "titulo": "Cartas de palabras",
+ "grado": "Preescolar y 1º",
+ "tema": "cartas-palabras",
+ "mecanica": "cartas",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "sol",
+   "imagen": "☀️"
+  },
+  {
+   "texto": "luna",
+   "imagen": "🌙"
+  },
+  {
+   "texto": "mesa",
+   "imagen": "🪑"
+  },
+  {
+   "texto": "pelota",
+   "imagen": "⚽"
+  },
+  {
+   "texto": "libro",
+   "imagen": "📖"
+  },
+  {
+   "texto": "flor",
+   "imagen": "🌸"
+  },
+  {
+   "texto": "pan",
+   "imagen": "🍞"
+  },
+  {
+   "texto": "casa",
+   "imagen": "🏠"
+  },
+  {
+   "texto": "árbol",
+   "imagen": "🌳"
+  },
+  {
+   "texto": "pez",
+   "imagen": "🐟"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "magneticas-ma-me-mi",
+ "titulo": "Palabras con sílabas",
+ "grado": "Preescolar y 1º",
+ "tema": "magneticas-ma-me-mi",
+ "mecanica": "magneticas",
+ "tiempo": null,
+ "fichas": [
+  "sa",
+  "po",
+  "pa",
+  "to",
+  "lu",
+  "pa",
+  "mo",
+  "no",
+  "ca",
+  "ma",
+  "lu",
+  "na"
+ ],
+ "items": [
+  {
+   "palabra": "sapo",
+   "imagen": "🐸"
+  },
+  {
+   "palabra": "pato",
+   "imagen": "🦆"
+  },
+  {
+   "palabra": "lupa",
+   "imagen": "🔍"
+  },
+  {
+   "palabra": "mono",
+   "imagen": "🐒"
+  },
+  {
+   "palabra": "cama",
+   "imagen": "🛏️"
+  },
+  {
+   "palabra": "luna",
+   "imagen": "🌙"
+  }
+ ]
+}

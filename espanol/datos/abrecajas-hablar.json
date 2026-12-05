@@ -1,0 +1,46 @@
+{
+ "id": "abrecajas-hablar",
+ "titulo": "Abrecajas para hablar",
+ "grado": "3º, 4º y 5º",
+ "tema": "abrecajas-hablar",
+ "mecanica": "abrecajas",
+ "tiempo": null,
+ "items": [
+  {
+   "numero": 1,
+   "contenido": "Cuenta qué hiciste ayer, con inicio, nudo y final."
+  },
+  {
+   "numero": 2,
+   "contenido": "Describe tu comida favorita sin decir su nombre."
+  },
+  {
+   "numero": 3,
+   "contenido": "Di tres palabras que rimen con «canción»."
+  },
+  {
+   "numero": 4,
+   "contenido": "Explica a un compañero cómo se amarra un zapato."
+  },
+  {
+   "numero": 5,
+   "contenido": "Inventa un final distinto para un cuento que conozcas."
+  },
+  {
+   "numero": 6,
+   "contenido": "Di un antónimo de: alegre, grande y rápido."
+  },
+  {
+   "numero": 7,
+   "contenido": "Cuenta una anécdota graciosa usando «primero», «luego» y «por último»."
+  },
+  {
+   "numero": 8,
+   "contenido": "Pregunta algo a tu compañero con «¿por qué…?» y escucha su respuesta."
+  },
+  {
+   "numero": 9,
+   "contenido": "Describe a un animal para que los demás adivinen cuál es."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "magneticas-c",
+ "titulo": "Sílabas con c",
+ "grado": "1º y 2º",
+ "tema": "magneticas-c",
+ "mecanica": "magneticas",
+ "tiempo": null,
+ "fichas": [
+  "ca",
+  "sa",
+  "co",
+  "pa",
+  "cu",
+  "na",
+  "co",
+  "la",
+  "ta",
+  "co",
+  "ci",
+  "na",
+  "co"
+ ],
+ "items": [
+  {
+   "palabra": "casa",
+   "imagen": "🏠"
+  },
+  {
+   "palabra": "copa",
+   "imagen": "🏆"
+  },
+  {
+   "palabra": "cuna",
+   "imagen": "🛏️"
+  },
+  {
+   "palabra": "cola",
+   "imagen": "🐕"
+  },
+  {
+   "palabra": "taco",
+   "imagen": "🌮"
+  },
+  {
+   "palabra": "cocina",
+   "imagen": "🍳"
+  }
+ ]
+}

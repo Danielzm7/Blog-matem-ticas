@@ -1,0 +1,34 @@
+{
+ "id": "rueda-preguntas-1",
+ "titulo": "Rueda de preguntas",
+ "grado": "1º y 2º",
+ "tema": "rueda-preguntas-1",
+ "mecanica": "rueda",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "¿Cómo te llamas y cuántos años tienes?"
+  },
+  {
+   "texto": "Di una palabra que empiece con «m»."
+  },
+  {
+   "texto": "¿Cuál es tu animal favorito y por qué?"
+  },
+  {
+   "texto": "Nombra tres cosas de la escuela."
+  },
+  {
+   "texto": "Di una oración con la palabra «casa»."
+  },
+  {
+   "texto": "¿Qué sonido hace la vaca?"
+  },
+  {
+   "texto": "Di el contrario de «grande»."
+  },
+  {
+   "texto": "¿Qué te gusta jugar?"
+  }
+ ]
+}

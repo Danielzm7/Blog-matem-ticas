@@ -1,0 +1,51 @@
+{
+ "id": "observar-objetos",
+ "titulo": "Observar y recordar",
+ "grado": "Preescolar y 1º",
+ "tema": "observar-objetos",
+ "mecanica": "observar",
+ "tiempo": null,
+ "velocidad": 1600,
+ "items": [
+  {
+   "elementos": [
+    "🍎",
+    "🐶",
+    "⚽"
+   ],
+   "distractores": [
+    "🚗",
+    "🌳",
+    "🍌"
+   ]
+  },
+  {
+   "elementos": [
+    "🌞",
+    "🐱",
+    "🎈",
+    "🍞"
+   ],
+   "distractores": [
+    "🐟",
+    "🚲",
+    "🏠",
+    "🍇"
+   ]
+  },
+  {
+   "elementos": [
+    "🦋",
+    "🍓",
+    "🚀",
+    "🎸"
+   ],
+   "distractores": [
+    "🐘",
+    "🍩",
+    "⛵",
+    "🔔"
+   ]
+  }
+ ]
+}

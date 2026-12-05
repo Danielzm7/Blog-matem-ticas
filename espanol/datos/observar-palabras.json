@@ -1,0 +1,58 @@
+{
+ "id": "observar-palabras",
+ "titulo": "Recuerda las palabras",
+ "grado": "2º a 5º",
+ "tema": "observar-palabras",
+ "mecanica": "observar",
+ "tiempo": null,
+ "velocidad": 1500,
+ "palabras": true,
+ "items": [
+  {
+   "elementos": [
+    "casa",
+    "río",
+    "pato",
+    "luna"
+   ],
+   "distractores": [
+    "mesa",
+    "sol",
+    "gato",
+    "flor"
+   ]
+  },
+  {
+   "elementos": [
+    "árbol",
+    "libro",
+    "nube",
+    "pan",
+    "lápiz"
+   ],
+   "distractores": [
+    "mar",
+    "tren",
+    "lago",
+    "silla",
+    "puerta"
+   ]
+  },
+  {
+   "elementos": [
+    "camino",
+    "ventana",
+    "reloj",
+    "fruta",
+    "jardín"
+   ],
+   "distractores": [
+    "cuento",
+    "barco",
+    "playa",
+    "puente",
+    "sombra"
+   ]
+  }
+ ]
+}

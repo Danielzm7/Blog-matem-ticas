@@ -1,0 +1,55 @@
+{
+ "id": "abrecajas-letras",
+ "titulo": "Abrecajas de letras",
+ "grado": "Preescolar y 1º",
+ "tema": "abrecajas-letras",
+ "mecanica": "abrecajas",
+ "tiempo": null,
+ "items": [
+  {
+   "numero": 1,
+   "contenido": "Di una palabra que empiece con la A",
+   "imagen": "🍎"
+  },
+  {
+   "numero": 2,
+   "contenido": "Di una palabra que empiece con la M",
+   "imagen": "🌙"
+  },
+  {
+   "numero": 3,
+   "contenido": "Di una palabra que empiece con la P",
+   "imagen": "🐟"
+  },
+  {
+   "numero": 4,
+   "contenido": "Di una palabra que empiece con la S",
+   "imagen": "☀️"
+  },
+  {
+   "numero": 5,
+   "contenido": "Di una palabra que empiece con la L",
+   "imagen": "🦁"
+  },
+  {
+   "numero": 6,
+   "contenido": "Di una palabra que empiece con la T",
+   "imagen": "🐢"
+  },
+  {
+   "numero": 7,
+   "contenido": "Di una palabra que empiece con la C",
+   "imagen": "🏠"
+  },
+  {
+   "numero": 8,
+   "contenido": "Di una palabra que empiece con la R",
+   "imagen": "🐀"
+  },
+  {
+   "numero": 9,
+   "contenido": "Di una palabra que empiece con la N",
+   "imagen": "☁️"
+  }
+ ]
+}

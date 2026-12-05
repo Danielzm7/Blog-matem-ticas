@@ -1,0 +1,42 @@
+{
+ "id": "cartas-cuentos",
+ "titulo": "Cartas para inventar",
+ "grado": "2º a 5º",
+ "tema": "cartas-cuentos",
+ "mecanica": "cartas",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "dragón",
+   "imagen": "🐉"
+  },
+  {
+   "texto": "castillo",
+   "imagen": "🏰"
+  },
+  {
+   "texto": "tesoro",
+   "imagen": "💎"
+  },
+  {
+   "texto": "barco",
+   "imagen": "⛵"
+  },
+  {
+   "texto": "cohete",
+   "imagen": "🚀"
+  },
+  {
+   "texto": "bruja",
+   "imagen": "🧙"
+  },
+  {
+   "texto": "robot",
+   "imagen": "🤖"
+  },
+  {
+   "texto": "selva",
+   "imagen": "🌴"
+  }
+ ]
+}

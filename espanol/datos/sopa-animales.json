@@ -1,0 +1,31 @@
+{
+ "id": "sopa-animales",
+ "titulo": "Sopa de animales",
+ "grado": "1º y 2º",
+ "tema": "sopa-animales",
+ "mecanica": "sopa",
+ "tiempo": null,
+ "tam": 7,
+ "items": [
+  {
+   "palabra": "gato",
+   "definicion": "Maúlla y le gusta la leche"
+  },
+  {
+   "palabra": "perro",
+   "definicion": "Ladra y mueve la cola"
+  },
+  {
+   "palabra": "pato",
+   "definicion": "Nada en la laguna y hace cuac"
+  },
+  {
+   "palabra": "vaca",
+   "definicion": "Nos da leche"
+  },
+  {
+   "palabra": "pez",
+   "definicion": "Vive en el agua"
+  }
+ ]
+}

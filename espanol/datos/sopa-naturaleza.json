@@ -1,0 +1,49 @@
+{
+ "id": "sopa-naturaleza",
+ "titulo": "Sopa de la naturaleza",
+ "grado": "3º, 4º y 5º",
+ "tema": "sopa-naturaleza",
+ "mecanica": "sopa",
+ "tiempo": null,
+ "tam": 9,
+ "direcciones": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "items": [
+  {
+   "palabra": "montaña",
+   "definicion": "Elevación grande del terreno"
+  },
+  {
+   "palabra": "rio",
+   "definicion": "Corriente de agua que va al mar"
+  },
+  {
+   "palabra": "bosque",
+   "definicion": "Lugar con muchos árboles"
+  },
+  {
+   "palabra": "desierto",
+   "definicion": "Tierra seca con muy poca lluvia"
+  },
+  {
+   "palabra": "volcan",
+   "definicion": "Montaña que puede echar lava"
+  },
+  {
+   "palabra": "isla",
+   "definicion": "Tierra rodeada de agua"
+  }
+ ]
+}
