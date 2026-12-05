@@ -656,6 +656,11 @@ main{overflow-x:clip}
 @media(min-width:900px){.fbs{grid-template-columns:1fr 1fr}.fbs .fb:nth-child(5){grid-column:1/-1}}
 .fb{display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--ink);border-left:10px solid var(--c);border-radius:18px;padding:11px 14px}
 .fb .fi{flex:0 0 46px;height:46px;border-radius:14px;background:var(--t);border:2px solid var(--ink);display:grid;place-items:center;font-size:24px}
+.fbp{width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;position:relative;transition:transform .2s,box-shadow .2s}
+.fbp:hover{transform:translateY(-3px);box-shadow:0 5px 0 var(--ink)}
+.fbp:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.fgoi{position:absolute;right:12px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;display:grid;place-items:center;opacity:.35;transition:opacity .2s}
+.fbp:hover .fgoi{opacity:1;background:var(--rose-d)}
 .fb h4{margin:0 0 4px;font:800 16px/1.2 var(--display)}
 .fb p{margin:0;font-size:15px;line-height:1.4;color:var(--ink-2)}
 
@@ -2132,7 +2137,7 @@ function renderFam(sel){
   const bloques = [
     ['Habilidad que trabaja', g.habilidad, 'sky', '🎯'], ['Meta de aprendizaje', f.meta, 'mint', '🌱'], ['Cómo acompañar', f.acompanar, 'sun', '🤝'],
     ['Materiales para casa o aula', f.materiales, 'rose', '✂️'], ['Qué observar', f.observar, 'lilac', '👀']
-  ].map(([t, d, c, ic]) => `<div class="fb" style="--t:${col(c)[0]};--c:${col(c)[1]}"><span class="fi" aria-hidden="true">${ic}</span><div><h4>${t}</h4><p>${esc(d || '—')}</p></div></div>`).join('');
+  ].map(([t, d, c, ic]) => `<${isPlayable(g) ? `button type="button" class="fb fbp" data-play="${esc(g.id)}" title="Jugar ${esc(g.titulo)}"` : 'div class="fb"'} style="--t:${col(c)[0]};--c:${col(c)[1]}"><span class="fi" aria-hidden="true">${ic}</span><div><h4>${t}</h4><p>${esc(d || '—')}</p></div>${isPlayable(g) ? '<span class="fgoi" aria-hidden="true">▶</span>' : ''}</${isPlayable(g) ? 'button' : 'div'}>`).join('');
   $('#fam').innerHTML = `<div class="fp"><p class="fq">1 · Elige un juego</p>
     <div class="fts" role="group" aria-label="Mundos">${tabs}</div><div class="fgs" role="group" aria-label="Juegos">${lista}</div></div>
     <div class="fl">
