@@ -644,14 +644,20 @@ main{overflow-x:clip}
 .fg:hover{border-color:var(--ink);background:#FFFAEB}
 .fg[aria-pressed="true"]{border-color:var(--ink);background:var(--sun-d);box-shadow:0 3px 0 var(--ink)}
 .fl{background:#fff;border:2px solid var(--ink);border-radius:24px;padding:18px;align-self:start}
-.fth{margin-top:16px;border:2px solid var(--ink);border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:var(--sky)}
+.fthb{display:block;width:100%;padding:0;position:relative;cursor:pointer;transition:transform .2s}
+.fthb:hover{transform:translateY(-3px)}
+.fplay{position:absolute;right:12px;bottom:12px;width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;border:3px solid #fff;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.fthb:hover .fplay{background:var(--rose-d)}
+.fgo{width:100%;margin-top:14px;font-size:18px;padding:15px 20px}
+.fth{margin-top:12px;border:2px solid var(--ink);border-radius:18px;overflow:hidden;aspect-ratio:16/8;background:var(--sky)}
 .fth svg{width:100%;height:100%;display:block}
-.ftit{margin:14px 0 10px;font:800 24px/1.15 var(--display)}
-.fbs{display:grid;gap:12px}
-.fb{display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--ink);border-left:10px solid var(--c);border-radius:20px;padding:14px 16px}
+.ftit{margin:10px 0 8px;font:800 21px/1.15 var(--display)}
+.fbs{display:grid;gap:10px}
+@media(min-width:900px){.fbs{grid-template-columns:1fr 1fr}.fbs .fb:nth-child(5){grid-column:1/-1}}
+.fb{display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--ink);border-left:10px solid var(--c);border-radius:18px;padding:11px 14px}
 .fb .fi{flex:0 0 46px;height:46px;border-radius:14px;background:var(--t);border:2px solid var(--ink);display:grid;place-items:center;font-size:24px}
 .fb h4{margin:0 0 4px;font:800 16px/1.2 var(--display)}
-.fb p{margin:0;font-size:15.5px;line-height:1.5;color:var(--ink-2)}
+.fb p{margin:0;font-size:15px;line-height:1.4;color:var(--ink-2)}
 
 /* ventana de juego */
 .gov{position:fixed;inset:0;z-index:90;background:rgba(32,45,74,.62);display:none;padding:10px}
@@ -2130,8 +2136,9 @@ function renderFam(sel){
   $('#fam').innerHTML = `<div class="fp"><p class="fq">1 · Elige un juego</p>
     <div class="fts" role="group" aria-label="Mundos">${tabs}</div><div class="fgs" role="group" aria-label="Juegos">${lista}</div></div>
     <div class="fl">
-    <div class="fth" aria-hidden="true">${arte}</div><h4 class="ftit">${esc(g.titulo)}</h4>
-    <div class="mchips"><span>${esc(agesTxt(g))}</span><span>${esc(catById(g.cat).nombre)}</span><span class="lv" style="--t2:${col(lvlById(g.nivel).col)[1]}">${esc(lvlById(g.nivel).nombre)}</span></div></div>
+    ${isPlayable(g) ? `<button type="button" class="fth fthb" data-play="${esc(g.id)}" aria-label="Jugar ${esc(g.titulo)}">${arte}<span class="fplay"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button>` : `<div class="fth" aria-hidden="true">${arte}</div>`}<h4 class="ftit">${esc(g.titulo)}</h4>
+    <div class="mchips"><span>${esc(agesTxt(g))}</span><span>${esc(catById(g.cat).nombre)}</span><span class="lv" style="--t2:${col(lvlById(g.nivel).col)[1]}">${esc(lvlById(g.nivel).nombre)}</span></div>
+    ${isPlayable(g) ? `<button class="btn dark fgo" type="button" data-play="${esc(g.id)}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>¡Jugar ahora!</button>` : `<button class="btn fgo" type="button" disabled style="opacity:.55;cursor:not-allowed">Muy pronto</button>`}</div>
     <div class="fr2"><p class="fq">2 · Así acompañas · <span id="fnom">${esc(g.titulo)}</span></p><div class="fbs">${bloques}</div></div>`;
 }
 function renderAll(){
