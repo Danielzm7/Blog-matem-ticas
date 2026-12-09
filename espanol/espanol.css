@@ -194,4 +194,6 @@ button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
 .tablero{display:grid;gap:3px;border:3px solid var(--ink);border-radius:14px;padding:3px;background:var(--ink);justify-content:start;box-sizing:content-box}
 .pz{position:relative;overflow:hidden;padding:0;border:0;border-radius:6px;background:var(--sun)}.pz.sel{outline:4px solid var(--sky-d);outline-offset:-4px}
 .lamina{position:absolute;display:grid;place-items:center;align-content:center;background:var(--sun);pointer-events:none}.lamina b{line-height:1}.lamina span{line-height:1}.lamina small{font-weight:800}
+.cofre{display:grid;gap:6px;justify-items:center;text-align:center;margin-bottom:14px}.joya{font-size:70px;line-height:1}
+.puntos{display:flex;gap:10px}.puntos i{width:22px;height:22px;border-radius:50%;border:2px solid var(--ink);background:#fff}.puntos i.on{background:var(--sun-d)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

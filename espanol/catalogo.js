@@ -384,6 +384,30 @@ window.ESPANOL = {
    "mecanica": "silaba",
    "desc": "Mira el dibujo y toca la vocal que falta.",
    "icono": "✏️"
+  },
+  {
+   "id": "tesoro-sustantivos",
+   "titulo": "Tesoro: el zafiro de los sustantivos",
+   "grado": "2º, 3º y 4º",
+   "mecanica": "tesoro",
+   "desc": "Encuentra 5 seguidas para abrir el cofre y ganar la joya.",
+   "icono": "🔷"
+  },
+  {
+   "id": "tesoro-verbos",
+   "titulo": "Tesoro: la esmeralda de los verbos",
+   "grado": "2º, 3º y 4º",
+   "mecanica": "tesoro",
+   "desc": "Encuentra 5 seguidas para abrir el cofre y ganar la joya.",
+   "icono": "🟢"
+  },
+  {
+   "id": "tesoro-adjetivos",
+   "titulo": "Tesoro: el rubí de los adjetivos",
+   "grado": "2º, 3º y 4º",
+   "mecanica": "tesoro",
+   "desc": "Encuentra 5 seguidas para abrir el cofre y ganar la joya.",
+   "icono": "🔴"
   }
  ]
 };

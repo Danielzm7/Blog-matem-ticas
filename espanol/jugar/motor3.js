@@ -3,7 +3,7 @@
 (function(){
 'use strict';
 var M = window.EspanolMotor, MEC = M.MEC, E = M.E, $ = M.$, $$ = M.$$, esc = M.esc, baraja = M.baraja, norm = M.norm, arrastrable = M.arrastrable;
-Object.assign(M.NOMBRE, {completa: 'Completa la oración', seleccion: 'Encuentra la palabra', palabras: 'Carrera de palabras', 'hecho-opinion': 'Hecho u opinión', silaba: 'Sílaba faltante', leer: 'Leer la palabra', letra: 'Encuentra la letra', zoo: 'Zoo de sílabas', rompe: 'Rompecabezas de letras'});
+Object.assign(M.NOMBRE, {completa: 'Completa la oración', seleccion: 'Encuentra la palabra', palabras: 'Carrera de palabras', 'hecho-opinion': 'Hecho u opinión', silaba: 'Sílaba faltante', leer: 'Leer la palabra', letra: 'Encuentra la letra', zoo: 'Zoo de sílabas', rompe: 'Rompecabezas de letras', tesoro: 'Tesoro de palabras'});
 Object.assign(M.INSTR, {
   completa: 'Arrastra la palabra correcta al hueco (o toca la palabra y luego el hueco). Cinco estrellas seguidas son una racha.',
   seleccion: 'Lee la oración y toca la palabra que pide la consigna.',
@@ -13,6 +13,7 @@ Object.assign(M.INSTR, {
   leer: 'Escucha la palabra con el altavoz y toca la tarjeta correcta.',
   letra: 'Escucha la letra con el altavoz y toca la piedra donde está.',
   zoo: 'Arrastra las sílabas a los huecos (o tócalas) para formar el nombre del animal.',
+  tesoro: 'Encuentra la palabra de la clase pedida. Cinco seguidas abren el cofre.',
   rompe: 'Toca dos piezas para cambiarlas de lugar y arma la imagen de la letra.'
 });
 var color = ['#F2574E', '#2FA0E6', '#F5A700', '#27B386', '#8366E0', '#F2709A'];
@@ -179,5 +180,19 @@ MEC.rompe = function(box, it, c){
       }); tb.appendChild(b); });
   }
   pinta(); c.msg('Toca una pieza y luego otra para cambiarlas.');
+};
+/* ---------------- 25-E · Tesoro de palabras: cofre que pide 5 seguidas ---------------- */
+MEC.tesoro = function(box, it, c){
+  var d = c.datos(), cat = d.categoria, ops = baraja(it.palabras.map(function(x){ return {p: x[0], clase: x[1]}; })), listo = false, r = racha();
+  var ani = ['¡Buen trabajo! Sigue buscando.', '¡Excelente! Cada vez estás más cerca del tesoro.', '¡Muy bien! Ya casi.', 'Solo falta uno más. ¡Puedes lograrlo!'];
+  var pts = ''; for (var i = 0; i < 5; i++) pts += '<i class="' + (i < r.racha ? 'on' : '') + '"></i>';
+  box.innerHTML = '<div class="cofre"><div class="joya" aria-hidden="true">' + esc(d.joya || '💎') + '</div><p class="consigna">Encuentra ' + esc(d.articulo || 'el') + ' <b>' + esc(cat) + '</b>. Cinco seguidos abren el cofre.</p><div class="puntos" role="img" aria-label="Racha: ' + r.racha + ' de 5">' + pts + '</div></div>'
+    + '<div class="opc4">' + ops.map(function(x, i){ return '<button type="button" data-i="' + i + '">' + esc(x.p) + '</button>'; }).join('') + '</div>';
+  $$('.opc4 button', box).forEach(function(b){ b.addEventListener('click', function(){
+    if (listo || E.bloq || b.disabled) return; var x = ops[+b.dataset.i]; c.suena('clic');
+    if (x.clase === cat){ listo = true; b.classList.add('bien'); r.racha++; if (r.racha >= 5){ r.racha = 0; c.msg('¡Lo lograste! Abriste el cofre y ganaste la joya ' + (d.joya || '💎'), 'ok'); c.resuelve(true, '¡Lo lograste! Abriste el cofre y ganaste la joya ' + (d.joya || '💎')); E.total = E.idx; return; }
+      c.resuelve(true, ani[Math.min(r.racha - 1, ani.length - 1)]); }
+    else { r.racha = 0; c.error(); c.suena('mal'); b.classList.add('mal'); b.disabled = true; $$('.puntos i', box).forEach(function(q){ q.classList.remove('on'); }); c.msg('Inténtalo otra vez. Necesitas ' + (d.articulo || 'el') + ' ' + cat + '. «' + x.p + '» es ' + (x.clase === 'adjetivo' || x.clase === 'sustantivo' ? 'un ' : 'un ') + x.clase + '.', 'no'); }
+  }); });
 };
 })();

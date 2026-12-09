@@ -1,0 +1,173 @@
+{
+ "id": "tesoro-verbos",
+ "titulo": "Tesoro: la esmeralda de los verbos",
+ "grado": "2º, 3º y 4º",
+ "tema": "tesoro-verbos",
+ "mecanica": "tesoro",
+ "tiempo": null,
+ "categoria": "verbo",
+ "articulo": "el",
+ "joya": "🟢",
+ "items": [
+  {
+   "palabras": [
+    [
+     "nadar",
+     "verbo"
+    ],
+    [
+     "casa",
+     "sustantivo"
+    ],
+    [
+     "dulce",
+     "adjetivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "ojo",
+     "sustantivo"
+    ],
+    [
+     "saltar",
+     "verbo"
+    ],
+    [
+     "azul",
+     "adjetivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "alto",
+     "adjetivo"
+    ],
+    [
+     "flor",
+     "sustantivo"
+    ],
+    [
+     "construir",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "pintar",
+     "verbo"
+    ],
+    [
+     "tren",
+     "sustantivo"
+    ],
+    [
+     "limpio",
+     "adjetivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "niño",
+     "sustantivo"
+    ],
+    [
+     "tranquilo",
+     "adjetivo"
+    ],
+    [
+     "abrir",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "reír",
+     "verbo"
+    ],
+    [
+     "camino",
+     "sustantivo"
+    ],
+    [
+     "viejo",
+     "adjetivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "gato",
+     "sustantivo"
+    ],
+    [
+     "suave",
+     "adjetivo"
+    ],
+    [
+     "beber",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "estudiar",
+     "verbo"
+    ],
+    [
+     "plato",
+     "sustantivo"
+    ],
+    [
+     "nuevo",
+     "adjetivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "cálido",
+     "adjetivo"
+    ],
+    [
+     "viajar",
+     "verbo"
+    ],
+    [
+     "nube",
+     "sustantivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "cuaderno",
+     "sustantivo"
+    ],
+    [
+     "empujar",
+     "verbo"
+    ],
+    [
+     "ligero",
+     "adjetivo"
+    ]
+   ]
+  }
+ ]
+}

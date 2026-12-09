@@ -1,0 +1,173 @@
+{
+ "id": "tesoro-adjetivos",
+ "titulo": "Tesoro: el rubí de los adjetivos",
+ "grado": "2º, 3º y 4º",
+ "tema": "tesoro-adjetivos",
+ "mecanica": "tesoro",
+ "tiempo": null,
+ "categoria": "adjetivo",
+ "articulo": "el",
+ "joya": "🔴",
+ "items": [
+  {
+   "palabras": [
+    [
+     "alto",
+     "adjetivo"
+    ],
+    [
+     "montaña",
+     "sustantivo"
+    ],
+    [
+     "subir",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "sopa",
+     "sustantivo"
+    ],
+    [
+     "caliente",
+     "adjetivo"
+    ],
+    [
+     "servir",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "lento",
+     "adjetivo"
+    ],
+    [
+     "tortuga",
+     "sustantivo"
+    ],
+    [
+     "avanzar",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "jugar",
+     "verbo"
+    ],
+    [
+     "pastel",
+     "sustantivo"
+    ],
+    [
+     "delicioso",
+     "adjetivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "brillante",
+     "adjetivo"
+    ],
+    [
+     "estrella",
+     "sustantivo"
+    ],
+    [
+     "mirar",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "cama",
+     "sustantivo"
+    ],
+    [
+     "cómoda",
+     "adjetivo"
+    ],
+    [
+     "descansar",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "cantar",
+     "verbo"
+    ],
+    [
+     "ruidoso",
+     "adjetivo"
+    ],
+    [
+     "tambor",
+     "sustantivo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "hermosa",
+     "adjetivo"
+    ],
+    [
+     "flor",
+     "sustantivo"
+    ],
+    [
+     "oler",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "camisa",
+     "sustantivo"
+    ],
+    [
+     "limpia",
+     "adjetivo"
+    ],
+    [
+     "planchar",
+     "verbo"
+    ]
+   ]
+  },
+  {
+   "palabras": [
+    [
+     "peludo",
+     "adjetivo"
+    ],
+    [
+     "conejo",
+     "sustantivo"
+    ],
+    [
+     "saltar",
+     "verbo"
+    ]
+   ]
+  }
+ ]
+}
