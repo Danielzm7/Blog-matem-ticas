@@ -1,0 +1,31 @@
+{
+ "id": "rompe-letras-6",
+ "titulo": "Rompecabezas: q, r, s, t",
+ "grado": "1º y 2º",
+ "tema": "rompe-letras-6",
+ "mecanica": "rompe",
+ "tiempo": null,
+ "tam": 3,
+ "items": [
+  {
+   "letra": "Qq",
+   "palabra": "Queso",
+   "imagen": "🧀"
+  },
+  {
+   "letra": "Rr",
+   "palabra": "Rana",
+   "imagen": "🐸"
+  },
+  {
+   "letra": "Ss",
+   "palabra": "Sol",
+   "imagen": "☀️"
+  },
+  {
+   "letra": "Tt",
+   "palabra": "Tren",
+   "imagen": "🚂"
+  }
+ ]
+}

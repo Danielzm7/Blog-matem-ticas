@@ -1,0 +1,41 @@
+{
+ "id": "rompe-letras-7",
+ "titulo": "Rompecabezas: u, v, w, x, y, z",
+ "grado": "1º y 2º",
+ "tema": "rompe-letras-7",
+ "mecanica": "rompe",
+ "tiempo": null,
+ "tam": 3,
+ "items": [
+  {
+   "letra": "Uu",
+   "palabra": "Uva",
+   "imagen": "🍇"
+  },
+  {
+   "letra": "Vv",
+   "palabra": "Vaca",
+   "imagen": "🐄"
+  },
+  {
+   "letra": "Ww",
+   "palabra": "Waffle",
+   "imagen": "🧇"
+  },
+  {
+   "letra": "Xx",
+   "palabra": "Xilófono",
+   "imagen": "🎹"
+  },
+  {
+   "letra": "Yy",
+   "palabra": "Yoyo",
+   "imagen": "🪀"
+  },
+  {
+   "letra": "Zz",
+   "palabra": "Zorro",
+   "imagen": "🦊"
+  }
+ ]
+}

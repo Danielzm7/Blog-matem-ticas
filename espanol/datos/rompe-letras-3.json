@@ -1,0 +1,31 @@
+{
+ "id": "rompe-letras-3",
+ "titulo": "Rompecabezas: e, f, g, h",
+ "grado": "Preescolar y 1º",
+ "tema": "rompe-letras-3",
+ "mecanica": "rompe",
+ "tiempo": null,
+ "tam": 2,
+ "items": [
+  {
+   "letra": "Ee",
+   "palabra": "Elefante",
+   "imagen": "🐘"
+  },
+  {
+   "letra": "Ff",
+   "palabra": "Flor",
+   "imagen": "🌸"
+  },
+  {
+   "letra": "Gg",
+   "palabra": "Gato",
+   "imagen": "🐱"
+  },
+  {
+   "letra": "Hh",
+   "palabra": "Helado",
+   "imagen": "🍦"
+  }
+ ]
+}

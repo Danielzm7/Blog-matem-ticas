@@ -1,0 +1,30 @@
+{
+ "id": "une-vocal-dibujo",
+ "titulo": "Une la vocal con el dibujo",
+ "grado": "Preescolar y 1º",
+ "tema": "une-vocal-dibujo",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "🍎",
+   "etiqueta": "a"
+  },
+  {
+   "visual": "🐘",
+   "etiqueta": "e"
+  },
+  {
+   "visual": "🏝️",
+   "etiqueta": "i"
+  },
+  {
+   "visual": "🐻",
+   "etiqueta": "o"
+  },
+  {
+   "visual": "🍇",
+   "etiqueta": "u"
+  }
+ ]
+}

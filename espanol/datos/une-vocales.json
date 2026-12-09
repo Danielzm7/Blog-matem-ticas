@@ -1,0 +1,30 @@
+{
+ "id": "une-vocales",
+ "titulo": "Une las vocales",
+ "grado": "Preescolar y 1º",
+ "tema": "une-vocales",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "A",
+   "etiqueta": "a"
+  },
+  {
+   "visual": "E",
+   "etiqueta": "e"
+  },
+  {
+   "visual": "I",
+   "etiqueta": "i"
+  },
+  {
+   "visual": "O",
+   "etiqueta": "o"
+  },
+  {
+   "visual": "U",
+   "etiqueta": "u"
+  }
+ ]
+}

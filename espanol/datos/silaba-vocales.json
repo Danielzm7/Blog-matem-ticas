@@ -1,0 +1,64 @@
+{
+ "id": "silaba-vocales",
+ "titulo": "¿Qué vocal falta?",
+ "grado": "Preescolar y 1º",
+ "tema": "silaba-vocales",
+ "mecanica": "silaba",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🌙",
+   "patron": "l__na",
+   "correcta": "u",
+   "distractores": [
+    "a",
+    "o"
+   ]
+  },
+  {
+   "imagen": "🐱",
+   "patron": "g__to",
+   "correcta": "a",
+   "distractores": [
+    "e",
+    "i"
+   ]
+  },
+  {
+   "imagen": "🐸",
+   "patron": "r__na",
+   "correcta": "a",
+   "distractores": [
+    "o",
+    "u"
+   ]
+  },
+  {
+   "imagen": "🏠",
+   "patron": "c__sa",
+   "correcta": "a",
+   "distractores": [
+    "i",
+    "u"
+   ]
+  },
+  {
+   "imagen": "🍇",
+   "patron": "__va",
+   "correcta": "u",
+   "distractores": [
+    "a",
+    "o"
+   ]
+  },
+  {
+   "imagen": "🐻",
+   "patron": "__so",
+   "correcta": "o",
+   "distractores": [
+    "e",
+    "i"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ruta-vocales",
+ "titulo": "Ruta de vocales",
+ "grado": "Preescolar y 1º",
+ "tema": "ruta-vocales",
+ "mecanica": "letra",
+ "tiempo": null,
+ "items": [
+  {
+   "correcta": "a",
+   "distractores": [
+    "e",
+    "o"
+   ],
+   "voz": "la vocal a"
+  },
+  {
+   "correcta": "e",
+   "distractores": [
+    "i",
+    "a"
+   ],
+   "voz": "la vocal e"
+  },
+  {
+   "correcta": "i",
+   "distractores": [
+    "e",
+    "u"
+   ],
+   "voz": "la vocal i"
+  },
+  {
+   "correcta": "o",
+   "distractores": [
+    "u",
+    "a"
+   ],
+   "voz": "la vocal o"
+  },
+  {
+   "correcta": "u",
+   "distractores": [
+    "o",
+    "i"
+   ],
+   "voz": "la vocal u"
+  },
+  {
+   "correcta": "e",
+   "distractores": [
+    "o",
+    "u"
+   ],
+   "voz": "la vocal e"
+  },
+  {
+   "correcta": "a",
+   "distractores": [
+    "i",
+    "u"
+   ],
+   "voz": "la vocal a"
+  },
+  {
+   "correcta": "o",
+   "distractores": [
+    "e",
+    "i"
+   ],
+   "voz": "la vocal o"
+  }
+ ]
+}

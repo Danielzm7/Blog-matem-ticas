@@ -312,6 +312,78 @@ window.ESPANOL = {
    "mecanica": "rompe",
    "desc": "Arma la tarjeta de cada letra (3×3).",
    "icono": "🧩"
+  },
+  {
+   "id": "rompe-letras-3",
+   "titulo": "Rompecabezas: e, f, g, h",
+   "grado": "Preescolar y 1º",
+   "mecanica": "rompe",
+   "desc": "Arma la tarjeta de cada letra (2×2).",
+   "icono": "🧩"
+  },
+  {
+   "id": "rompe-letras-4",
+   "titulo": "Rompecabezas: i, j, k, l",
+   "grado": "Preescolar y 1º",
+   "mecanica": "rompe",
+   "desc": "Arma la tarjeta de cada letra (2×2).",
+   "icono": "🧩"
+  },
+  {
+   "id": "rompe-letras-5",
+   "titulo": "Rompecabezas: m, n, ñ, o",
+   "grado": "1º y 2º",
+   "mecanica": "rompe",
+   "desc": "Arma la tarjeta de cada letra (3×3).",
+   "icono": "🧩"
+  },
+  {
+   "id": "rompe-letras-6",
+   "titulo": "Rompecabezas: q, r, s, t",
+   "grado": "1º y 2º",
+   "mecanica": "rompe",
+   "desc": "Arma la tarjeta de cada letra (3×3).",
+   "icono": "🧩"
+  },
+  {
+   "id": "rompe-letras-7",
+   "titulo": "Rompecabezas: u, v, w, x, y, z",
+   "grado": "1º y 2º",
+   "mecanica": "rompe",
+   "desc": "Arma la tarjeta de cada letra (3×3).",
+   "icono": "🧩"
+  },
+  {
+   "id": "une-vocales",
+   "titulo": "Une las vocales",
+   "grado": "Preescolar y 1º",
+   "mecanica": "une",
+   "desc": "Une cada vocal mayúscula con su minúscula.",
+   "icono": "🔠"
+  },
+  {
+   "id": "une-vocal-dibujo",
+   "titulo": "Une la vocal con el dibujo",
+   "grado": "Preescolar y 1º",
+   "mecanica": "une",
+   "desc": "¿Con qué vocal empieza cada dibujo?",
+   "icono": "🅰️"
+  },
+  {
+   "id": "ruta-vocales",
+   "titulo": "Ruta de vocales",
+   "grado": "Preescolar y 1º",
+   "mecanica": "letra",
+   "desc": "Escucha la vocal y salta a la piedra correcta.",
+   "icono": "🅰️"
+  },
+  {
+   "id": "silaba-vocales",
+   "titulo": "¿Qué vocal falta?",
+   "grado": "Preescolar y 1º",
+   "mecanica": "silaba",
+   "desc": "Mira el dibujo y toca la vocal que falta.",
+   "icono": "✏️"
   }
  ]
 };

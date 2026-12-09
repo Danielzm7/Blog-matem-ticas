@@ -151,7 +151,7 @@ MEC.zoo = function(box, it, c){
   function revisa(){
     var w = puesto.map(function(i){ return sil[i]; }).join('');
     if (w === sil.join('')){ listo = true; $$('.hz', hz).forEach(function(h){ h.classList.add('bien'); }); habla(it.palabra); c.resuelve(true, '¡Correcto! La palabra armada es «' + it.palabra + '».'); }
-    else { errores++; c.error(); c.suena('mal'); hz.classList.add('shake'); c.msg('Esa no forma el animal. Las sílabas vuelven a su sitio.', 'no'); setTimeout(function(){ hz.classList.remove('shake'); puesto = []; sel = null; pinta(); if (errores >= 2) c.msg('Pista: empieza por «' + sil[0] + '».'); }, 700); }
+    else { errores++; c.error(); c.suena('mal'); hz.classList.add('shake'); c.msg('Esa no forma el animal. Las sílabas vuelven a su sitio.', 'no'); setTimeout(function(){ hz.classList.remove('shake'); puesto = []; sel = null; pinta(); if (errores >= 2) c.msg('Pista: empieza por «' + sil[0] + '».'); }, 2000); }
   }
   for (var q = 0; q < n; q++) puesto.push(null);
   pinta(); c.msg('Toca las sílabas en orden o arrástralas a los huecos.');
