@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semillas Matemáticas</title>
-<meta name="description" content="Matemáticas para niñas y niños de 3 a 6 años: juegos, retos y actividades para contar, comparar, descubrir figuras y aprender jugando.">
+<meta name="description" content="Matemáticas para niñas y niños de 3 a 8 años: juegos, retos y actividades para contar, comparar, descubrir figuras y aprender jugando.">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Semillas Matemáticas">
-<meta property="og:description" content="Matemáticas para niñas y niños de 3 a 6 años: juegos, retos y actividades para aprender jugando.">
+<meta property="og:description" content="Matemáticas para niñas y niños de 3 a 8 años: juegos, retos y actividades para aprender jugando.">
 <meta property="og:locale" content="es_CO">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -998,6 +998,88 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 .win .setup .fbtn{padding:8px 14px;font-size:14px}
 .win .setup .frow>b{min-width:0}
 .win .setup .note2{margin:2px 0 0;font-size:14px}
+/* ===== ficha 29: navegación ===== */
+html{scroll-padding-top:0}
+section[id]{scroll-margin-top:76px}
+:where(a,button,select,input,summary):focus-visible{outline:3px solid #1B6FB0;outline-offset:2px;border-radius:8px}
+.hdr .wrap{flex-wrap:nowrap!important;max-width:1280px;gap:0 12px;min-height:62px}
+.hdr .brand{height:auto!important;padding:3px 0!important;order:1}
+.hdr .brand .logo,.hdr .brand .logo img{width:50px!important;height:50px!important}
+.hdr .nav{display:none;order:2;width:auto!important;margin:0 auto!important;overflow:visible;position:relative;padding:4px;gap:2px}
+.hdr .prof{display:none;order:3;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:#fff;font:700 14.5px/1 var(--body);text-decoration:none;box-shadow:0 3px 0 var(--ink);white-space:nowrap}
+.hdr .prof:hover{background:var(--sky)}
+.hdr .burger{display:grid!important;order:4;margin-left:auto!important}
+.nav a,.more-b{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;font:600 14.5px/1 var(--body);text-decoration:none;white-space:nowrap;color:var(--ink)}
+.nav a.dest{background:var(--coral);color:#fff;font-weight:800;box-shadow:0 3px 0 var(--ink);border:2px solid var(--ink);margin:0 4px;color:var(--ink);background:var(--sun-d)}
+.nav a.dest:hover{background:var(--sun)}
+.nav a.on,.more-b.on{background:var(--sun);box-shadow:inset 0 0 0 2px var(--ink)}
+.nav a.dest.on{background:var(--sun);box-shadow:0 3px 0 var(--ink),inset 0 0 0 2px var(--ink)}
+.more{position:relative}
+.more-b{border:0;background:none;gap:6px;cursor:pointer}
+.more-b:hover{background:var(--sun)}
+.more-m{position:absolute;right:0;top:calc(100% + 8px);min-width:210px;background:var(--cream);border:2px solid var(--ink);border-radius:18px;box-shadow:0 6px 0 rgba(32,45,74,.18);padding:6px;display:grid;z-index:55}
+.more-m[hidden]{display:none}
+.more-m a{border-radius:12px}
+.drawer a{min-height:44px}
+.drawer a.dest{color:var(--ink);background:var(--sun-d);border-radius:12px;padding:12px 10px;border:2px solid var(--ink);margin:6px 0}
+.drawer a.on{background:var(--sun)}
+@media(min-width:1040px){
+  .hdr .nav{display:flex}.hdr .prof{display:inline-flex}.hdr .burger,.drawer,.drawer.open{display:none!important}
+}
+@media(max-width:480px){.hdr .brand .logo,.hdr .brand .logo img{width:48px!important;height:48px!important}}
+/* filtros */
+.fbar{margin-top:20px;gap:8px;padding:12px 14px}
+.fbar #f-cat,.fbar #f-age{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+.fbar .fbtn{min-height:44px;white-space:nowrap;flex:0 0 auto}
+.fbar .frow>b{flex:0 0 auto}
+.fbar .ftool{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.fmas-b{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:#fff;font:700 14.5px/1 var(--body);display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.fmas-b[aria-expanded="true"] svg{transform:rotate(180deg)}
+.fbar .linkbtn{min-height:44px;margin:0}
+.fbar .rcount{margin:0 0 0 auto;font-size:14.5px;color:var(--ink)}
+.fmas{display:grid;gap:8px}.fmas[hidden]{display:none}
+.fbar #f-grado{--t:var(--mint);--c:var(--mint-d)}.fbar #f-hab{--t:var(--rose);--c:var(--rose-d)}.fbar #f-lvl{--t:var(--lilac);--c:var(--lilac-d)}.fbar #f-favrow{--t:#fff;--c:var(--sun-d)}
+@media(min-width:1420px){.fbar{margin-left:0;margin-right:0}}
+@media(min-width:1520px){.fbar{margin-left:0;margin-right:0}}
+.sec.band{overflow:clip}#juegos.sec{overflow:visible}
+.gmore{grid-column:1/-1;display:flex;justify-content:center;padding:10px 0}
+/* tarjetas */
+.mchips span{font:600 13px/1.2 var(--body)!important;letter-spacing:0!important;text-transform:none!important}
+.gc .sk,.ac p,.gc .bd p{color:#3A4560}
+.gc .fav{min-width:44px;min-height:44px}
+.chip-stars{min-height:44px}
+.chip-stars .slbl{font:700 14px/1 var(--body)}
+.crumbs a{display:inline-flex;align-items:center;min-height:44px}
+/* materiales */
+.ac .pdfs{align-items:center;gap:10px}
+.ac .pdfs .pdfb{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+.pdfv{display:inline-flex;align-items:center;gap:6px;font:700 13px var(--body);color:var(--ink-2)}
+.pdfv select{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:#fff;padding:0 8px;font:700 14px var(--body)}
+.mtipos button,.mbtns button{min-height:44px}
+/* familias */
+.fsel{display:grid;gap:6px;max-width:520px}
+.fsel label{font:700 14px var(--body);color:var(--ink)}
+.fsel input,.fsel select{min-height:48px;border:2px solid var(--ink);border-radius:14px;padding:0 12px;font:600 16px var(--body);background:#fff;width:100%}
+/* pie */
+.foot nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+.foot .priv{display:flex;align-items:center;gap:8px;font:600 14px/1.4 var(--body);color:var(--ink-2);margin:0}
+.foot .copy{font:600 14px var(--body);color:var(--ink-2);margin:0;flex:1 1 100%}
+/* subir + WhatsApp */
+.up{position:fixed;left:16px;bottom:16px;z-index:58;width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);background:var(--sun);display:grid;place-items:center;box-shadow:0 4px 0 var(--ink);cursor:pointer}
+.up[hidden]{display:none}
+.wa-f{right:12px;bottom:16px}
+.wa-b{width:48px!important;height:48px!important}.wa-b svg{width:28px;height:28px}
+.wa-m{padding-right:52px}
+.wa-m button{width:44px;height:44px;min-width:44px;right:0;top:0;background:none;font-size:20px}
+@media(max-width:700px){.wa-f{bottom:84px;right:10px}.up{bottom:28px}.gc .bd .btn{margin-right:56px}}
+.gc.sinp .th .gicon{left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-width:3px;box-shadow:0 5px 0 rgba(32,45,74,.25)}
+.gc.sinp .th .gicon svg{width:58px!important;height:58px!important}
+.gc.sinp:hover .gicon{transform:scale(1.06) rotate(-4deg)}
+.quick a,.rsel button,.btn,.reset-prog,.linkbtn{min-height:44px}
+.quick a{display:inline-flex;align-items:center}
+.rsel button{min-width:44px}
+.crumbs nav a{min-width:44px;justify-content:center}
+.fbar .rcount{font:600 14.5px/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important}
 </style>
 <script src="/matematicas/js/juego-comun.js"></script>
 </head>
@@ -1084,28 +1166,30 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
       <span data-nombre-corto>Semillas de Conocimiento</span>
     </a>
     <nav class="nav" aria-label="Matemáticas" id="nav">
-      <a href="#juegos">Jugar</a><a href="#reto">Reto del día</a><a href="#videos">Aprendamos juntos</a><a href="#materiales">Mi rincón de materiales</a><a href="#libre">Exploración libre</a><a href="#familias">Familias y docentes</a><a href="/matematicas/perfil/">Mi perfil y ruta</a>
+      <a href="#juegos">Jugar</a><a href="#reto">Reto del día</a><a href="#videos">Videos</a><a href="#materiales">Materiales</a><a href="#familias" class="dest">Familias y docentes</a>
+      <div class="more"><button type="button" class="more-b" id="more-b" aria-expanded="false" aria-haspopup="true" aria-controls="more-m">Más <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="more-m" id="more-m" hidden><a href="#libre">Exploración libre</a><a href="#logros">Mis logros</a></div></div>
     </nav>
+    <a class="prof" href="/matematicas/perfil/">Mi progreso</a>
     <button class="burger" id="burger" aria-label="Abrir el menú" aria-expanded="false" aria-controls="drawer">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#202D4A" stroke-width="2.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
   </div>
 </header>
 <div class="drawer" id="drawer">
-  <a href="#logros">Mis logros</a><a href="/matematicas/perfil/">Mi perfil y ruta</a><a href="#" data-home>Volver al inicio</a>
+  <a href="#juegos">Jugar</a><a href="#reto">Reto del día</a><a href="#videos">Videos</a><a href="#materiales">Materiales</a><a href="#familias" class="dest">Familias y docentes</a><a href="#libre">Exploración libre</a><a href="#logros">Mis logros</a><a href="/matematicas/perfil/">Mi progreso</a>
 </div>
 
 <main>
 <section id="inicio" class="hero mh">
   <div class="wrap">
     <div class="crumbs" style="margin-bottom:30px">
-      <a class="back" href="#" data-home><svg width="18" height="18" viewBox="0 0 24 24" style="transform:scaleX(-1)"><use href="#i-arr"/></svg>Volver al inicio</a>
       <nav aria-label="Ruta" style="display:flex;gap:8px;align-items:center"><a href="#" data-home>Inicio</a><span aria-hidden="true">→</span><span class="cur" aria-current="page">Matemáticas</span></nav>
-      <button class="chip-stars" id="chip-stars" type="button" aria-label="Ver mis estrellas" style="margin-left:auto"><svg viewBox="0 0 64 64" style="--c:#FFFCF8"><use href="#i-star"/></svg><span id="n-stars">0</span><span id="n-stage" class="stg"></span></button>
+      <button class="chip-stars" id="chip-stars" type="button" aria-label="Mis semillas" title="Ganas semillas al terminar juegos" style="margin-left:auto"><svg viewBox="0 0 64 64" style="--c:#FFFCF8"><use href="#i-star"/></svg><span class="slbl">Mis semillas:</span><span id="n-stars">0</span><span id="n-stage" class="stg"></span></button>
     </div>
     <div class="hero-g">
       <div>
-        <span class="eyebrow" style="--c:var(--sky-d)"><i></i>Laboratorio de matemáticas · de 3 a 6 años</span>
+        <span class="eyebrow" style="--c:var(--sky-d)"><i></i>Laboratorio de matemáticas · de 3 a 8 años</span>
         <h1>¡Las matemáticas son una <mark class="y">aventura</mark>!</h1>
         <p class="lead">Juega, descubre, cuenta, compara y aprende mientras te diviertes</p>
         <div class="hero-cta">
@@ -1121,7 +1205,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
       </div>
       <div class="scene" id="hero-scene" role="img" aria-label="Semi, la mascota, rodeada de números y figuras"></div>
     </div>
-    <a class="hero-side l" href="#juegos" style="--t:var(--sun)"><span class="n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#202D4A"/></svg></span><div><h3>Jugar</h3><p>Filtra por edad y nivel, y empieza a jugar.</p></div></a>
+    <a class="hero-side l" href="#juegos" style="--t:var(--sun)"><span class="n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#202D4A"/></svg></span><div><h3>Jugar</h3><p>Filtra por edad y dificultad, y empieza a jugar.</p></div></a>
     <a class="hero-side r" href="#reto" style="--t:var(--lilac)"><span class="n"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" fill="#FFD66B" stroke="#202D4A" stroke-width="1.6" stroke-linejoin="round"/></svg></span><div><h3>Descubrir más</h3><p>Reto del día, videos, materiales y exploración libre.</p></div></a>
   </div>
 </section>
@@ -1129,8 +1213,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 <section id="categorias" class="sec band bs" style="margin-top:84px;padding-top:84px">
   <div class="decos" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#p-abacus"/></svg><svg viewBox="0 0 64 64"><use href="#p-tri"/></svg><svg viewBox="0 0 64 64"><use href="#p-dice"/></svg></div>
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--sky-d)"><i></i>Nivel 1 · Explorar</span>
-    <h2 class="h2">Elige tu mundo de matemáticas</h2>
+    <div class="sec-h">    <h2 class="h2">Elige tu mundo</h2>
     <p class="lead" style="margin-top:14px">Toca un mundo y abajo aparecen solo sus juegos. Vuelve a tocarlo para ver todos.</p></div>
     <div class="cats" id="cats"></div>
   </div>
@@ -1138,18 +1221,19 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 
 <section id="juegos" class="sec">
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--mint-d)"><i></i>Nivel 2 · Jugar</span>
-    <h2 class="h2">Los juegos</h2>
+    <div class="sec-h">    <h2 class="h2">Los juegos</h2>
     <p class="lead" style="margin-top:14px">Combina los filtros para encontrar el juego perfecto.</p></div>
     <div class="fbar" role="group" aria-label="Filtros de juegos">
       <div class="frow" id="f-cat"><b>Mundo</b></div>
       <div class="frow" id="f-age"><b>Edad</b></div>
-      <div class="frow" id="f-grado"><b>Grado</b></div>
-      <div class="frow" id="f-hab"><b>Habilidad</b></div>
-      <div class="frow" id="f-lvl"><b>Nivel</b></div>
-      <div class="frow"><b>Más</b><button class="fbtn" id="f-fav" type="button" aria-pressed="false">♥ Mis favoritos</button><button class="linkbtn" id="f-reset" type="button" style="margin:0 0 0 8px">Quitar filtros</button></div>
+      <div class="ftool"><button class="fmas-b" id="f-mas" type="button" aria-expanded="false" aria-controls="fmas">Más filtros <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button class="linkbtn" id="f-reset" type="button">Quitar filtros</button><p class="rcount" id="rcount" role="status" aria-live="polite"></p></div>
+      <div class="fmas" id="fmas" hidden>
+        <div class="frow" id="f-grado"><b>Grado</b></div>
+        <div class="frow" id="f-hab"><b>Habilidad</b></div>
+        <div class="frow" id="f-lvl"><b>Dificultad</b></div>
+        <div class="frow" id="f-favrow"><b>Más</b><button class="fbtn" id="f-fav" type="button" aria-pressed="false">♥ Mis favoritos</button></div>
+      </div>
     </div>
-    <p class="rcount" id="rcount" role="status" aria-live="polite"></p>
     <div class="gl" id="gl"></div>
   </div>
 </section>
@@ -1168,8 +1252,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 
 <section id="reto" class="sec">
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--sun-d)"><i></i>Nivel 3 · Descubrir más</span>
-    <h2 class="h2">Reto matemático del día</h2></div>
+    <div class="sec-h"><h2 class="h2">Reto matemático del día</h2></div>
     <div class="reto" id="reto-box"></div>
   </div>
 </section>
@@ -1187,7 +1270,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
   <div class="decos" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#p-compass"/></svg><svg viewBox="0 0 64 64"><use href="#p-ring"/></svg></div>
   <div class="wrap">
     <div class="sec-h"><span class="eyebrow" style="--c:var(--lilac-d)"><i></i>Videos</span>
-    <h2 class="h2">Aprendamos juntos</h2>
+    <h2 class="h2">Videos</h2>
     <p class="lead" style="margin-top:14px">Videos cortos para mirar con alguien cerca. Nada empieza solo: tú tocas el botón cuando estés listo.</p></div>
     <div class="vl" id="vl"></div>
   </div>
@@ -1196,7 +1279,7 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 <section id="materiales" class="sec">
   <div class="wrap">
     <div class="sec-h"><span class="eyebrow" style="--c:var(--sky-d)"><i></i>Para imprimir y usar</span>
-    <h2 class="h2">Mi rincón de materiales</h2>
+    <h2 class="h2">Materiales para imprimir</h2>
     <p class="lead" style="margin-top:14px">Actividades para resolver aquí mismo o imprimir en PDF. Elige la edad y te mostramos las mejores para ti.</p></div>
     <div class="mlib">
       <div class="medad" role="group" aria-label="Edad del niño o la niña"><p class="mq">¿Cuántos años tienes?</p><div class="mbtns" id="mEdad"></div></div>
@@ -1232,10 +1315,13 @@ footer .brand .logo,footer .brand .logo img{width:64px;height:64px}
 <footer class="foot">
   <div class="wrap">
     <a class="brand" href="#" data-home><span class="logo" aria-hidden="true"><img src="/img/icono-blog.png" width="46" height="46" alt="" decoding="async"></span><span data-nombre-corto>Semillas de Conocimiento</span></a>
-    <nav aria-label="Pie"><a href="#" data-home>Inicio</a><a href="#juegos">Jugar</a><a href="#reto">Reto del día</a><a href="#videos">Videos</a><a href="#materiales">Materiales</a></nav>
-    <span class="mono" style="font-size:12px;color:var(--ink-2)">Tu progreso se guarda solo en este dispositivo · sin registro ni datos personales</span>
+    <nav aria-label="Pie"><a href="#" data-home>Inicio</a><a href="#juegos">Jugar</a><a href="#reto">Reto del día</a><a href="#videos">Videos</a><a href="#materiales">Materiales</a><a href="#familias">Familias y docentes</a><a href="/matematicas/perfil/">Mi progreso</a><a href="#" data-wa target="_blank" rel="noopener">Contacto (WhatsApp)</a></nav>
+    <p class="priv"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Tu progreso se guarda solo en este dispositivo · sin registro ni datos personales</p>
+    <p class="copy">© 2026 Semillas de Conocimiento</p>
   </div>
 </footer>
+
+<button type="button" class="up" id="up" aria-label="Volver arriba" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
 <div class="wa-f" id="wa-f">
   <a class="wa-b" id="wa-b" data-wa href="#" aria-label="Escribir por WhatsApp"><svg width="34" height="34" style="color:#fff"><use href="#i-wa"/></svg></a>
@@ -1320,7 +1406,8 @@ const lvlById = id => DATA.niveles.find(n => n.id === id) || {nombre:id, col:'sk
 const col = k => COLORS[k] || COLORS.sky;
 const isPlayable = g => g.estado === 'publicado' && (ENG[g.motor] || g.url);
 const gameById = id => DATA.games.find(g => g.id === id);
-const agesTxt = g => { const a = [...g.edades].sort((x,y)=>x-y); return a.length === 1 ? a[0] + ' años' : (a.length > 1 && a[a.length-1]-a[0] === a.length-1 ? a[0] + ' a ' + a[a.length-1] + ' años' : a.join(', ') + ' años'); };
+const agesTxt = g => { const a0 = [...g.edades].sort((x,y)=>x-y); return a0.length === 1 ? a0[0] + ' años' : a0[0] + ' a ' + a0[a0.length-1] + ' años'; };
+const agesTxtOld = g => { const a = [...g.edades].sort((x,y)=>x-y); return a.length === 1 ? a[0] + ' años' : (a.length > 1 && a[a.length-1]-a[0] === a.length-1 ? a[0] + ' a ' + a[a.length-1] + ' años' : a.join(', ') + ' años'); };
 
 /* ============ progreso (solo en este dispositivo) ============ */
 const MEDALS = [{n:5,t:'Bronce',c:'#E8A87C'},{n:15,t:'Plata',c:'#C9D3E3'},{n:30,t:'Oro',c:'#FFD66B'},{n:50,t:'Diamante',c:'#9ADCF7'}];
@@ -1966,7 +2053,7 @@ function renderFilters(){
   $('#f-age').innerHTML = '<b>Edad</b>' + ages.map(([k,l]) => `<button class="fbtn" type="button" data-age="${k}" aria-pressed="${F.age === k}">${l}</button>`).join('');
   $('#f-grado').innerHTML = '<b>Grado</b>' + [['all','Todos',[]], ...META.grados].map(([k,l]) => `<button class="fbtn" type="button" data-grado="${k}" aria-pressed="${F.grado === k}">${l}</button>`).join('');
   $('#f-hab').innerHTML = '<b>Habilidad</b>' + [['all','Todas',[]], ...META.habilidades].map(([k,l]) => `<button class="fbtn" type="button" data-hab="${k}" aria-pressed="${F.hab === k}">${l}</button>`).join('');
-  $('#f-lvl').innerHTML = '<b>Nivel</b>' + [{id:'all',nombre:'Todos'}, ...DATA.niveles].map(n => `<button class="fbtn" type="button" data-lvl="${esc(n.id)}" aria-pressed="${F.lvl === n.id}">${esc(n.nombre)}</button>`).join('');
+  $('#f-lvl').innerHTML = '<b>Dificultad</b>' + [{id:'all',nombre:'Todos'}, ...DATA.niveles].map(n => `<button class="fbtn" type="button" data-lvl="${esc(n.id)}" aria-pressed="${F.lvl === n.id}">${esc(n.nombre)}</button>`).join('');
   $('#f-cat').innerHTML = '<b>Mundo</b>' + [{id:null,nombre:'Todos'}, ...DATA.cats.filter(c => c.activa !== false)].map(c => `<button class="fbtn" type="button" data-fcat="${esc(c.id || '')}" aria-pressed="${(F.cat || null) === c.id}">${esc(c.nombre)}</button>`).join('');
   $('#f-fav').setAttribute('aria-pressed', F.fav);
 }
@@ -2005,11 +2092,11 @@ function spinWheel(){
   const cur = ((rot % 360) + 360) % 360, delta = (((360 - theta - cur) % 360) + 360) % 360;
   rot += 1800 + delta;
   $('#wheel').style.transform = `rotate(${rot}deg)`;
-  box.innerHTML = `<div class="rmas">${mascot('wow', 120)}</div><span class="eyebrow" style="--c:var(--coral)"><i></i>Girando…</span><p class="big">¿Qué nos tocará?</p>`;
+  box.innerHTML = `<div class="rmas">${mascot('wow', 72)}</div><span class="eyebrow" style="--c:var(--coral)"><i></i>Girando…</span><p class="big">¿Qué nos tocará?</p>`;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   setTimeout(() => {
     const g = pick(visibleGames().filter(g => g.cat === w.c.id && isPlayable(g) && !g.url));
-    box.innerHTML = `<div class="rmas">${mascot('cheer', 120)}</div><span class="eyebrow" style="--c:var(--coral)"><i></i>Te tocó</span><p class="big" id="r-cat">${esc(w.c.nombre)}</p><p class="lead" style="font-size:18px">Juega «${esc(g.titulo)}»: ${esc(g.habilidad.toLowerCase())}.</p>
+    box.innerHTML = `<div class="rmas">${mascot('cheer', 72)}</div><span class="eyebrow" style="--c:var(--coral)"><i></i>Te tocó</span><p class="big" id="r-cat">${esc(w.c.nombre)}</p><p class="lead" style="font-size:18px">Juega «${esc(g.titulo)}»: ${esc(g.habilidad.toLowerCase())}.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><button class="btn dark" type="button" id="r-go" data-play="${esc(g.id)}">¡Empezar! <svg width="18" height="18"><use href="#i-arr"/></svg></button><button class="btn" type="button" id="spin">Girar otra vez</button></div>`;
     box.classList.remove('pop'); void box.offsetWidth; box.classList.add('pop');
     spinning = false; $('#hub').disabled = false; S_OK();
@@ -2032,6 +2119,8 @@ function renderMats(){
 }
 /* ============ biblioteca de actividades (interactivas + PDF) ============ */
 const MB = {tipo:'todas'};
+const MB_GRUPOS = {'Contar y números':'Números','Comparar cantidades':'Números','Figuras geométricas':'Formas y espacio','Orientación y espacio':'Formas y espacio','Patrones y series':'Patrones y lógica','Memoria y lógica':'Patrones y lógica','Retos de lógica':'Patrones y lógica','Problemas':'Problemas y medidas','Medidas y tiempo':'Problemas y medidas','Arte y números':'Arte y lectura','Vocabulario y lectura':'Arte y lectura'};
+const mbGrupo = a => MB_GRUPOS[a.tipo] || 'Arte y lectura';
 function mbForma(f){ const fill = f.fill || 'none', st = f.stroke ? ` stroke="${f.stroke}" stroke-width="${f.sw||2}" stroke-linejoin="round" stroke-linecap="round"` : '';
   if (f.t === 'circle') return `<circle cx="${f.cx}" cy="${f.cy}" r="${f.r}" fill="${fill}"${st}/>`;
   if (f.t === 'rect') return `<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="${f.r||0}" fill="${fill}"${st}/>`;
@@ -2056,7 +2145,7 @@ function mbTarjeta(a, e, M, otra){
   const rango = a.edades.length > 1 ? `${a.edades[0]} a ${a.edades[a.edades.length-1]} años` : `${a.edades[0]} años`;
   const url = `/matematicas/actividad/?a=${a.id}&e=${ed}`;
   const nj = ok ? a.datos[e].length : 0;
-  const acc = ok ? `<a class="btn dark" href="${url}" data-mat="${a.id}">▶ Realizar aquí</a><div class="pdfs" role="group" aria-label="Descargar PDF"><span>Descargar PDF:</span>${a.pdf[e].map((u, i) => `<a href="${u}" download aria-label="PDF del juego ${i + 1}">${i + 1}</a>`).join('')}</div>`
+  const acc = ok ? `<a class="btn dark" href="${url}" data-mat="${a.id}">▶ Realizar aquí</a><div class="pdfs" role="group" aria-label="Descargar PDF para ${e} años"><a class="btn pdfb" href="${a.pdf[e][0]}" download data-pdfa="${a.id}">⬇ Descargar PDF · ${e} años</a>${a.pdf[e].length > 1 ? `<label class="pdfv">Versión <select data-pdfsel aria-label="Versión del PDF">${a.pdf[e].map((u, i) => `<option value="${u}">${i + 1}</option>`).join('')}</select></label>` : ''}</div>`
     : `<button class="btn dark" type="button" data-medad="${ed}">Ver para ${ed} años</button>`;
   return `<article class="ac${ok ? '' : ' otra'}" style="--t:${t};--c:${c}"><div class="art">${mbArte(a.id, M)}<span class="edtag">${ok ? e + ' años' : rango}</span></div>
     <div class="bd"><h3>${esc(a.nombre)}</h3><p>${esc(a.desc)}</p>
@@ -2068,15 +2157,16 @@ function renderMateriales(){
   const M = window.MATERIALES, box = $('#mCards'); if (!M || !box) return;
   const e = mbEdad();
   $('#mEdad').innerHTML = [3,4,5,6,7].map(n => `<button type="button" data-medad="${n}" aria-pressed="${n === e}" aria-label="${n} años">${mbFig(M.figuras[MB_EDADES[n]])}<b>${n}</b><small>años</small></button>`).join('');
-  const tipos = ['todas', ...new Set(M.actividades.map(a => a.tipo))];
+  const tipos = ['todas', ...new Set(M.actividades.map(mbGrupo))];
   if (!tipos.includes(MB.tipo)) MB.tipo = 'todas';
   $('#mTipos').innerHTML = tipos.map(t => `<button type="button" data-mtipo="${esc(t)}" aria-pressed="${t === MB.tipo}">${t === 'todas' ? 'Todas' : esc(t)}</button>`).join('');
-  const lista = M.actividades.filter(a => MB.tipo === 'todas' || a.tipo === MB.tipo);
+  const lista = M.actividades.filter(a => MB.tipo === 'todas' || mbGrupo(a) === MB.tipo);
   const si = lista.filter(a => a.edades.includes(e)), no = lista.filter(a => !a.edades.includes(e));
   $('#mRec').innerHTML = `Para <b>${e} años</b> hay <b>${M.actividades.filter(a => a.edades.includes(e)).length} actividades</b>. Cada una se puede jugar en la pantalla o imprimir; la dificultad y las instrucciones se ajustan a la edad.`;
   box.innerHTML = si.map(a => mbTarjeta(a, e, M)).join('') || '<div class="empty">No hay actividades de este tipo para esta edad todavía.</div>';
   $('#mOtras').innerHTML = no.length ? `<div class="mot"><h3>También hay para otras edades</h3><p style="color:var(--ink-2)">Toca el botón para cambiar la edad.</p><div class="ml2">${no.map(a => mbTarjeta(a, e, M, true)).join('')}</div></div>` : '';
 }
+document.addEventListener('change', ev => { const sel = ev.target.closest('[data-pdfsel]'); if (sel){ const a = sel.closest('.pdfs').querySelector('.pdfb'); if (a) a.href = sel.value; } });
 document.addEventListener('click', ev => {
   const b = ev.target.closest('[data-medad]'); if (b){ store.set('sc_mate_edad', +b.dataset.medad); renderMateriales(); return; }
   const t = ev.target.closest('[data-mtipo]'); if (t){ MB.tipo = t.dataset.mtipo; renderMateriales(); }
@@ -2124,7 +2214,12 @@ const FREE = [
 ];
 
 /* familias */
-const FAM = {sel: null, cat: null};
+const FAM = {sel: null, cat: null, q: ''};
+function famOpts(gs, sel){
+  const q = (FAM.q || '').trim().toLowerCase(), norm = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), nq = norm(q);
+  const ok = gs.filter(x => !nq || norm(x.titulo).includes(nq) || x.id === sel);
+  return DATA.cats.map(c => ({c, l: ok.filter(x => x.cat === c.id)})).filter(x => x.l.length).map(x => `<optgroup label="${esc(x.c.nombre)}">${x.l.map(y => `<option value="${esc(y.id)}"${y.id === sel ? ' selected' : ''}>${esc(y.titulo)}</option>`).join('')}</optgroup>`).join('');
+}
 function renderFam(sel){
   const gs = visibleGames(); if (!gs.length){ $('#fam').innerHTML = ''; return; }
   if (sel) FAM.sel = sel;
@@ -2139,7 +2234,7 @@ function renderFam(sel){
     ['Materiales para casa o aula', f.materiales, 'rose', '✂️'], ['Qué observar', f.observar, 'lilac', '👀']
   ].map(([t, d, c, ic]) => `<${isPlayable(g) ? `button type="button" class="fb fbp" data-play="${esc(g.id)}" title="Jugar ${esc(g.titulo)}"` : 'div class="fb"'} style="--t:${col(c)[0]};--c:${col(c)[1]}"><span class="fi" aria-hidden="true">${ic}</span><div><h4>${t}</h4><p>${esc(d || '—')}</p></div>${isPlayable(g) ? '<span class="fgoi" aria-hidden="true">▶</span>' : ''}</${isPlayable(g) ? 'button' : 'div'}>`).join('');
   $('#fam').innerHTML = `<div class="fp"><p class="fq">1 · Elige un juego</p>
-    <div class="fts" role="group" aria-label="Mundos">${tabs}</div><div class="fgs" role="group" aria-label="Juegos">${lista}</div></div>
+    <div class="fsel"><label for="fam-q">Buscar un juego</label><input type="search" id="fam-q" placeholder="Escribe parte del nombre" autocomplete="off" value="${esc(FAM.q || '')}"><label for="fam-sel">Juego</label><select id="fam-sel">${famOpts(gs, g.id)}</select></div></div>
     <div class="fl">
     ${isPlayable(g) ? `<button type="button" class="fth fthb" data-play="${esc(g.id)}" aria-label="Jugar ${esc(g.titulo)}">${arte}<span class="fplay"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button>` : `<div class="fth" aria-hidden="true">${arte}</div>`}<h4 class="ftit">${esc(g.titulo)}</h4>
     <div class="mchips"><span>${esc(agesTxt(g))}</span><span>${esc(catById(g.cat).nombre)}</span><span class="lv" style="--t2:${col(lvlById(g.nivel).col)[1]}">${esc(lvlById(g.nivel).nombre)}</span></div>
@@ -2165,7 +2260,7 @@ const starsRow = (n, max = 3, size = 18) => Array.from({length: max}, (_, i) => 
 const catProg = id => { const gs = visibleGames().filter(g => g.cat === id && isPlayable(g) && !g.url); return {tot: gs.length * 3, got: gs.reduce((s, g) => s + (P.best[g.id] || 0), 0)}; };
 
 function renderHero(){
-  const rm = $('#rbox .rmas'); if (rm && !rm.innerHTML) rm.innerHTML = mascot('happy', 110);
+  const rm = $('#rbox .rmas'); if (rm && !rm.innerHTML) rm.innerHTML = mascot('happy', 72);
   const pcs = [['p-dice','left:-2%;top:2%;width:19%;--r:-8deg;animation-delay:-1s'],['p-tri','right:-2%;top:6%;width:17%;--r:8deg;animation-delay:-3s'],['p-star','right:-3%;top:44%;width:15%;--r:10deg;animation-delay:-2s'],['p-abacus','left:-4%;top:46%;width:18%;--r:-10deg;animation-delay:-4s'],['p-ring','left:36%;top:-3%;width:12%;--r:-4deg;animation-delay:-5s'],['p-compass','right:6%;bottom:22%;width:15%;--r:-6deg;animation-delay:-1.5s'],['p-map','left:2%;bottom:24%;width:16%;--r:6deg;animation-delay:-2.5s']];
   $('#hero-scene').innerHTML = heroArt() + `<div class="hm">${mascot('cheer', 240)}</div><div class="hb">¡Hola! Soy Semi. ¿Jugamos?</div>`
     + pcs.map(([id, st]) => `<svg class="pc" style="${st}" viewBox="0 0 64 64"><use href="#${id}"/></svg>`).join('')
@@ -2186,20 +2281,26 @@ function renderCats(){
   $('#q-games').textContent = visibleGames().filter(isPlayable).length;
 }
 
+let GL_N = 12, GL_KEY = '';
 function renderGames(){
-  const list = filteredGames();
-  $('#rcount').textContent = list.length ? `Mostrando ${list.length} ${list.length === 1 ? 'juego' : 'juegos'}` : '';
-  $('#gl').innerHTML = list.length ? list.map(g => {
+  const all = filteredGames(), key = JSON.stringify(F);
+  if (key !== GL_KEY){ GL_KEY = key; GL_N = 12; }
+  const list = all.slice(0, GL_N);
+  $('#rcount').textContent = all.length ? (all.length > list.length ? `Mostrando ${list.length} de ${all.length} juegos` : `Mostrando ${all.length} ${all.length === 1 ? 'juego' : 'juegos'}`) : 'No hay juegos con estos filtros';
+  const nx = ['grado','hab','lvl'].filter(k => F[k] !== 'all').length + (F.fav ? 1 : 0), mb = $('#f-mas');
+  if (mb) mb.firstChild.textContent = nx ? `Más filtros (${nx}) ` : 'Más filtros ';
+  $('#gl').innerHTML = (all.length ? list.map(g => {
     const c = catById(g.cat), [t, d] = col(c.col), lv = lvlById(g.nivel), play = isPlayable(g), fav = P.favs.includes(g.id);
-    return `<article class="gc ${play ? '' : 'soon'}" style="--t:${t};--c:${d};--t2:${col(lv.col)[1]}">
+    return `<article class="gc ${play ? '' : 'soon'}${PORTADAS[g.portada] ? '' : ' sinp'}" style="--t:${t};--c:${d};--t2:${col(lv.col)[1]}">
       <div class="th">${PORTADAS[g.portada] ? PORTADAS[g.portada]() : catScene(g.cat)}${play ? '' : '<span class="tagsoon">Próximamente</span>'}
         <button class="fav" type="button" data-fav="${esc(g.id)}" aria-pressed="${fav}" aria-label="${fav ? 'Quitar de' : 'Guardar en'} favoritos: ${esc(g.titulo)}"><svg viewBox="0 0 24 24" stroke-linejoin="round"><use href="#i-heart2"/></svg></button>
         <span class="gicon">${pic(g.pic, 60)}</span>
         <span class="gstars" aria-label="${P.best[g.id] || 0} de 3 estrellas">${starsRow(P.best[g.id] || 0, 3, 22)}</span></div>
       <div class="bd"><h3>${esc(g.titulo)}</h3><p class="sk">Aprendo a: ${esc(g.habilidad)}</p>
-        <div class="mchips"><span>${esc(agesTxt(g))}</span><span>${esc(c.nombre)}</span><span class="lv">${esc(lv.nombre)}</span><span>${esc(g.tiempo)}</span></div>
+        <div class="mchips"><span>${esc(agesTxt(g))}</span><span>${esc(g.tiempo)}</span><span class="lv">${esc(lv.nombre)}</span></div>
         ${play ? `<button class="btn dark" type="button" data-play="${esc(g.id)}">¡Jugar! <svg width="18" height="18"><use href="#i-arr"/></svg></button>` : `<button class="btn" type="button" disabled style="opacity:.55;cursor:not-allowed">Muy pronto</button>`}</div></article>`;
-  }).join('') : `<div class="empty"><div style="display:flex;justify-content:center">${mascot('think', 110)}</div><b style="font:800 22px var(--display)">Ups, por aquí no hay juegos</b><p style="margin-top:6px;color:var(--ink-2)">Prueba con otros filtros.</p><button class="btn sm" type="button" id="f-reset2" style="margin-top:14px">Quitar filtros</button></div>`;
+  }).join('') : `<div class="empty"><div style="display:flex;justify-content:center">${mascot('think', 110)}</div><b style="font:800 22px var(--display)">Ups, por aquí no hay juegos</b><p style="margin-top:6px;color:var(--ink-2)">Prueba con otros filtros.</p><button class="btn sm" type="button" id="f-reset2" style="margin-top:14px">Quitar filtros</button></div>`)
+    + (all.length > list.length ? `<div class="gmore"><button class="btn" type="button" id="gl-more">Ver más juegos <svg width="18" height="18"><use href="#i-arr"/></svg></button></div>` : '');
 }
 
 /* ---- reto del día: elige edad y dificultad; cada día cambia solo ---- */
@@ -2223,12 +2324,12 @@ function renderReto(){
     <h3>${ch.kind === 'sopa' ? ch.pregunta : esc(ch.pregunta)}</h3>
     ${opts}
     <div class="fb" id="reto-fb" role="status" aria-live="polite">${done ? '¡Ya resolviste este reto! Prueba otra edad o dificultad, o vuelve mañana para uno nuevo.' : ''}</div></div>
-    <div class="rside"><div id="reto-m">${mascot(done ? 'cheer' : 'think', 130)}</div><div class="rvis" id="reto-vis">${ch.kind === 'sopa' ? sopa : ch.vis}</div></div>`;
+    <div class="rside"><div id="reto-m">${mascot(done ? 'cheer' : 'think', 84)}</div><div class="rvis" id="reto-vis">${ch.kind === 'sopa' ? sopa : ch.vis}</div></div>`;
   if (done) { const b = ch.kind === 'opts' && $$('#reto-box [data-reto]').find(x => x.dataset.reto === String(ch.ok)); if (b) b.classList.add('sol'); }
 }
 function retoWin(host){
   const k = retoKey(RP.age, RP.lvl), fb = $('#reto-fb'), m = $('#reto-m');
-  fb.className = 'fb ok'; fb.textContent = RC.bien || '¡Muy bien!'; S_OK(); confetti($('#reto-box')); m.innerHTML = mascot('cheer', 130);
+  fb.className = 'fb ok'; fb.textContent = RC.bien || '¡Muy bien!'; S_OK(); confetti($('#reto-box')); m.innerHTML = mascot('cheer', 84);
   if (!P.retoK[k]){
     P.retoK[k] = 1; let extra = '';
     if (!P.reto[localDay()]){ P.reto[localDay()] = 1; P.stars++; extra = ' ¡Ganaste 1 estrella!'; }
@@ -2240,9 +2341,9 @@ function retoWin(host){
 }
 function retoBad(btn){
   const fb = $('#reto-fb'), m = $('#reto-m');
-  fb.className = 'fb bad'; fb.textContent = 'Casi. Pista: ' + RC.pista; S_BAD(); m.innerHTML = mascot('oops', 130);
+  fb.className = 'fb bad'; fb.textContent = 'Casi. Pista: ' + RC.pista; S_BAD(); m.innerHTML = mascot('oops', 84);
   if (btn) btn.classList.add('no');
-  setTimeout(() => { if (btn) btn.classList.remove('no'); m.innerHTML = mascot('think', 130); }, 900);
+  setTimeout(() => { if (btn) btn.classList.remove('no'); m.innerHTML = mascot('think', 84); }, 900);
 }
 function answerReto(btn){
   if (RC.kind !== 'opts') return;
@@ -2752,6 +2853,8 @@ document.addEventListener('click', e => {
   if ((el = t.closest('[data-fcat]'))){ F.cat = el.dataset.fcat || null; renderCats(); renderFilters(); renderGames(); return; }
   if (t.closest('#f-fav')){ F.fav = !F.fav; renderFilters(); renderGames(); return; }
   if (t.closest('#f-reset') || t.closest('#f-reset2')){ resetFilters(); return; }
+  if (t.closest('#gl-more')){ GL_N += 12; renderGames(); const g = $('#gl .gc:nth-child(' + (GL_N - 11) + ') [data-play]'); if (g) g.focus({preventScroll:false}); return; }
+  if (t.closest('#f-mas')){ const b = $('#f-mas'), o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o); $('#fmas').hidden = !o; return; }
   if ((el = t.closest('[data-fav]'))){ const id = el.dataset.fav, i = P.favs.indexOf(id); if (i >= 0) P.favs.splice(i, 1); else P.favs.push(id); saveP(); renderGames(); renderLogros(); return; }
   if ((el = t.closest('[data-play]'))){ openGame(el.dataset.play); return; }
   if (t.closest('#spin') || t.closest('#hub')){ spinWheel(); return; }
@@ -2776,6 +2879,8 @@ document.addEventListener('click', e => {
 });
 $('#ab').addEventListener('input', e => { if (e.target.dataset.list && e.target.type !== 'file' && e.target.tagName !== 'SELECT' && e.target.type !== 'checkbox') setField(e.target); });
 $('#ab').addEventListener('change', e => { if (e.target.dataset.list) setField(e.target); });
+document.addEventListener('input', e => { if (e.target.id === 'fam-q'){ FAM.q = e.target.value; $('#fam-sel').innerHTML = famOpts(visibleGames(), FAM.sel); } });
+document.addEventListener('change', e => { if (e.target.id === 'fam-sel') renderFam(e.target.value); });
 document.addEventListener('click', e => {
   const c = e.target.closest('[data-fcat]'); if (c){ FAM.cat = c.dataset.fcat; renderFam(); return; }
   const g = e.target.closest('[data-fgame]'); if (g) renderFam(g.dataset.fgame);
@@ -2812,18 +2917,39 @@ burger.addEventListener('click', () => setMenu(!drawer.classList.contains('open'
 drawer.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
 document.addEventListener('click', e => { if (drawer.classList.contains('open') && !e.target.closest('#drawer') && !e.target.closest('#burger')) setMenu(false); });
 
-/* menú activo según la sección */
-const navLinks = $$('#nav a'), secMap = {};
-navLinks.forEach(a => { const h = a.getAttribute('href'); const s = h.startsWith('#') ? $(h) : null; if (s) secMap[s.id] = a; });
-if ('IntersectionObserver' in window){
-  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ navLinks.forEach(a => a.classList.remove('on')); const a = secMap[en.target.id]; if (a){ a.classList.add('on'); const nv = $('#nav'), nr = nv.getBoundingClientRect(), ar = a.getBoundingClientRect(); if (nv.scrollWidth > nv.clientWidth) nv.scrollTo({left: nv.scrollLeft + (ar.left - nr.left) - (nr.width - ar.width) / 2, behavior: 'smooth'}); } } }), {rootMargin:'-35% 0px -60% 0px'});
-  Object.keys(secMap).forEach(id => io.observe($('#' + id)));
+/* submenú «Más» */
+const moreB = $('#more-b'), moreM = $('#more-m');
+function setMore(o){ moreB.setAttribute('aria-expanded', o); moreM.hidden = !o; }
+moreB.addEventListener('click', () => setMore(moreM.hidden));
+moreM.addEventListener('click', e => { if (e.target.closest('a')) setMore(false); });
+document.addEventListener('click', e => { if (!moreM.hidden && !e.target.closest('.more')) setMore(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !moreM.hidden){ setMore(false); moreB.focus(); } });
+
+/* menú activo según la sección visible (posición real) */
+const SEC_IDS = ['categorias','juegos','ruleta','reto','logros','videos','materiales','libre','familias'];
+const SEC_NAV = {categorias:'juegos', juegos:'juegos', ruleta:'juegos', reto:'reto', logros:'libre', videos:'videos', materiales:'materiales', libre:'libre', familias:'familias'};
+const navAll = $$('#nav a, #drawer a'), upB = $('#up');
+function marcarMenu(){
+  const lim = innerHeight * .4; let act = null;
+  SEC_IDS.forEach(id => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= lim) act = id; });
+  const last = document.getElementById('familias');
+  if (act && last && last.getBoundingClientRect().bottom < innerHeight * .4) act = null;
+  const dest = act ? SEC_NAV[act] : null;
+  navAll.forEach(a => { const on = !!dest && (a.getAttribute('href') === '#' + dest || (act === 'logros' && a.getAttribute('href') === '#logros')); a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  const enMas = act === 'libre' || act === 'logros';
+  moreB.classList.toggle('on', enMas); if (enMas) moreB.setAttribute('aria-current', 'page'); else moreB.removeAttribute('aria-current');
+  upB.hidden = scrollY < 600;
 }
+let mmTick = false;
+addEventListener('scroll', () => { if (!mmTick){ mmTick = true; requestAnimationFrame(() => { mmTick = false; marcarMenu(); }); } }, {passive:true});
+addEventListener('resize', marcarMenu);
+upB.addEventListener('click', () => scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}));
+setTimeout(marcarMenu, 0);
 
 /* WhatsApp flotante */
 const wm = $('#wa-m');
-setTimeout(() => { try { if (!sessionStorage.getItem('wa-x')) wm.classList.add('show'); } catch(_) { wm.classList.add('show'); } }, 2500);
-$('#wa-x').addEventListener('click', () => { wm.classList.remove('show'); try { sessionStorage.setItem('wa-x', '1'); } catch(_) {} });
+setTimeout(() => { try { if (!localStorage.getItem('sc_wa_cerrado')) { wm.classList.add('show'); setTimeout(() => wm.classList.remove('show'), 9000); } } catch(_) { wm.classList.add('show'); } }, 2500);
+$('#wa-x').addEventListener('click', () => { wm.classList.remove('show'); try { localStorage.setItem('sc_wa_cerrado', '1'); } catch(_) {} });
 $('#wa-b').addEventListener('click', () => wm.classList.remove('show'));
 
 /* arranque */
