@@ -1,0 +1,70 @@
+{
+ "id": "hecho-opinion-1",
+ "titulo": "Hecho u opinión",
+ "grado": "4º y 5º",
+ "tema": "hecho-opinion-1",
+ "mecanica": "hecho-opinion",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "Colombia tiene tres cordilleras en los Andes.",
+   "respuesta": "hecho",
+   "por_que": "Se puede comprobar en un mapa."
+  },
+  {
+   "texto": "El helado de fresa es el mejor del mundo.",
+   "respuesta": "opinion",
+   "por_que": "«El mejor» depende de los gustos."
+  },
+  {
+   "texto": "El agua hierve a 100 grados al nivel del mar.",
+   "respuesta": "hecho",
+   "por_que": "Se puede medir con un termómetro."
+  },
+  {
+   "texto": "Creo que los lunes son aburridos.",
+   "respuesta": "opinion",
+   "por_que": "«Creo» y «aburridos» muestran lo que piensa alguien."
+  },
+  {
+   "texto": "Un año tiene doce meses.",
+   "respuesta": "hecho",
+   "por_que": "Se puede comprobar en un calendario."
+  },
+  {
+   "texto": "Las películas de miedo son feas.",
+   "respuesta": "opinion",
+   "por_que": "«Feas» depende de quien las vea."
+  },
+  {
+   "texto": "La Tierra gira alrededor del Sol.",
+   "respuesta": "hecho",
+   "por_que": "Los científicos lo han comprobado."
+  },
+  {
+   "texto": "El azul es el color más bonito.",
+   "respuesta": "opinion",
+   "por_que": "«Más bonito» es una preferencia."
+  },
+  {
+   "texto": "Una araña tiene ocho patas.",
+   "respuesta": "hecho",
+   "por_que": "Se puede contar."
+  },
+  {
+   "texto": "Aprender a nadar es lo más divertido.",
+   "respuesta": "opinion",
+   "por_que": "«Lo más divertido» depende de cada persona."
+  },
+  {
+   "texto": "El corazón bombea sangre por el cuerpo.",
+   "respuesta": "hecho",
+   "por_que": "La ciencia lo ha comprobado."
+  },
+  {
+   "texto": "Pienso que el perro es mejor mascota que el gato.",
+   "respuesta": "opinion",
+   "por_que": "«Pienso» y «mejor» indican una opinión."
+  }
+ ]
+}

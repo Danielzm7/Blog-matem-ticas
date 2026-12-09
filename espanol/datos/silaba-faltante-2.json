@@ -1,0 +1,82 @@
+{
+ "id": "silaba-faltante-2",
+ "titulo": "Sílabas con grupos",
+ "grado": "2º",
+ "tema": "silaba-faltante-2",
+ "mecanica": "silaba",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🚂",
+   "patron": "__n",
+   "correcta": "tre",
+   "distractores": [
+    "bla",
+    "pro"
+   ]
+  },
+  {
+   "imagen": "🍴",
+   "patron": "__chete",
+   "correcta": "ma",
+   "distractores": [
+    "tre",
+    "cla"
+   ]
+  },
+  {
+   "imagen": "🌸",
+   "patron": "__r",
+   "correcta": "flo",
+   "distractores": [
+    "gra",
+    "pla"
+   ]
+  },
+  {
+   "imagen": "🔑",
+   "patron": "__ve",
+   "correcta": "lla",
+   "distractores": [
+    "bra",
+    "dro"
+   ]
+  },
+  {
+   "imagen": "🌳",
+   "patron": "ár__l",
+   "correcta": "bo",
+   "distractores": [
+    "tra",
+    "fle"
+   ]
+  },
+  {
+   "imagen": "🐙",
+   "patron": "pul__",
+   "correcta": "po",
+   "distractores": [
+    "blo",
+    "gri"
+   ]
+  },
+  {
+   "imagen": "🧊",
+   "patron": "__lo",
+   "correcta": "hie",
+   "distractores": [
+    "tre",
+    "cra"
+   ]
+  },
+  {
+   "imagen": "🍌",
+   "patron": "plá__no",
+   "correcta": "ta",
+   "distractores": [
+    "me",
+    "li"
+   ]
+  }
+ ]
+}

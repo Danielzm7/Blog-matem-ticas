@@ -1,0 +1,66 @@
+{
+ "id": "zoo-silabas-2",
+ "titulo": "Zoo de sílabas: 3 y 4 sílabas",
+ "grado": "2º a 5º",
+ "tema": "zoo-silabas-2",
+ "mecanica": "zoo",
+ "tiempo": null,
+ "items": [
+  {
+   "palabra": "conejo",
+   "silabas": [
+    "co",
+    "ne",
+    "jo"
+   ],
+   "imagen": "🐰"
+  },
+  {
+   "palabra": "jirafa",
+   "silabas": [
+    "ji",
+    "ra",
+    "fa"
+   ],
+   "imagen": "🦒"
+  },
+  {
+   "palabra": "tortuga",
+   "silabas": [
+    "tor",
+    "tu",
+    "ga"
+   ],
+   "imagen": "🐢"
+  },
+  {
+   "palabra": "canguro",
+   "silabas": [
+    "can",
+    "gu",
+    "ro"
+   ],
+   "imagen": "🦘"
+  },
+  {
+   "palabra": "mariposa",
+   "silabas": [
+    "ma",
+    "ri",
+    "po",
+    "sa"
+   ],
+   "imagen": "🦋"
+  },
+  {
+   "palabra": "elefante",
+   "silabas": [
+    "e",
+    "le",
+    "fan",
+    "te"
+   ],
+   "imagen": "🐘"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "leer-palabras",
+ "titulo": "Escucha y lee",
+ "grado": "Preescolar y 1º",
+ "tema": "leer-palabras",
+ "mecanica": "leer",
+ "tiempo": null,
+ "consigna": "audio",
+ "items": [
+  {
+   "imagen": "🍐",
+   "correcta": "pera",
+   "distractores": [
+    "sapo",
+    "ola"
+   ]
+  },
+  {
+   "imagen": "🐸",
+   "correcta": "sapo",
+   "distractores": [
+    "luna",
+    "pelo"
+   ]
+  },
+  {
+   "imagen": "🌊",
+   "correcta": "ola",
+   "distractores": [
+    "coco",
+    "puma"
+   ]
+  },
+  {
+   "imagen": "🥥",
+   "correcta": "coco",
+   "distractores": [
+    "cara",
+    "puma"
+   ]
+  },
+  {
+   "imagen": "🐆",
+   "correcta": "puma",
+   "distractores": [
+    "cara",
+    "sapo"
+   ]
+  },
+  {
+   "imagen": "🙂",
+   "correcta": "cara",
+   "distractores": [
+    "coco",
+    "pera"
+   ]
+  },
+  {
+   "imagen": "🐱",
+   "correcta": "gato",
+   "distractores": [
+    "pato",
+    "mano"
+   ]
+  },
+  {
+   "imagen": "✋",
+   "correcta": "mano",
+   "distractores": [
+    "luna",
+    "gato"
+   ]
+  }
+ ]
+}

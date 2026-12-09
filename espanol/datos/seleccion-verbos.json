@@ -1,0 +1,99 @@
+{
+ "id": "seleccion-verbos",
+ "titulo": "Encuentra el verbo",
+ "grado": "3º, 4º y 5º",
+ "tema": "seleccion-verbos",
+ "mecanica": "seleccion",
+ "tiempo": null,
+ "consigna": "Toca el verbo (la palabra que dice una acción)",
+ "items": [
+  {
+   "oracion": "El viento sopla durante la tormenta.",
+   "palabras": [
+    "tormenta",
+    "sopla",
+    "viento",
+    "durante"
+   ],
+   "correcta": 1,
+   "por_que": "«sopla» dice qué hace el viento."
+  },
+  {
+   "oracion": "Mi abuela cocina arroz con pollo.",
+   "palabras": [
+    "abuela",
+    "arroz",
+    "cocina",
+    "pollo"
+   ],
+   "correcta": 2,
+   "por_que": "«cocina» es la acción."
+  },
+  {
+   "oracion": "Los pájaros cantan en la mañana.",
+   "palabras": [
+    "pájaros",
+    "mañana",
+    "cantan",
+    "en"
+   ],
+   "correcta": 2,
+   "por_que": "«cantan» es la acción."
+  },
+  {
+   "oracion": "La maestra escribe en el tablero.",
+   "palabras": [
+    "maestra",
+    "tablero",
+    "escribe",
+    "en"
+   ],
+   "correcta": 2,
+   "por_que": "«escribe» es la acción."
+  },
+  {
+   "oracion": "Un perro grande salta la cerca.",
+   "palabras": [
+    "perro",
+    "salta",
+    "grande",
+    "cerca"
+   ],
+   "correcta": 1,
+   "por_que": "«salta» es la acción."
+  },
+  {
+   "oracion": "Los niños dibujan flores y casas.",
+   "palabras": [
+    "niños",
+    "dibujan",
+    "flores",
+    "casas"
+   ],
+   "correcta": 1,
+   "por_que": "«dibujan» es la acción."
+  },
+  {
+   "oracion": "Mi hermano lee un cuento largo.",
+   "palabras": [
+    "hermano",
+    "cuento",
+    "largo",
+    "lee"
+   ],
+   "correcta": 3,
+   "por_que": "«lee» es la acción."
+  },
+  {
+   "oracion": "La lluvia moja las calles.",
+   "palabras": [
+    "lluvia",
+    "moja",
+    "calles",
+    "las"
+   ],
+   "correcta": 1,
+   "por_que": "«moja» es la acción."
+  }
+ ]
+}

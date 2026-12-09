@@ -1,0 +1,58 @@
+{
+ "id": "zoo-silabas-1",
+ "titulo": "Zoo de sílabas: 2 sílabas",
+ "grado": "Preescolar y 1º",
+ "tema": "zoo-silabas-1",
+ "mecanica": "zoo",
+ "tiempo": null,
+ "items": [
+  {
+   "palabra": "foca",
+   "silabas": [
+    "fo",
+    "ca"
+   ],
+   "imagen": "🦭"
+  },
+  {
+   "palabra": "rana",
+   "silabas": [
+    "ra",
+    "na"
+   ],
+   "imagen": "🐸"
+  },
+  {
+   "palabra": "gato",
+   "silabas": [
+    "ga",
+    "to"
+   ],
+   "imagen": "🐱"
+  },
+  {
+   "palabra": "pato",
+   "silabas": [
+    "pa",
+    "to"
+   ],
+   "imagen": "🦆"
+  },
+  {
+   "palabra": "mono",
+   "silabas": [
+    "mo",
+    "no"
+   ],
+   "imagen": "🐒"
+  },
+  {
+   "palabra": "vaca",
+   "silabas": [
+    "va",
+    "ca"
+   ],
+   "imagen": "🐄"
+  }
+ ]
+}

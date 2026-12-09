@@ -1,0 +1,74 @@
+{
+ "id": "ruta-letras",
+ "titulo": "Ruta de letras",
+ "grado": "Preescolar y 1º",
+ "tema": "ruta-letras",
+ "mecanica": "letra",
+ "tiempo": null,
+ "items": [
+  {
+   "correcta": "b",
+   "distractores": [
+    "d",
+    "p"
+   ],
+   "voz": "la letra be"
+  },
+  {
+   "correcta": "d",
+   "distractores": [
+    "b",
+    "q"
+   ],
+   "voz": "la letra de"
+  },
+  {
+   "correcta": "p",
+   "distractores": [
+    "q",
+    "b"
+   ],
+   "voz": "la letra pe"
+  },
+  {
+   "correcta": "q",
+   "distractores": [
+    "p",
+    "g"
+   ],
+   "voz": "la letra cu"
+  },
+  {
+   "correcta": "m",
+   "distractores": [
+    "n",
+    "r"
+   ],
+   "voz": "la letra eme"
+  },
+  {
+   "correcta": "n",
+   "distractores": [
+    "m",
+    "u"
+   ],
+   "voz": "la letra ene"
+  },
+  {
+   "correcta": "j",
+   "distractores": [
+    "y",
+    "g"
+   ],
+   "voz": "la letra jota"
+  },
+  {
+   "correcta": "s",
+   "distractores": [
+    "c",
+    "z"
+   ],
+   "voz": "la letra ese"
+  }
+ ]
+}

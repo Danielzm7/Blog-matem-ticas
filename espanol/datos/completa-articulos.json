@@ -1,0 +1,90 @@
+{
+ "id": "completa-articulos",
+ "titulo": "Completa con el, la, los, las",
+ "grado": "1º y 2º",
+ "tema": "completa-articulos",
+ "mecanica": "completa",
+ "tiempo": null,
+ "items": [
+  {
+   "oracion": "___ niña lee un cuento.",
+   "opciones": [
+    "La",
+    "El",
+    "Los"
+   ],
+   "correcta": 0,
+   "pista": "«niña» es una sola y es femenina"
+  },
+  {
+   "oracion": "___ perros corren en el patio.",
+   "opciones": [
+    "Los",
+    "Las",
+    "El"
+   ],
+   "correcta": 0,
+   "pista": "«perros» son varios y es masculino"
+  },
+  {
+   "oracion": "Mamá compró ___ manzanas rojas.",
+   "opciones": [
+    "unas",
+    "unos",
+    "una"
+   ],
+   "correcta": 0,
+   "pista": "«manzanas» son varias y es femenino"
+  },
+  {
+   "oracion": "___ sol brilla en el cielo.",
+   "opciones": [
+    "El",
+    "La",
+    "Las"
+   ],
+   "correcta": 0,
+   "pista": "«sol» es uno solo y es masculino"
+  },
+  {
+   "oracion": "Pedro tiene ___ pelota nueva.",
+   "opciones": [
+    "una",
+    "un",
+    "unos"
+   ],
+   "correcta": 0,
+   "pista": "«pelota» es una sola y es femenina"
+  },
+  {
+   "oracion": "___ flores huelen muy bien.",
+   "opciones": [
+    "Las",
+    "Los",
+    "La"
+   ],
+   "correcta": 0,
+   "pista": "«flores» son varias y es femenino"
+  },
+  {
+   "oracion": "Vi ___ pájaro en el árbol.",
+   "opciones": [
+    "un",
+    "una",
+    "unas"
+   ],
+   "correcta": 0,
+   "pista": "«pájaro» es uno solo y es masculino"
+  },
+  {
+   "oracion": "___ libros están en la mesa.",
+   "opciones": [
+    "Los",
+    "La",
+    "Las"
+   ],
+   "correcta": 0,
+   "pista": "«libros» son varios y es masculino"
+  }
+ ]
+}

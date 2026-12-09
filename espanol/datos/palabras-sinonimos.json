@@ -1,0 +1,75 @@
+{
+ "id": "palabras-sinonimos",
+ "titulo": "Carrera de sinónimos",
+ "grado": "3º, 4º y 5º",
+ "tema": "palabras-sinonimos",
+ "mecanica": "palabras",
+ "tiempo": null,
+ "modo": "sinonimos",
+ "items": [
+  {
+   "objetivo": "entender",
+   "correcta": "comprender",
+   "distractores": [
+    "modestia",
+    "madre"
+   ]
+  },
+  {
+   "objetivo": "grande",
+   "correcta": "enorme",
+   "distractores": [
+    "mesa",
+    "diminuto"
+   ]
+  },
+  {
+   "objetivo": "rápido",
+   "correcta": "veloz",
+   "distractores": [
+    "lento",
+    "cuaderno"
+   ]
+  },
+  {
+   "objetivo": "bonito",
+   "correcta": "hermoso",
+   "distractores": [
+    "feo",
+    "camino"
+   ]
+  },
+  {
+   "objetivo": "contento",
+   "correcta": "feliz",
+   "distractores": [
+    "triste",
+    "lápiz"
+   ]
+  },
+  {
+   "objetivo": "hablar",
+   "correcta": "conversar",
+   "distractores": [
+    "callar",
+    "puerta"
+   ]
+  },
+  {
+   "objetivo": "casa",
+   "correcta": "hogar",
+   "distractores": [
+    "calle",
+    "ventana"
+   ]
+  },
+  {
+   "objetivo": "empezar",
+   "correcta": "comenzar",
+   "distractores": [
+    "terminar",
+    "río"
+   ]
+  }
+ ]
+}

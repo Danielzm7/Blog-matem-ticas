@@ -192,6 +192,126 @@ window.ESPANOL = {
    "mecanica": "observar",
    "desc": "Lee las palabras y luego elige las que viste.",
    "icono": "📝"
+  },
+  {
+   "id": "completa-articulos",
+   "titulo": "Completa con el, la, los, las",
+   "grado": "1º y 2º",
+   "mecanica": "completa",
+   "desc": "Arrastra el artículo que va en el hueco.",
+   "icono": "🧩"
+  },
+  {
+   "id": "completa-verbos",
+   "titulo": "Completa con el verbo correcto",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "completa",
+   "desc": "Elige la forma del verbo que encaja en la oración.",
+   "icono": "✍️"
+  },
+  {
+   "id": "seleccion-verbos",
+   "titulo": "Encuentra el verbo",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "seleccion",
+   "desc": "Toca la palabra que dice una acción.",
+   "icono": "🏃"
+  },
+  {
+   "id": "seleccion-adjetivos",
+   "titulo": "Encuentra el adjetivo",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "seleccion",
+   "desc": "Toca la palabra que dice cómo es algo.",
+   "icono": "🎨"
+  },
+  {
+   "id": "palabras-sinonimos",
+   "titulo": "Carrera de sinónimos",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "palabras",
+   "desc": "Busca la palabra que significa lo mismo.",
+   "icono": "🏁"
+  },
+  {
+   "id": "palabras-antonimos",
+   "titulo": "Carrera de antónimos",
+   "grado": "3º, 4º y 5º",
+   "mecanica": "palabras",
+   "desc": "Busca la palabra que significa lo contrario.",
+   "icono": "🛹"
+  },
+  {
+   "id": "hecho-opinion-1",
+   "titulo": "Hecho u opinión",
+   "grado": "4º y 5º",
+   "mecanica": "hecho-opinion",
+   "desc": "Decide si se puede comprobar o depende de gustos.",
+   "icono": "⚖️"
+  },
+  {
+   "id": "silaba-faltante-1",
+   "titulo": "Sílabas encantadas",
+   "grado": "Preescolar y 1º",
+   "mecanica": "silaba",
+   "desc": "Mira el dibujo y toca la sílaba que falta.",
+   "icono": "🔤"
+  },
+  {
+   "id": "silaba-faltante-2",
+   "titulo": "Sílabas con grupos",
+   "grado": "2º",
+   "mecanica": "silaba",
+   "desc": "Sílabas trabadas: bla, tra, cla, pro…",
+   "icono": "🧱"
+  },
+  {
+   "id": "leer-palabras",
+   "titulo": "Escucha y lee",
+   "grado": "Preescolar y 1º",
+   "mecanica": "leer",
+   "desc": "Escucha la palabra y toca la tarjeta correcta.",
+   "icono": "📣"
+  },
+  {
+   "id": "ruta-letras",
+   "titulo": "Ruta de letras",
+   "grado": "Preescolar y 1º",
+   "mecanica": "letra",
+   "desc": "Escucha la letra y salta a la piedra correcta.",
+   "icono": "🪨"
+  },
+  {
+   "id": "zoo-silabas-1",
+   "titulo": "Zoo de sílabas: 2 sílabas",
+   "grado": "Preescolar y 1º",
+   "mecanica": "zoo",
+   "desc": "Arma el nombre del animal con sus sílabas.",
+   "icono": "🦁"
+  },
+  {
+   "id": "zoo-silabas-2",
+   "titulo": "Zoo de sílabas: 3 y 4 sílabas",
+   "grado": "2º a 5º",
+   "mecanica": "zoo",
+   "desc": "Palabras más largas: conejo, jirafa, mariposa…",
+   "icono": "🦒"
+  },
+  {
+   "id": "rompe-letras-1",
+   "titulo": "Rompecabezas: a, b, c, d",
+   "grado": "Preescolar y 1º",
+   "mecanica": "rompe",
+   "desc": "Arma la tarjeta de cada letra (2×2).",
+   "icono": "🧩"
+  },
+  {
+   "id": "rompe-letras-2",
+   "titulo": "Rompecabezas: m, n, o, p",
+   "grado": "1º y 2º",
+   "mecanica": "rompe",
+   "desc": "Arma la tarjeta de cada letra (3×3).",
+   "icono": "🧩"
   }
  ]
 };

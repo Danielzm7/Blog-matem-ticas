@@ -1,0 +1,82 @@
+{
+ "id": "silaba-faltante-1",
+ "titulo": "Sílabas encantadas",
+ "grado": "Preescolar y 1º",
+ "tema": "silaba-faltante-1",
+ "mecanica": "silaba",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🐸",
+   "patron": "__na",
+   "correcta": "ra",
+   "distractores": [
+    "fu",
+    "ba"
+   ]
+  },
+  {
+   "imagen": "🐱",
+   "patron": "ga__",
+   "correcta": "to",
+   "distractores": [
+    "ma",
+    "pi"
+   ]
+  },
+  {
+   "imagen": "🐒",
+   "patron": "mo__",
+   "correcta": "no",
+   "distractores": [
+    "sa",
+    "ta"
+   ]
+  },
+  {
+   "imagen": "🏠",
+   "patron": "ca__",
+   "correcta": "sa",
+   "distractores": [
+    "lu",
+    "po"
+   ]
+  },
+  {
+   "imagen": "🌙",
+   "patron": "lu__",
+   "correcta": "na",
+   "distractores": [
+    "me",
+    "ti"
+   ]
+  },
+  {
+   "imagen": "🐢",
+   "patron": "tor__ga",
+   "correcta": "tu",
+   "distractores": [
+    "ma",
+    "li"
+   ]
+  },
+  {
+   "imagen": "🍎",
+   "patron": "man__na",
+   "correcta": "za",
+   "distractores": [
+    "pe",
+    "ro"
+   ]
+  },
+  {
+   "imagen": "🛏️",
+   "patron": "ca__",
+   "correcta": "ma",
+   "distractores": [
+    "su",
+    "re"
+   ]
+  }
+ ]
+}

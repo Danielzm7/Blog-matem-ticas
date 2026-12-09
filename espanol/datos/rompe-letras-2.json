@@ -1,0 +1,31 @@
+{
+ "id": "rompe-letras-2",
+ "titulo": "Rompecabezas: m, n, o, p",
+ "grado": "1º y 2º",
+ "tema": "rompe-letras-2",
+ "mecanica": "rompe",
+ "tiempo": null,
+ "tam": 3,
+ "items": [
+  {
+   "letra": "Mm",
+   "palabra": "Mono",
+   "imagen": "🐒"
+  },
+  {
+   "letra": "Nn",
+   "palabra": "Nube",
+   "imagen": "☁️"
+  },
+  {
+   "letra": "Oo",
+   "palabra": "Oso",
+   "imagen": "🐻"
+  },
+  {
+   "letra": "Pp",
+   "palabra": "Pato",
+   "imagen": "🦆"
+  }
+ ]
+}

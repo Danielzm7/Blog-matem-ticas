@@ -1,0 +1,90 @@
+{
+ "id": "completa-verbos",
+ "titulo": "Completa con el verbo correcto",
+ "grado": "3º, 4º y 5º",
+ "tema": "completa-verbos",
+ "mecanica": "completa",
+ "tiempo": null,
+ "items": [
+  {
+   "oracion": "Ayer mis primos ___ al río.",
+   "opciones": [
+    "fueron",
+    "van",
+    "irán"
+   ],
+   "correcta": 0,
+   "pista": "Ayer: pasado"
+  },
+  {
+   "oracion": "Mañana nosotros ___ al museo.",
+   "opciones": [
+    "iremos",
+    "fuimos",
+    "vamos"
+   ],
+   "correcta": 0,
+   "pista": "Mañana: futuro"
+  },
+  {
+   "oracion": "Ahora la profesora ___ la lección.",
+   "opciones": [
+    "explica",
+    "explicó",
+    "explicará"
+   ],
+   "correcta": 0,
+   "pista": "Ahora: presente"
+  },
+  {
+   "oracion": "Los niños ___ pintando cuando llegué.",
+   "opciones": [
+    "estaban",
+    "estará",
+    "están"
+   ],
+   "correcta": 0,
+   "pista": "Estaba pasando en el pasado"
+  },
+  {
+   "oracion": "Tú ___ muy rápido en la carrera.",
+   "opciones": [
+    "corriste",
+    "correrás",
+    "corres"
+   ],
+   "correcta": 0,
+   "pista": "La carrera ya pasó"
+  },
+  {
+   "oracion": "El próximo año yo ___ a la escuela nueva.",
+   "opciones": [
+    "iré",
+    "fui",
+    "voy"
+   ],
+   "correcta": 0,
+   "pista": "El próximo año: futuro"
+  },
+  {
+   "oracion": "Todos los días ella ___ el desayuno.",
+   "opciones": [
+    "prepara",
+    "preparó",
+    "preparará"
+   ],
+   "correcta": 0,
+   "pista": "Todos los días: costumbre del presente"
+  },
+  {
+   "oracion": "Anoche el gato ___ en el sofá.",
+   "opciones": [
+    "durmió",
+    "duerme",
+    "dormirá"
+   ],
+   "correcta": 0,
+   "pista": "Anoche: pasado"
+  }
+ ]
+}

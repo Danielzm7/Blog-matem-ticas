@@ -1,0 +1,75 @@
+{
+ "id": "palabras-antonimos",
+ "titulo": "Carrera de antónimos",
+ "grado": "3º, 4º y 5º",
+ "tema": "palabras-antonimos",
+ "mecanica": "palabras",
+ "tiempo": null,
+ "modo": "antonimos",
+ "items": [
+  {
+   "objetivo": "enfermedad",
+   "correcta": "salud",
+   "distractores": [
+    "dolor",
+    "mesa"
+   ]
+  },
+  {
+   "objetivo": "subir",
+   "correcta": "bajar",
+   "distractores": [
+    "saltar",
+    "azul"
+   ]
+  },
+  {
+   "objetivo": "día",
+   "correcta": "noche",
+   "distractores": [
+    "tarde",
+    "sol"
+   ]
+  },
+  {
+   "objetivo": "alegre",
+   "correcta": "triste",
+   "distractores": [
+    "feliz",
+    "lápiz"
+   ]
+  },
+  {
+   "objetivo": "lleno",
+   "correcta": "vacío",
+   "distractores": [
+    "pleno",
+    "árbol"
+   ]
+  },
+  {
+   "objetivo": "abrir",
+   "correcta": "cerrar",
+   "distractores": [
+    "romper",
+    "gato"
+   ]
+  },
+  {
+   "objetivo": "caliente",
+   "correcta": "frío",
+   "distractores": [
+    "tibio",
+    "mesa"
+   ]
+  },
+  {
+   "objetivo": "fuerte",
+   "correcta": "débil",
+   "distractores": [
+    "duro",
+    "libro"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "seleccion-adjetivos",
+ "titulo": "Encuentra el adjetivo",
+ "grado": "3º, 4º y 5º",
+ "tema": "seleccion-adjetivos",
+ "mecanica": "seleccion",
+ "tiempo": null,
+ "consigna": "Toca el adjetivo (la palabra que dice cómo es algo)",
+ "items": [
+  {
+   "oracion": "El gato negro duerme en la cama.",
+   "palabras": [
+    "gato",
+    "negro",
+    "duerme",
+    "cama"
+   ],
+   "correcta": 1,
+   "por_que": "«negro» dice cómo es el gato."
+  },
+  {
+   "oracion": "Compré una camisa azul.",
+   "palabras": [
+    "Compré",
+    "una",
+    "camisa",
+    "azul"
+   ],
+   "correcta": 3,
+   "por_que": "«azul» dice cómo es la camisa."
+  },
+  {
+   "oracion": "La sopa caliente llegó a la mesa.",
+   "palabras": [
+    "sopa",
+    "caliente",
+    "llegó",
+    "mesa"
+   ],
+   "correcta": 1,
+   "por_que": "«caliente» dice cómo es la sopa."
+  },
+  {
+   "oracion": "Vimos un elefante enorme.",
+   "palabras": [
+    "Vimos",
+    "un",
+    "elefante",
+    "enorme"
+   ],
+   "correcta": 3,
+   "por_que": "«enorme» dice cómo es el elefante."
+  },
+  {
+   "oracion": "Mi tía vive en una casa pequeña.",
+   "palabras": [
+    "tía",
+    "vive",
+    "casa",
+    "pequeña"
+   ],
+   "correcta": 3,
+   "por_que": "«pequeña» dice cómo es la casa."
+  },
+  {
+   "oracion": "El niño alegre canta una canción.",
+   "palabras": [
+    "niño",
+    "alegre",
+    "canta",
+    "canción"
+   ],
+   "correcta": 1,
+   "por_que": "«alegre» dice cómo es el niño."
+  },
+  {
+   "oracion": "Tengo un libro viejo.",
+   "palabras": [
+    "Tengo",
+    "un",
+    "libro",
+    "viejo"
+   ],
+   "correcta": 3,
+   "por_que": "«viejo» dice cómo es el libro."
+  },
+  {
+   "oracion": "Esa montaña alta tiene nieve.",
+   "palabras": [
+    "montaña",
+    "alta",
+    "tiene",
+    "nieve"
+   ],
+   "correcta": 1,
+   "por_que": "«alta» dice cómo es la montaña."
+  }
+ ]
+}
