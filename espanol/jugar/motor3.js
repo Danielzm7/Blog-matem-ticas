@@ -3,7 +3,7 @@
 (function(){
 'use strict';
 var M = window.EspanolMotor, MEC = M.MEC, E = M.E, $ = M.$, $$ = M.$$, esc = M.esc, baraja = M.baraja, norm = M.norm, arrastrable = M.arrastrable;
-Object.assign(M.NOMBRE, {completa: 'Completa la oración', seleccion: 'Encuentra la palabra', palabras: 'Carrera de palabras', 'hecho-opinion': 'Hecho u opinión', silaba: 'Sílaba faltante', leer: 'Leer la palabra', letra: 'Encuentra la letra', zoo: 'Zoo de sílabas', rompe: 'Rompecabezas de letras', tesoro: 'Tesoro de palabras'});
+Object.assign(M.NOMBRE, {completa: 'Completa la oración', seleccion: 'Encuentra la palabra', palabras: 'Carrera de palabras', 'hecho-opinion': 'Hecho u opinión', silaba: 'Sílaba faltante', leer: 'Leer la palabra', letra: 'Encuentra la letra', zoo: 'Zoo de sílabas', rompe: 'Rompecabezas de letras', tesoro: 'Tesoro de palabras', alinea: 'Tesoros alineados'});
 Object.assign(M.INSTR, {
   completa: 'Arrastra la palabra correcta al hueco (o toca la palabra y luego el hueco). Cinco estrellas seguidas son una racha.',
   seleccion: 'Lee la oración y toca la palabra que pide la consigna.',
@@ -13,6 +13,7 @@ Object.assign(M.INSTR, {
   leer: 'Escucha la palabra con el altavoz y toca la tarjeta correcta.',
   letra: 'Escucha la letra con el altavoz y toca la piedra donde está.',
   zoo: 'Arrastra las sílabas a los huecos (o tócalas) para formar el nombre del animal.',
+  alinea: 'Cambia dos tesoros vecinos para alinear 3 o más iguales. Tienes poco tiempo: ¡suma todos los puntos que puedas!',
   tesoro: 'Encuentra la palabra de la clase pedida. Cinco seguidas abren el cofre.',
   rompe: 'Toca dos piezas para cambiarlas de lugar y arma la imagen de la letra.'
 });
@@ -37,7 +38,7 @@ function cabecera(){
 function acierta(box, c){
   var r = racha(); r.int++; r.ok++; r.racha++;
   var h = $('.qh', box); if (h) h.outerHTML = cabecera();
-  if (r.racha === 5){ c.msg('⭐ ¡Cinco estrellas seguidas! Eres un campeón de la lectura.', 'ok'); r.racha = 0; }
+  if (r.racha === 5){ c.msg('⭐ ¡Cinco estrellas seguidas! Juega el bonus: «Tesoros alineados» (menú Español).', 'ok'); r.racha = 0; }
 }
 function falla(box, c){ var r = racha(); r.int++; r.racha = 0; c.error(); c.suena('mal'); var h = $('.qh', box); if (h) h.outerHTML = cabecera(); }
 
@@ -194,5 +195,76 @@ MEC.tesoro = function(box, it, c){
       c.resuelve(true, ani[Math.min(r.racha - 1, ani.length - 1)]); }
     else { r.racha = 0; c.error(); c.suena('mal'); b.classList.add('mal'); b.disabled = true; $$('.puntos i', box).forEach(function(q){ q.classList.remove('on'); }); c.msg('Inténtalo otra vez. Necesitas ' + (d.articulo || 'el') + ' ' + cat + '. «' + x.p + '» es ' + (x.clase === 'adjetivo' || x.clase === 'sustantivo' ? 'un ' : 'un ') + x.clase + '.', 'no'); }
   }); });
+};
+
+/* ---------------- 25-F · Bonificación: tesoros alineados (tres en línea) ---------------- */
+MEC.alinea = function(box, items, c){
+  var d = c.datos(), F = d.filas || 6, K = d.columnas || 6, ico = d.iconos || ['🍎', '🌟', '📖', '🎈', '🔔'], T0 = d.segundos || 57, meta = d.meta || 60;
+  var g = [], sel = null, ocupado = false, pts = 0, t = T0, ses = E.sesion, fin = false;
+  E.total = meta;
+  function azar(){ return Math.floor(Math.random() * ico.length); }
+  function linea(a, r, k, dr, dk){ var v = a[r][k]; return v != null && r + 2 * dr < F && k + 2 * dk < K && a[r + dr][k + dk] === v && a[r + 2 * dr][k + 2 * dk] === v; }
+  function marcas(a){
+    var m = {}, r, k;
+    for (r = 0; r < F; r++) for (k = 0; k < K; k++){
+      if (linea(a, r, k, 0, 1)){ var v = a[r][k], q = k; while (q < K && a[r][q] === v){ m[r + ',' + q] = 1; q++; } }
+      if (linea(a, r, k, 1, 0)){ var w = a[r][k], p = r; while (p < F && a[p][k] === w){ m[p + ',' + k] = 1; p++; } }
+    }
+    return Object.keys(m).map(function(x){ return x.split(',').map(Number); });
+  }
+  function hayJugada(a){
+    for (var r = 0; r < F; r++) for (var k = 0; k < K; k++) [[0, 1], [1, 0]].forEach(function(dd){ });
+    for (r = 0; r < F; r++) for (k = 0; k < K; k++){
+      var vec = [[0, 1], [1, 0]];
+      for (var i = 0; i < 2; i++){ var r2 = r + vec[i][0], k2 = k + vec[i][1]; if (r2 >= F || k2 >= K) continue;
+        var x = a[r][k]; a[r][k] = a[r2][k2]; a[r2][k2] = x; var ok = marcas(a).length > 0; x = a[r][k]; a[r][k] = a[r2][k2]; a[r2][k2] = x; if (ok) return true; }
+    }
+    return false;
+  }
+  function nuevo(){ do { g = []; for (var r = 0; r < F; r++){ g.push([]); for (var k = 0; k < K; k++) g[r].push(azar()); } } while (marcas(g).length || !hayJugada(g)); }
+  nuevo();
+  box.innerHTML = '<div class="al"><div class="al-h"><span class="pill" id="al-t">Tiempo ' + fmtT(t) + '</span><span class="pill ok" id="al-p">Puntos 0</span><span class="pill" id="al-m"></span></div><div class="al-g" id="al-g" style="grid-template-columns:repeat(' + K + ',1fr)" role="grid" aria-label="Tablero de tesoros"></div></div>';
+  function fmtT(s){ return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  var G = $('#al-g', box), P = $('#al-p', box), TT = $('#al-t', box);
+  try { var mj = JSON.parse(localStorage.getItem('sc_esp_mejor') || '{}')[E.juego.id]; $('#al-m', box).textContent = 'Mejor ' + (mj ? mj.a : 0); } catch(e){ $('#al-m', box).textContent = 'Mejor 0'; }
+  function pinta(quitar){
+    G.innerHTML = '';
+    for (var r = 0; r < F; r++) for (var k = 0; k < K; k++){ (function(r, k){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'al-c' + (sel && sel[0] === r && sel[1] === k ? ' sel' : '') + (quitar && quitar[r + ',' + k] ? ' quita' : ''); b.dataset.r = r; b.dataset.k = k;
+      b.textContent = g[r][k] == null ? '' : ico[g[r][k]]; b.setAttribute('aria-label', 'Casilla ' + (r + 1) + ',' + (k + 1) + ' ' + (g[r][k] == null ? '' : ico[g[r][k]]));
+      b.addEventListener('click', function(){ toca(r, k); }); G.appendChild(b); })(r, k); }
+  }
+  function sube(){ P.textContent = 'Puntos ' + pts; E.aciertos = pts; M.hud(); }
+  function ciclo(){
+    var m = marcas(g);
+    if (!m.length){
+      if (!hayJugada(g)){ nuevo(); c.msg('Sin jugadas: barajé los tesoros.'); }
+      ocupado = false; pinta(); return;
+    }
+    var q = {}; m.forEach(function(x){ q[x[0] + ',' + x[1]] = 1; }); pinta(q); c.suena('bien');
+    setTimeout(function(){
+      if (ses !== E.sesion || fin) return;
+      pts += m.length; sube();
+      m.forEach(function(x){ g[x[0]][x[1]] = null; });
+      for (var k = 0; k < K; k++){ var col = []; for (var r = F - 1; r >= 0; r--) if (g[r][k] != null) col.push(g[r][k]); while (col.length < F) col.push(azar()); for (r = F - 1; r >= 0; r--) g[r][k] = col[F - 1 - r]; }
+      pinta(); setTimeout(function(){ if (ses === E.sesion && !fin) ciclo(); }, 260);
+    }, 320);
+  }
+  function toca(r, k){
+    if (ocupado || fin || E.pausado) return; c.suena('clic');
+    if (!sel){ sel = [r, k]; pinta(); return; }
+    var d1 = Math.abs(sel[0] - r) + Math.abs(sel[1] - k);
+    if (d1 !== 1){ sel = [r, k]; pinta(); return; }
+    var a = sel; sel = null; ocupado = true;
+    var x = g[a[0]][a[1]]; g[a[0]][a[1]] = g[r][k]; g[r][k] = x;
+    if (marcas(g).length){ pinta(); ciclo(); }
+    else { c.suena('mal'); pinta(); setTimeout(function(){ x = g[a[0]][a[1]]; g[a[0]][a[1]] = g[r][k]; g[r][k] = x; ocupado = false; pinta(); c.msg('Ese cambio no forma una línea de 3. Prueba otro.', 'no'); }, 350); }
+  }
+  pinta(); c.msg('Toca un tesoro y luego el de al lado para alinear 3 o más iguales.');
+  var tic = setInterval(function(){
+    if (ses !== E.sesion || !box.isConnected){ clearInterval(tic); return; }
+    if (E.pausado || fin) return; t--; TT.textContent = 'Tiempo ' + fmtT(Math.max(t, 0)); TT.classList.toggle('mal', t <= 5);
+    if (t <= 0){ fin = true; clearInterval(tic); c.fin(pts); }
+  }, 1000);
 };
 })();

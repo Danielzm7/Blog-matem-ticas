@@ -408,6 +408,14 @@ window.ESPANOL = {
    "mecanica": "tesoro",
    "desc": "Encuentra 5 seguidas para abrir el cofre y ganar la joya.",
    "icono": "🔴"
+  },
+  {
+   "id": "bonus-tesoros",
+   "titulo": "Bonus: tesoros alineados",
+   "grado": "Todos los grados",
+   "mecanica": "alinea",
+   "desc": "Alinea 3 o más tesoros iguales antes de que se acabe el tiempo.",
+   "icono": "💎"
   }
  ]
 };

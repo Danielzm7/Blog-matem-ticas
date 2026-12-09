@@ -1,0 +1,24 @@
+{
+ "id": "bonus-tesoros",
+ "titulo": "Bonus: tesoros alineados",
+ "grado": "Todos los grados",
+ "tema": "bonus",
+ "mecanica": "alinea",
+ "tiempo": null,
+ "segundos": 57,
+ "meta": 60,
+ "filas": 6,
+ "columnas": 6,
+ "iconos": [
+  "🍎",
+  "🌟",
+  "📖",
+  "🎈",
+  "🔔"
+ ],
+ "items": [
+  {
+   "bonus": 1
+  }
+ ]
+}
