@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jugar | Ciencias | Semillas de Conocimiento</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/ciencias/ciencias.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="btn" id="atras" href="/naturales/">← Juegos</a>
+  <span style="display:flex;gap:10px"><button class="ib" id="b-mudo" type="button" aria-label="Sonido" aria-pressed="false" title="Sonido (M)">🔊</button><button class="ib" id="b-pausa" type="button" aria-label="Pausa" title="Pausa (P)">⏸</button><button class="ib" id="b-full" type="button" aria-label="Pantalla completa" title="Pantalla completa">⛶</button></span></div></header>
+<main class="wrap">
+  <noscript><p>Para jugar necesitas activar JavaScript.</p></noscript>
+  <div class="hud"><div class="tt"><small id="t-mec"></small><h1 id="t-tit">Cargando…</h1></div>
+    <span class="pill" id="h-n" aria-label="Avance">0 de 0</span><span class="pill ok" id="h-ok" aria-label="Aciertos">✓ 0</span><span class="pill" id="h-t" aria-label="Tiempo">0:00</span></div>
+  <div class="barra" aria-hidden="true"><i id="barra"></i></div>
+  <div class="escena" id="escena" aria-live="polite"></div>
+  <p class="msg" id="msg" role="status"></p>
+</main>
+<div class="velo" id="velo" role="dialog" aria-modal="true" hidden></div>
+<script src="/ciencias/catalogo.js"></script>
+<script src="/ciencias/jugar/motor.js"></script>
+<script src="/ciencias/jugar/motor2.js"></script>
+<script src="/ciencias/jugar/motor3.js"></script>
+</body>
+</html>

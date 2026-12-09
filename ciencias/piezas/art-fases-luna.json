@@ -1,0 +1,77 @@
+{
+ "gancho": "La Luna no cambia: lo que cambia es cuánta parte iluminada vemos",
+ "intro": "La Luna no tiene luz propia. Brilla porque el Sol la ilumina. Mientras da la vuelta a la Tierra, desde aquí vemos más o menos de su parte iluminada.",
+ "secciones": [
+  {
+   "titulo": "Luna nueva",
+   "texto": "Casi no se ve, porque su lado iluminado mira hacia el Sol y no hacia nosotros.",
+   "imagen": "🌑"
+  },
+  {
+   "titulo": "Cuarto creciente",
+   "texto": "Cada noche se ve más grande, hasta mostrar la mitad iluminada.",
+   "imagen": "🌓"
+  },
+  {
+   "titulo": "Luna llena",
+   "texto": "Vemos toda la cara iluminada. Es el momento más brillante.",
+   "imagen": "🌕"
+  },
+  {
+   "titulo": "Cuarto menguante",
+   "texto": "La parte iluminada se va haciendo más pequeña hasta volver a la luna nueva.",
+   "imagen": "🌗"
+  }
+ ],
+ "cuidado": "Observa la Luna con tu familia y dibuja cómo la ves durante un mes.",
+ "sabias_que": [
+  "Un ciclo completo dura cerca de 29 días.",
+  "Siempre vemos la misma cara de la Luna.",
+  "La Luna influye en las mareas del mar."
+ ],
+ "glosario": {
+  "fases": "Los distintos aspectos de la Luna durante el mes."
+ },
+ "repaso": [
+  {
+   "p": "¿La Luna tiene luz propia?",
+   "o": [
+    "No, refleja la luz del Sol",
+    "Sí",
+    "Solo en luna llena"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cuál es la fase más brillante?",
+   "o": [
+    "Luna llena",
+    "Luna nueva",
+    "Cuarto creciente"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cuánto dura más o menos un ciclo?",
+   "o": [
+    "Cerca de 29 días",
+    "Un día",
+    "Un año"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-naturales",
+  "hecho-opinion-naturales"
+ ],
+ "id": "art-fases-luna",
+ "tipo": "articulo",
+ "area": "naturales",
+ "titulo": "Las fases de la Luna",
+ "grado": "2º a 5º",
+ "etiqueta": "Artículo"
+}

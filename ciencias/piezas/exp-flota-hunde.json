@@ -1,0 +1,84 @@
+{
+ "subtitulo": "Primero adivina, luego prueba",
+ "tiempo": "20 min",
+ "intro": "Algunos objetos flotan y otros se hunden. No siempre depende de que sean grandes o pesados: depende de cómo es el material y de su forma.",
+ "materiales": [
+  "Una taza o un balde con agua",
+  "Corcho o tapa de botella",
+  "Moneda",
+  "Lápiz",
+  "Una uva",
+  "Plastilina"
+ ],
+ "seguridad": "Trabaja sobre una bandeja y seca el agua que se riegue.",
+ "pasos": [
+  {
+   "texto": "Escribe una lista con los objetos y anota si crees que flotan o se hunden.",
+   "imagen": "📝"
+  },
+  {
+   "texto": "Pon un objeto a la vez en el agua con suavidad y observa.",
+   "imagen": "💧"
+  },
+  {
+   "texto": "Anota el resultado real al lado de tu predicción.",
+   "imagen": "✅"
+  },
+  {
+   "texto": "Prueba con una bolita de plastilina y luego con la misma plastilina moldeada como un barquito.",
+   "imagen": "⛵",
+   "seguridad": "Seca bien la plastilina al terminar."
+  }
+ ],
+ "que_paso": "La bolita de plastilina se hunde, pero el barquito flota. Al darle forma de barco, la plastilina ocupa más lugar y el agua la empuja hacia arriba con más fuerza. La forma también importa.",
+ "preguntas": [
+  "¿Acertaste tus predicciones? ¿Cuántas?",
+  "¿Qué objeto te sorprendió más?",
+  "¿Cómo hacen los barcos enormes para flotar?"
+ ],
+ "glosario": {
+  "predicción": "Decir lo que crees que va a pasar antes de probarlo."
+ },
+ "repaso": [
+  {
+   "p": "¿Qué es una predicción?",
+   "o": [
+    "Lo que crees que pasará",
+    "Lo que ya pasó",
+    "Una pregunta"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Por qué flota el barquito de plastilina?",
+   "o": [
+    "Por su forma",
+    "Por su color",
+    "Porque está seco"
+   ],
+   "c": 0,
+   "por": "Su forma hace que el agua lo empuje hacia arriba."
+  },
+  {
+   "p": "¿Qué haces después de probar?",
+   "o": [
+    "Anotar el resultado",
+    "Guardar todo sin mirar",
+    "Olvidar la predicción"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-naturales",
+  "hecho-opinion-naturales"
+ ],
+ "id": "exp-flota-hunde",
+ "tipo": "experimento",
+ "area": "naturales",
+ "titulo": "¿Flota o se hunde?",
+ "grado": "2º a 5º",
+ "etiqueta": "Experimento"
+}

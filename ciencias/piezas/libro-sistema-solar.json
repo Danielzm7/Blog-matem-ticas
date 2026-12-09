@@ -1,0 +1,78 @@
+{
+ "portada": "🪐",
+ "autor": "Un viaje de Semillas de Conocimiento",
+ "gancho": "Ocho planetas, una estrella",
+ "paginas": [
+  {
+   "texto": "En el centro de nuestro vecindario cósmico está el Sol, una estrella que da luz y calor.",
+   "imagen": "☀️"
+  },
+  {
+   "texto": "Los cuatro planetas más cercanos al Sol son rocosos: Mercurio, Venus, la Tierra y Marte.",
+   "imagen": "🌍"
+  },
+  {
+   "texto": "Júpiter es el planeta más grande. Es una enorme bola de gas con una gran tormenta roja.",
+   "imagen": "🟠"
+  },
+  {
+   "texto": "Saturno tiene anillos hechos de hielo y roca. Júpiter, Saturno, Urano y Neptuno son planetas gigantes.",
+   "imagen": "🪐"
+  },
+  {
+   "texto": "La Tierra es el único planeta que conocemos con vida. Tiene agua líquida y un aire que podemos respirar.",
+   "imagen": "💙"
+  },
+  {
+   "texto": "La Luna gira alrededor de la Tierra. Es nuestro satélite natural.",
+   "imagen": "🌙"
+  }
+ ],
+ "glosario": {
+  "estrella": "Una gran bola de gas que produce luz y calor.",
+  "satélite": "Un cuerpo que gira alrededor de un planeta.",
+  "planeta": "Un cuerpo grande que gira alrededor de una estrella."
+ },
+ "repaso": [
+  {
+   "p": "¿Cuál es la estrella de nuestro sistema solar?",
+   "o": [
+    "El Sol",
+    "La Luna",
+    "Marte"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cuál es el planeta más grande?",
+   "o": [
+    "Júpiter",
+    "La Tierra",
+    "Mercurio"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué gira alrededor de la Tierra?",
+   "o": [
+    "La Luna",
+    "El Sol",
+    "Saturno"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-naturales",
+  "une-sistema-solar"
+ ],
+ "id": "libro-sistema-solar",
+ "tipo": "libro",
+ "area": "naturales",
+ "titulo": "Viaje por el sistema solar",
+ "grado": "3º a 5º",
+ "etiqueta": "Libro interactivo"
+}

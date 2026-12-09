@@ -1,0 +1,78 @@
+{
+ "gancho": "De renacuajo a rana: una vida con dos mundos",
+ "imagen": "🐸",
+ "descripcion": [
+  "La rana es un anfibio. Empieza su vida como huevo y renacuajo en el agua, respirando con branquias. Después le salen patas, pierde la cola y desarrolla pulmones.",
+  "Su piel es delgada y húmeda; por eso vive cerca de charcos y quebradas. Atrapa insectos con su lengua larga y pegajosa."
+ ],
+ "datos_curiosos": [
+  "Algunas ranas respiran un poco por la piel.",
+  "Los machos cantan para llamar a las hembras.",
+  "Cambian de forma: eso se llama metamorfosis."
+ ],
+ "lado_titulo": "Ficha rápida",
+ "lado": [
+  [
+   "Grupo",
+   "Vertebrado (anfibio)"
+  ],
+  [
+   "Hábitat",
+   "Cerca del agua dulce"
+  ],
+  [
+   "Alimentación",
+   "Insectos y gusanos"
+  ],
+  [
+   "Cuidado",
+   "No ensuciar quebradas ni charcos"
+  ]
+ ],
+ "glosario": {
+  "metamorfosis": "El gran cambio de forma de un animal al crecer.",
+  "anfibio": "Animal que vive una parte de su vida en el agua y otra en la tierra."
+ },
+ "repaso": [
+  {
+   "p": "¿Cómo respira el renacuajo?",
+   "o": [
+    "Con branquias",
+    "Con pulmones",
+    "Con plumas"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cómo se llama el cambio de renacuajo a rana?",
+   "o": [
+    "Metamorfosis",
+    "Migración",
+    "Hibernación"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Por qué su piel debe estar húmeda?",
+   "o": [
+    "Porque es delgada y la ayuda a respirar",
+    "Porque le gusta",
+    "Porque tiene frío"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "une-animal-habitat",
+  "ahorcado-naturales"
+ ],
+ "id": "ficha-rana",
+ "tipo": "ficha",
+ "area": "naturales",
+ "titulo": "La rana",
+ "grado": "1º a 3º",
+ "etiqueta": "Ficha de animal"
+}

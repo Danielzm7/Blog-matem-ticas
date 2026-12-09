@@ -1,0 +1,35 @@
+{
+ "id": "une-sistema-solar",
+ "titulo": "Une cada astro con su dato",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "une-sistema-solar",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "☀️",
+   "etiqueta": "estrella"
+  },
+  {
+   "visual": "🌙",
+   "etiqueta": "satélite"
+  },
+  {
+   "visual": "🌍",
+   "etiqueta": "vida"
+  },
+  {
+   "visual": "🪐",
+   "etiqueta": "anillos"
+  },
+  {
+   "visual": "🔴",
+   "etiqueta": "Marte"
+  },
+  {
+   "visual": "🟠",
+   "etiqueta": "Júpiter"
+  }
+ ]
+}

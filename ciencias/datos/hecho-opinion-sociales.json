@@ -1,0 +1,51 @@
+{
+ "id": "hecho-opinion-sociales",
+ "titulo": "Hecho u opinión: sociales",
+ "grado": "3º a 5º",
+ "area": "sociales",
+ "tema": "hecho-opinion-sociales",
+ "mecanica": "hecho-opinion",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "Colombia celebra su independencia el 20 de julio.",
+   "respuesta": "hecho",
+   "por_que": "Está en el calendario oficial."
+  },
+  {
+   "texto": "Mi barrio es el más bonito del mundo.",
+   "respuesta": "opinion",
+   "por_que": "«Más bonito» es una opinión."
+  },
+  {
+   "texto": "El Carnaval de Barranquilla se celebra cada año.",
+   "respuesta": "hecho",
+   "por_que": "Se puede comprobar."
+  },
+  {
+   "texto": "Creo que el himno es aburrido.",
+   "respuesta": "opinion",
+   "por_que": "«Creo» y «aburrido» muestran lo que piensa alguien."
+  },
+  {
+   "texto": "Los niños tienen derecho a estudiar.",
+   "respuesta": "hecho",
+   "por_que": "Está en las normas y los tratados."
+  },
+  {
+   "texto": "Es mejor viajar en bus que en tren.",
+   "respuesta": "opinion",
+   "por_que": "«Mejor» depende de gustos."
+  },
+  {
+   "texto": "La bandera de Colombia tiene color amarillo.",
+   "respuesta": "hecho",
+   "por_que": "Se puede ver."
+  },
+  {
+   "texto": "Las ciudades son más divertidas que los pueblos.",
+   "respuesta": "opinion",
+   "por_que": "Depende de gustos."
+  }
+ ]
+}

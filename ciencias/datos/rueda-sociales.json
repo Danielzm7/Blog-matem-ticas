@@ -1,0 +1,35 @@
+{
+ "id": "rueda-sociales",
+ "titulo": "Rueda de preguntas: mi comunidad",
+ "grado": "1º a 5º",
+ "area": "sociales",
+ "tema": "rueda-sociales",
+ "mecanica": "rueda",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "Nombra tres oficios de tu comunidad."
+  },
+  {
+   "texto": "¿Qué norma hay en tu salón?"
+  },
+  {
+   "texto": "Describe el camino de tu casa a la escuela."
+  },
+  {
+   "texto": "Di un derecho de los niños."
+  },
+  {
+   "texto": "¿Qué lugar común debes cuidar?"
+  },
+  {
+   "texto": "¿Qué medio de transporte usas más?"
+  },
+  {
+   "texto": "Di un símbolo patrio."
+  },
+  {
+   "texto": "Cuenta algo que haya cambiado en tu barrio."
+  }
+ ]
+}

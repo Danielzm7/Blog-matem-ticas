@@ -1,0 +1,77 @@
+{
+ "gancho": "Sin abejas habría menos frutas en la mesa",
+ "imagen": "🐝",
+ "descripcion": [
+  "La abeja es un insecto que vive en colmenas con miles de compañeras. Tiene seis patas, cuatro alas y un cuerpo dividido en tres partes: cabeza, tórax y abdomen.",
+  "Cuando visita las flores para beber néctar, el polen se pega a su cuerpo y pasa a otras flores. Así ayuda a que las plantas den frutos y semillas."
+ ],
+ "datos_curiosos": [
+  "Una colmena tiene una sola reina.",
+  "Las abejas se comunican con un baile.",
+  "Con el néctar fabrican miel."
+ ],
+ "lado_titulo": "Ficha rápida",
+ "lado": [
+  [
+   "Grupo",
+   "Invertebrado (insecto)"
+  ],
+  [
+   "Hábitat",
+   "Colmenas, huertas y jardines"
+  ],
+  [
+   "Alimentación",
+   "Néctar y polen"
+  ],
+  [
+   "Cuidado",
+   "Sembrar flores y no usar venenos en el jardín"
+  ]
+ ],
+ "glosario": {
+  "polen": "Polvito amarillo de las flores que sirve para formar frutos.",
+  "néctar": "Líquido dulce de las flores."
+ },
+ "repaso": [
+  {
+   "p": "¿Cuántas patas tiene una abeja?",
+   "o": [
+    "Cuatro",
+    "Seis",
+    "Ocho"
+   ],
+   "c": 1,
+   "por": "Es un insecto: seis patas."
+  },
+  {
+   "p": "¿Cómo ayuda a las plantas?",
+   "o": [
+    "Pasando el polen de flor en flor",
+    "Regándolas",
+    "Cortándolas"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Es vertebrada?",
+   "o": [
+    "Sí",
+    "No, es invertebrada"
+   ],
+   "c": 1,
+   "por": "No tiene huesos por dentro."
+  }
+ ],
+ "juegos": [
+  "une-animal-habitat",
+  "completa-vertebrados"
+ ],
+ "id": "ficha-abeja",
+ "tipo": "ficha",
+ "area": "naturales",
+ "titulo": "La abeja",
+ "grado": "1º a 3º",
+ "etiqueta": "Ficha de animal"
+}

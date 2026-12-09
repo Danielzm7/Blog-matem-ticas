@@ -1,0 +1,74 @@
+{
+ "gancho": "Tres símbolos que representan a todos",
+ "intro": "Los símbolos patrios son imágenes, colores o canciones que representan a un país. Nos recuerdan lo que compartimos y nos invitan a respetar la patria.",
+ "secciones": [
+  {
+   "titulo": "La bandera",
+   "texto": "La bandera de Colombia tiene tres franjas: amarillo (la mitad de arriba), azul y rojo.",
+   "imagen": "🚩"
+  },
+  {
+   "titulo": "El escudo",
+   "texto": "Es un emblema con un cóndor, un lema y otros elementos que representan la historia y la riqueza del país.",
+   "imagen": "🛡️"
+  },
+  {
+   "titulo": "El himno",
+   "texto": "Es la canción oficial. Se canta de pie y con respeto en los actos importantes.",
+   "imagen": "🎶"
+  }
+ ],
+ "cuidado": "Respetar los símbolos es una forma de respetar a todas las personas del país.",
+ "sabias_que": [
+  "El 7 de agosto se recuerda la batalla de Boyacá.",
+  "El 20 de julio se celebra la independencia.",
+  "Cada región tiene también símbolos propios."
+ ],
+ "glosario": {
+  "símbolo": "Algo que representa una idea o un lugar.",
+  "himno": "Canción oficial de un país.",
+  "emblema": "Dibujo que representa a un grupo o país."
+ },
+ "repaso": [
+  {
+   "p": "¿Cuántas franjas tiene la bandera de Colombia?",
+   "o": [
+    "Tres",
+    "Dos",
+    "Cinco"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué es el himno?",
+   "o": [
+    "La canción oficial del país",
+    "Un dibujo",
+    "Un deporte"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué ave aparece en el escudo?",
+   "o": [
+    "El cóndor",
+    "El pingüino",
+    "La gallina"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-sociales",
+  "sopa-sociales"
+ ],
+ "id": "art-simbolos-patrios",
+ "tipo": "articulo",
+ "area": "sociales",
+ "titulo": "Los símbolos patrios",
+ "grado": "2º a 5º",
+ "etiqueta": "Artículo"
+}

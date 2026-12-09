@@ -1,0 +1,74 @@
+{
+ "gancho": "Una comunidad funciona cuando todos cooperan",
+ "intro": "Una comunidad es un grupo de personas que viven en un mismo lugar y comparten cosas: calles, parques, escuelas y también normas que permiten vivir en paz.",
+ "secciones": [
+  {
+   "titulo": "Quiénes la forman",
+   "texto": "Vecinos, maestros, comerciantes, médicos, conductores. Cada persona hace un oficio que ayuda a los demás.",
+   "imagen": "👥"
+  },
+  {
+   "titulo": "Las normas",
+   "texto": "Las normas son acuerdos para convivir: respetar turnos, cuidar lo común, no gritar en la biblioteca.",
+   "imagen": "📜"
+  },
+  {
+   "titulo": "Los lugares de todos",
+   "texto": "El parque, la escuela y el centro de salud son espacios comunes. Los cuidamos entre todos.",
+   "imagen": "🌳"
+  }
+ ],
+ "cuidado": "Cuidar el espacio común es tarea de todos: recoge tu basura y ayuda a mantenerlo limpio.",
+ "sabias_que": [
+  "Las normas del salón se pueden construir entre todos.",
+  "Cada oficio es importante para la comunidad.",
+  "Participar es opinar, proponer y ayudar."
+ ],
+ "glosario": {
+  "comunidad": "Grupo de personas que comparten un lugar y objetivos.",
+  "normas": "Acuerdos que ayudan a convivir.",
+  "convivir": "Vivir juntos respetando a los demás."
+ },
+ "repaso": [
+  {
+   "p": "¿Qué es una comunidad?",
+   "o": [
+    "Personas que viven y comparten un lugar",
+    "Un animal",
+    "Una calle vacía"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Para qué sirven las normas?",
+   "o": [
+    "Para convivir bien",
+    "Para castigar",
+    "Para pelear"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué es un espacio común?",
+   "o": [
+    "Un lugar que usamos entre todos",
+    "Mi cuarto",
+    "Un juguete"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-sociales",
+  "une-oficios"
+ ],
+ "id": "art-comunidad",
+ "tipo": "articulo",
+ "area": "sociales",
+ "titulo": "La comunidad y sus normas",
+ "grado": "1º a 3º",
+ "etiqueta": "Artículo"
+}

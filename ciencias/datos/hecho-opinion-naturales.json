@@ -1,0 +1,51 @@
+{
+ "id": "hecho-opinion-naturales",
+ "titulo": "Hecho u opinión: ciencias",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "hecho-opinion-naturales",
+ "mecanica": "hecho-opinion",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "El agua hierve a 100 grados al nivel del mar.",
+   "respuesta": "hecho",
+   "por_que": "Se puede comprobar con un termómetro."
+  },
+  {
+   "texto": "Las arañas son los animales más feos.",
+   "respuesta": "opinion",
+   "por_que": "«Más feos» depende de quien las mire."
+  },
+  {
+   "texto": "La Tierra tarda un año en dar la vuelta al Sol.",
+   "respuesta": "hecho",
+   "por_que": "Los astrónomos lo han medido."
+  },
+  {
+   "texto": "Creo que las plantas son aburridas.",
+   "respuesta": "opinion",
+   "por_que": "«Creo» y «aburridas» muestran lo que piensa alguien."
+  },
+  {
+   "texto": "Los peces respiran con branquias.",
+   "respuesta": "hecho",
+   "por_que": "Se puede observar en un acuario."
+  },
+  {
+   "texto": "El invierno es la mejor estación.",
+   "respuesta": "opinion",
+   "por_que": "«La mejor» depende de gustos."
+  },
+  {
+   "texto": "Un insecto tiene seis patas.",
+   "respuesta": "hecho",
+   "por_que": "Se puede contar."
+  },
+  {
+   "texto": "Observar estrellas es lo más divertido.",
+   "respuesta": "opinion",
+   "por_que": "«Lo más divertido» es una preferencia."
+  }
+ ]
+}

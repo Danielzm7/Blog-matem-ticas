@@ -572,7 +572,7 @@ footer .brand .logo{width:64px;height:64px}
       <span data-nombre-corto>Semillas de Conocimiento</span>
     </a>
     <nav class="nav" aria-label="Principal" id="nav">
-      <a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="/matematicas/">Matemáticas</a><a href="/espanol/">Español</a><a href="#naturales">Ciencias naturales</a><a href="#sociales">Ciencias sociales</a><a href="#talleres">Talleres creativos</a><a href="/mis-clases/">Mis clases</a>
+      <a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="/matematicas/">Matemáticas</a><a href="/espanol/">Español</a><a href="/naturales/">Ciencias naturales</a><a href="/sociales/">Ciencias sociales</a><a href="#talleres">Talleres creativos</a><a href="/mis-clases/">Mis clases</a>
     </nav>
     <button class="burger" id="burger" aria-label="Abrir el menú" aria-expanded="false" aria-controls="drawer">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#202D4A" stroke-width="2.8" stroke-linecap="round"><path id="bg-p" d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -598,8 +598,8 @@ footer .brand .logo{width:64px;height:64px}
       <div class="quick" aria-label="Áreas de enseñanza">
         <a href="#matematicas" style="--t:var(--sky);--c:var(--sky-d)"><i></i>Matemáticas</a>
         <a href="/espanol/" style="--t:var(--rose);--c:var(--rose-d)"><i></i>Español</a>
-        <a href="#naturales" style="--t:var(--mint);--c:var(--mint-d)"><i></i>Naturales</a>
-        <a href="#sociales" style="--t:var(--sun);--c:var(--sun-d)"><i></i>Sociales</a>
+        <a href="/naturales/" style="--t:var(--mint);--c:var(--mint-d)"><i></i>Naturales</a>
+        <a href="/sociales/" style="--t:var(--sun);--c:var(--sun-d)"><i></i>Sociales</a>
         <a href="#talleres" style="--t:var(--lilac);--c:var(--lilac-d)"><i></i>Talleres</a>
       </div>
     </div>
@@ -801,7 +801,7 @@ const AREAS = [
     acts:[['Cuentos para completar','5 a 8 años','Un cuento con huecos que cada niño llena con su propio final.'],['Dictado con dibujos','6 a 9 años','Se escucha una frase, se dibuja y se escribe lo que se ve.'],['Teatro de lectura','8 a 12 años','Leer en grupo repartiendo personajes y cambiando la voz.']],
     recursos:['Fichas de lectura','Tarjetas de vocabulario','Guías de escritura'], talleres:['Club de lectura','Cuentacuentos con títeres'],
     mas:[['Rimas con tarjetas','Encontrar palabras que suenan igual.'],['Sopa de letras ilustrada','Buscar palabras de un mismo tema.'],['Diario de la semana','Escribir tres líneas cada día.'],['Adivina el personaje','Describir sin decir el nombre.'],['Cartas a un amigo','Escribir con saludo, mensaje y despedida.']] },
-  { id:'naturales', key:'nat', nombre:'Ciencias naturales', icon:'i-nat', t:'var(--mint)', c:'var(--mint-d)', url:'',
+  { id:'naturales', key:'nat', nombre:'Ciencias naturales', icon:'i-nat', t:'var(--mint)', c:'var(--mint-d)', url:'/naturales/',
     desc:'Observar, preguntar y experimentar con plantas, agua, animales y el cuerpo humano.',
     muestra:'Germinador casero · Ciclo del agua en una bolsa',
     meto:'Se observa, se hace una pregunta y se prueba con un experimento sencillo. Lo importante es anotar lo que pasó y explicar por qué.',
@@ -809,7 +809,7 @@ const AREAS = [
     acts:[['Germinador casero','5 a 9 años','Sembrar un frijol en algodón y dibujar su crecimiento cada día.'],['Ciclo del agua en una bolsa','6 a 10 años','Una bolsa al sol que muestra cómo el agua sube y vuelve a caer.'],['Cuaderno de campo','8 a 12 años','Salir a observar, dibujar y registrar lo que vive en el patio.']],
     recursos:['Guías de experimentos','Láminas del cuerpo humano','Fichas de seres vivos'], talleres:['Huerta en casa','Pequeños científicos'],
     mas:[['¿Flota o se hunde?','Predecir y comprobar con objetos del hogar.'],['Mis cinco sentidos','Explorar con una caja misteriosa.'],['Clasificamos animales','Agrupar por cómo se mueven y dónde viven.'],['Imanes en acción','Descubrir qué atrae un imán.'],['Semáforo del reciclaje','Separar residuos y explicar por qué.']] },
-  { id:'sociales', key:'soc', nombre:'Ciencias sociales', icon:'i-soc', t:'var(--sun)', c:'var(--lilac-d)', url:'',
+  { id:'sociales', key:'soc', nombre:'Ciencias sociales', icon:'i-soc', t:'var(--sun)', c:'var(--lilac-d)', url:'/sociales/',
     desc:'Conocer el lugar donde vivimos, su historia y las personas que lo hacen posible.',
     muestra:'Mapa de mi barrio · Línea del tiempo familiar',
     meto:'Se parte de lo cercano: la casa, el barrio, la familia. Desde ahí se compara, se pregunta por el pasado y se piensa cómo participar.',

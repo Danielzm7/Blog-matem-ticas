@@ -1,0 +1,51 @@
+{
+ "id": "vf-sociales",
+ "titulo": "Verdadero o falso: sociales",
+ "grado": "1º a 5º",
+ "area": "sociales",
+ "tema": "vf-sociales",
+ "mecanica": "verdadero-falso",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🗺️",
+   "oracion": "Un mapa es un dibujo de un lugar visto desde arriba.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🚦",
+   "oracion": "En el semáforo, el rojo significa avanzar.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🤝",
+   "oracion": "Respetar turnos ayuda a convivir.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🇨🇴",
+   "oracion": "La bandera de Colombia tiene tres franjas.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🏘️",
+   "oracion": "Una comunidad es una persona sola.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🚌",
+   "oracion": "El bus es un transporte aéreo.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🏺",
+   "oracion": "Los muiscas vivieron en la cordillera Oriental.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🌳",
+   "oracion": "Los parques son espacios para cuidar entre todos.",
+   "esVerdadera": true
+  }
+ ]
+}

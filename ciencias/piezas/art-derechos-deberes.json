@@ -1,0 +1,73 @@
+{
+ "gancho": "Todos los niños tienen derechos, y también responsabilidades",
+ "intro": "Los derechos son cosas que todas las personas merecemos para vivir bien. Los deberes son lo que nos toca hacer para que los derechos se cumplan, tuyos y de los demás.",
+ "secciones": [
+  {
+   "titulo": "Algunos derechos",
+   "texto": "Tener un nombre, una familia, salud, educación, jugar, ser protegido y expresar lo que piensas.",
+   "imagen": "🧒"
+  },
+  {
+   "titulo": "Algunos deberes",
+   "texto": "Respetar a los demás, estudiar, cuidar el ambiente y ayudar en casa.",
+   "imagen": "🤝"
+  },
+  {
+   "titulo": "Derechos y deberes juntos",
+   "texto": "Mi derecho a jugar termina donde empieza el derecho de otro a descansar. Por eso se complementan.",
+   "imagen": "🔁"
+  }
+ ],
+ "cuidado": "Si un derecho no se cumple, avisa a un adulto de confianza: tu maestro o tu familia pueden ayudarte.",
+ "sabias_que": [
+  "Los derechos de los niños están reunidos en un tratado internacional.",
+  "Un derecho para uno es un deber para otros.",
+  "Opinar y escuchar también es participar."
+ ],
+ "glosario": {
+  "derecho": "Algo que toda persona merece para vivir con dignidad.",
+  "deber": "Una responsabilidad que debemos cumplir."
+ },
+ "repaso": [
+  {
+   "p": "¿Cuál es un derecho de los niños?",
+   "o": [
+    "Estudiar",
+    "Faltar a clase",
+    "Gritar siempre"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cuál es un deber?",
+   "o": [
+    "Respetar a los demás",
+    "Quedarse con lo ajeno",
+    "Romper cosas"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Quién puede ayudarte si no se cumple un derecho?",
+   "o": [
+    "Un adulto de confianza",
+    "Nadie",
+    "Un desconocido"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "completa-comunidad",
+  "hecho-opinion-sociales"
+ ],
+ "id": "art-derechos-deberes",
+ "tipo": "articulo",
+ "area": "sociales",
+ "titulo": "Derechos y deberes de los niños",
+ "grado": "2º a 5º",
+ "etiqueta": "Artículo"
+}

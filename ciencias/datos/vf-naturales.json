@@ -1,0 +1,51 @@
+{
+ "id": "vf-naturales",
+ "titulo": "Verdadero o falso: naturaleza",
+ "grado": "2º a 5º",
+ "area": "naturales",
+ "tema": "vf-naturales",
+ "mecanica": "verdadero-falso",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🐝",
+   "oracion": "Las abejas son insectos.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🌙",
+   "oracion": "La Luna tiene luz propia.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🐸",
+   "oracion": "La rana es un anfibio.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "💧",
+   "oracion": "El agua solo puede ser líquida.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "☀️",
+   "oracion": "El Sol es una estrella.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🌱",
+   "oracion": "Las semillas germinan con agua y aire.",
+   "esVerdadera": true
+  },
+  {
+   "imagen": "🪐",
+   "oracion": "La Tierra es el planeta más grande.",
+   "esVerdadera": false
+  },
+  {
+   "imagen": "🦅",
+   "oracion": "El cóndor es un ave.",
+   "esVerdadera": true
+  }
+ ]
+}

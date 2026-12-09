@@ -1,0 +1,82 @@
+{
+ "subtitulo": "Mi historia, en orden",
+ "tiempo": "40 min",
+ "intro": "El tiempo se puede mostrar en una línea. Allí ponemos los hechos importantes en el orden en que pasaron: primero lo más antiguo y al final lo más reciente.",
+ "materiales": [
+  "Una tira larga de papel",
+  "Fotos o dibujos de recuerdos",
+  "Pegante",
+  "Marcadores"
+ ],
+ "seguridad": "Pide permiso a un adulto antes de usar fotos de la familia.",
+ "pasos": [
+  {
+   "texto": "Pregunta a un familiar por cuatro hechos importantes: tu nacimiento, la llegada a tu casa, tu primer día de escuela y algo reciente.",
+   "imagen": "👵"
+  },
+  {
+   "texto": "Escribe el año o la edad de cada hecho.",
+   "imagen": "🔢"
+  },
+  {
+   "texto": "Dibuja una línea en la tira de papel y marca cada hecho en el orden en que pasó.",
+   "imagen": "📏"
+  },
+  {
+   "texto": "Pega las fotos o dibujos y escribe una frase corta al lado de cada una.",
+   "imagen": "🖼️"
+  }
+ ],
+ "que_paso": "Una línea del tiempo ayuda a entender que las cosas cambian con el pasado, el presente y el futuro. Así también se estudia la historia de un pueblo o de un país.",
+ "preguntas": [
+  "¿Cuál hecho es el más antiguo?",
+  "¿Qué cosas han cambiado en tu familia?",
+  "¿Qué te gustaría que apareciera en el futuro?"
+ ],
+ "glosario": {
+  "línea del tiempo": "Una línea que ordena hechos del pasado al presente.",
+  "pasado": "Lo que ya ocurrió."
+ },
+ "repaso": [
+  {
+   "p": "¿Cómo se ordenan los hechos en una línea del tiempo?",
+   "o": [
+    "Del más antiguo al más reciente",
+    "Al azar",
+    "Por tamaño"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué es el pasado?",
+   "o": [
+    "Lo que ya ocurrió",
+    "Lo que va a pasar",
+    "Lo que pasa hoy"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Para qué sirve?",
+   "o": [
+    "Para ver cómo cambian las cosas con el tiempo",
+    "Para medir la altura",
+    "Para contar dinero"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "hecho-opinion-sociales",
+  "completa-comunidad"
+ ],
+ "id": "act-linea-tiempo",
+ "tipo": "actividad",
+ "area": "sociales",
+ "titulo": "Línea del tiempo familiar",
+ "grado": "2º a 5º",
+ "etiqueta": "Actividad"
+}

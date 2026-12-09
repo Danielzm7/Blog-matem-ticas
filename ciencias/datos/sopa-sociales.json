@@ -1,0 +1,50 @@
+{
+ "id": "sopa-sociales",
+ "titulo": "Sopa de sociales",
+ "grado": "3º a 5º",
+ "area": "sociales",
+ "tema": "sopa-sociales",
+ "mecanica": "sopa",
+ "tiempo": null,
+ "tam": 9,
+ "direcciones": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "items": [
+  {
+   "palabra": "bandera",
+   "definicion": "Tiene tres franjas de colores"
+  },
+  {
+   "palabra": "himno",
+   "definicion": "Canción oficial del país"
+  },
+  {
+   "palabra": "mapa",
+   "definicion": "Dibujo de un lugar visto desde arriba"
+  },
+  {
+   "palabra": "region",
+   "definicion": "Parte del país con clima y cultura parecidos"
+  },
+  {
+   "palabra": "muisca",
+   "definicion": "Pueblo del altiplano"
+  },
+  {
+   "palabra": "norma",
+   "definicion": "Acuerdo para convivir"
+  }
+ ]
+}

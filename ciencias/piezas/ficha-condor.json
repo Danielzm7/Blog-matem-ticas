@@ -1,0 +1,78 @@
+{
+ "gancho": "Vuela alto, sin casi mover las alas",
+ "imagen": "🦅",
+ "descripcion": [
+  "El cóndor andino es un ave enorme que vive en las montañas de los Andes. Con las alas abiertas puede medir más de tres metros de punta a punta.",
+  "Aprovecha las corrientes de aire caliente para planear durante horas sin gastar mucha energía. Se alimenta de animales muertos, y así ayuda a mantener limpio el ambiente."
+ ],
+ "datos_curiosos": [
+  "Puede vivir más de cincuenta años.",
+  "Pone muy pocos huevos, por eso está en peligro.",
+  "Es símbolo de varios países andinos."
+ ],
+ "lado_titulo": "Ficha rápida",
+ "lado": [
+  [
+   "Grupo",
+   "Vertebrado (ave)"
+  ],
+  [
+   "Hábitat",
+   "Montañas y páramos de los Andes"
+  ],
+  [
+   "Alimentación",
+   "Carroña (animales muertos)"
+  ],
+  [
+   "Estado",
+   "Vulnerable: hay que protegerlo"
+  ]
+ ],
+ "glosario": {
+  "planear": "Volar sin aletear, dejándose llevar por el aire.",
+  "carroña": "Cuerpo de un animal que ya murió."
+ },
+ "repaso": [
+  {
+   "p": "¿Cómo vuela tanto tiempo sin cansarse?",
+   "o": [
+    "Planea con corrientes de aire",
+    "Aletea sin parar",
+    "Salta de montaña en montaña"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué come?",
+   "o": [
+    "Frutas",
+    "Animales muertos",
+    "Peces vivos"
+   ],
+   "c": 1,
+   "por": ""
+  },
+  {
+   "p": "¿Por qué es importante protegerlo?",
+   "o": [
+    "Porque pone pocos huevos y está en peligro",
+    "Porque es pequeño",
+    "Porque canta"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-naturales",
+  "sopa-naturales"
+ ],
+ "id": "ficha-condor",
+ "tipo": "ficha",
+ "area": "naturales",
+ "titulo": "El cóndor de los Andes",
+ "grado": "3º a 5º",
+ "etiqueta": "Ficha de animal"
+}

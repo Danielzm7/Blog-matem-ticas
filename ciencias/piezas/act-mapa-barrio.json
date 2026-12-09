@@ -1,0 +1,83 @@
+{
+ "subtitulo": "Un mapa hecho por ti",
+ "tiempo": "30 min",
+ "intro": "Un mapa es un dibujo que muestra cómo es un lugar visto desde arriba. Con tus propias palabras y dibujos vas a mostrar el camino que haces todos los días.",
+ "materiales": [
+  "Una hoja grande",
+  "Lápiz y colores",
+  "Regla",
+  "Una lista de lugares que ves en el camino"
+ ],
+ "seguridad": "Para observar el barrio sal siempre con un adulto.",
+ "pasos": [
+  {
+   "texto": "Recuerda el camino de tu casa a la escuela y escribe cinco lugares que ves: tienda, parque, iglesia, panadería, semáforo.",
+   "imagen": "📝"
+  },
+  {
+   "texto": "Dibuja tu casa en una esquina de la hoja y la escuela en la esquina contraria.",
+   "imagen": "🏠"
+  },
+  {
+   "texto": "Une los dos puntos con el camino y dibuja los lugares de tu lista en el orden en que los encuentras.",
+   "imagen": "🛣️"
+  },
+  {
+   "texto": "Agrega una rosa de los vientos con el norte y los títulos: título del mapa y leyenda de los dibujos.",
+   "imagen": "🧭"
+  }
+ ],
+ "que_paso": "Descubriste que un mapa necesita un orden y símbolos que todos entiendan. Los puntos de referencia nos ayudan a ubicarnos y a explicar cómo llegar a un lugar.",
+ "preguntas": [
+  "¿Qué lugar sirve más como punto de referencia?",
+  "¿Cómo le explicarías a un amigo el camino con tu mapa?",
+  "¿Qué cambió en el barrio desde que eras más pequeño?"
+ ],
+ "glosario": {
+  "mapa": "Dibujo de un lugar visto desde arriba.",
+  "leyenda": "Explicación de los dibujos o símbolos de un mapa.",
+  "puntos de referencia": "Lugares conocidos que ayudan a ubicarse."
+ },
+ "repaso": [
+  {
+   "p": "¿Qué es un mapa?",
+   "o": [
+    "Un dibujo de un lugar visto desde arriba",
+    "Una foto de una persona",
+    "Un cuento"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Para qué sirve la leyenda?",
+   "o": [
+    "Para explicar los símbolos",
+    "Para colorear",
+    "Para escribir tu nombre"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué es un punto de referencia?",
+   "o": [
+    "Un lugar conocido que ayuda a ubicarse",
+    "Un juguete",
+    "Un número"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-sociales",
+  "une-oficios"
+ ],
+ "id": "act-mapa-barrio",
+ "tipo": "actividad",
+ "area": "sociales",
+ "titulo": "Mapa de mi barrio",
+ "grado": "1º a 4º",
+ "etiqueta": "Actividad"
+}

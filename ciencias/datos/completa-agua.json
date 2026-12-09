@@ -1,0 +1,65 @@
+{
+ "id": "completa-agua",
+ "titulo": "Completa: el ciclo del agua",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "completa-agua",
+ "mecanica": "completa",
+ "tiempo": null,
+ "items": [
+  {
+   "oracion": "El Sol calienta el agua y la convierte en ___.",
+   "opciones": [
+    "vapor",
+    "hielo",
+    "arena"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Las gotitas juntas forman las ___.",
+   "opciones": [
+    "nubes",
+    "rocas",
+    "raíces"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Cuando cae agua del cielo hay ___.",
+   "opciones": [
+    "precipitación",
+    "evaporación",
+    "sequía"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "El agua que entra a la tierra se ___.",
+   "opciones": [
+    "infiltra",
+    "evapora",
+    "congela"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "El agua dulce es un recurso ___.",
+   "opciones": [
+    "limitado",
+    "infinito",
+    "inútil"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Al enfriarse, el vapor se ___.",
+   "opciones": [
+    "condensa",
+    "evapora",
+    "derrite"
+   ],
+   "correcta": 0
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "portada": "🚌",
+ "autor": "Un viaje de Semillas de Conocimiento",
+ "gancho": "Por tierra, agua y aire",
+ "paginas": [
+  {
+   "texto": "Las personas necesitan moverse para ir a la escuela, al trabajo o de paseo. Para eso usamos medios de transporte.",
+   "imagen": "🚶"
+  },
+  {
+   "texto": "Los transportes terrestres van por tierra: la bicicleta, el bus, el carro y el tren.",
+   "imagen": "🚌"
+  },
+  {
+   "texto": "Los transportes acuáticos van por el agua: el bote, la lancha y el barco.",
+   "imagen": "⛵"
+  },
+  {
+   "texto": "Los transportes aéreos van por el aire: el avión, el helicóptero y el globo aerostático.",
+   "imagen": "✈️"
+  },
+  {
+   "texto": "Algunos transportes son públicos, como el bus o el metro, y llevan a muchas personas. Cuidarlos es tarea de todos.",
+   "imagen": "🚇"
+  },
+  {
+   "texto": "Para viajar con seguridad usamos cinturón, respetamos los semáforos y cruzamos por el paso de cebra.",
+   "imagen": "🚦"
+  }
+ ],
+ "glosario": {
+  "transporte": "Medio que usamos para movernos o llevar cosas.",
+  "público": "Que es de todos y lo usa mucha gente."
+ },
+ "repaso": [
+  {
+   "p": "¿Cuál es un transporte aéreo?",
+   "o": [
+    "El avión",
+    "El bus",
+    "La lancha"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué usamos para cruzar la calle?",
+   "o": [
+    "El paso de cebra",
+    "El andén contrario",
+    "Un atajo"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿El bote es un transporte…?",
+   "o": [
+    "Acuático",
+    "Terrestre",
+    "Aéreo"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "une-oficios",
+  "vf-sociales"
+ ],
+ "id": "libro-transporte",
+ "tipo": "libro",
+ "area": "sociales",
+ "titulo": "Viaje por los medios de transporte",
+ "grado": "1º a 3º",
+ "etiqueta": "Libro interactivo"
+}

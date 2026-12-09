@@ -1,0 +1,78 @@
+{
+ "gancho": "Agricultores, tejedores y orfebres del altiplano",
+ "imagen": "🏺",
+ "descripcion": [
+  "Los muiscas vivían en la zona alta de la cordillera Oriental, en lo que hoy es Cundinamarca y Boyacá. Sembraban maíz, papa y otros cultivos, y comerciaban con pueblos de otras regiones.",
+  "Eran muy buenos orfebres y tejedores. Para ellos algunas lagunas eran sagradas, como la laguna de Guatavita, donde se hacían ofrendas."
+ ],
+ "datos_curiosos": [
+  "Hablaban la lengua muisca, hoy ya no se usa.",
+  "Hacían objetos de oro como las balsas muiscas.",
+  "Hoy hay comunidades que mantienen su cultura."
+ ],
+ "lado_titulo": "Ficha rápida",
+ "lado": [
+  [
+   "Lugar",
+   "Altiplano cundiboyacense"
+  ],
+  [
+   "Oficios",
+   "Agricultura, orfebrería, tejidos"
+  ],
+  [
+   "Lugar sagrado",
+   "Laguna de Guatavita"
+  ],
+  [
+   "Hoy",
+   "Comunidades muiscas en Cota, Chía y Sesquilé"
+  ]
+ ],
+ "glosario": {
+  "orfebre": "Persona que trabaja el oro y otros metales preciosos.",
+  "cultura": "Las costumbres, creencias y formas de vida de un pueblo."
+ },
+ "repaso": [
+  {
+   "p": "¿Dónde vivían los muiscas?",
+   "o": [
+    "En el altiplano de la cordillera Oriental",
+    "En la costa",
+    "En la selva amazónica"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué cultivaban?",
+   "o": [
+    "Maíz y papa",
+    "Solo bananos",
+    "Arroz"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cómo se llama a quienes trabajan el oro?",
+   "o": [
+    "Orfebres",
+    "Pescadores",
+    "Pilotos"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "sopa-sociales",
+  "vf-sociales"
+ ],
+ "id": "ficha-muiscas",
+ "tipo": "ficha",
+ "area": "sociales",
+ "titulo": "Los muiscas",
+ "grado": "3º a 5º",
+ "etiqueta": "Ficha de pueblo"
+}

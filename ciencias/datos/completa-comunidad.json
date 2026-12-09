@@ -1,0 +1,65 @@
+{
+ "id": "completa-comunidad",
+ "titulo": "Completa: comunidad y derechos",
+ "grado": "2º a 5º",
+ "area": "sociales",
+ "tema": "completa-comunidad",
+ "mecanica": "completa",
+ "tiempo": null,
+ "items": [
+  {
+   "oracion": "Las ___ son acuerdos para convivir.",
+   "opciones": [
+    "normas",
+    "nubes",
+    "raíces"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Un ___ es algo que todas las personas merecemos.",
+   "opciones": [
+    "derecho",
+    "castigo",
+    "juguete"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Estudiar es un ___ y también un derecho.",
+   "opciones": [
+    "deber",
+    "chiste",
+    "regalo"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "El parque es un espacio ___.",
+   "opciones": [
+    "común",
+    "privado",
+    "vacío"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Un mapa muestra un lugar visto desde ___.",
+   "opciones": [
+    "arriba",
+    "abajo",
+    "atrás"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "La línea del tiempo se ordena del más ___ al más reciente.",
+   "opciones": [
+    "antiguo",
+    "grande",
+    "lejano"
+   ],
+   "correcta": 0
+  }
+ ]
+}

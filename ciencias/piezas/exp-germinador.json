@@ -1,0 +1,83 @@
+{
+ "subtitulo": "Una semilla despierta en tu ventana",
+ "tiempo": "10 min hoy + 7 días",
+ "intro": "Las semillas parecen dormidas, pero guardan una plantita dentro. Con agua, calor y aire, la semilla germina: se abre, saca una raíz y después un tallo.",
+ "materiales": [
+  "1 frasco de vidrio transparente",
+  "Algodón",
+  "3 frijoles",
+  "Agua",
+  "Un lugar con luz"
+ ],
+ "seguridad": "Un adulto ayuda a conseguir el frasco. Lávate las manos al terminar.",
+ "pasos": [
+  {
+   "texto": "Moja el algodón con agua, sin que gotee, y colócalo dentro del frasco.",
+   "imagen": "🫙"
+  },
+  {
+   "texto": "Pon los frijoles entre el vidrio y el algodón para poder verlos.",
+   "imagen": "🫘"
+  },
+  {
+   "texto": "Deja el frasco en un lugar con luz, pero sin sol fuerte.",
+   "imagen": "🪟"
+  },
+  {
+   "texto": "Cada día, humedece el algodón y dibuja lo que ves en un cuaderno.",
+   "imagen": "✏️"
+  }
+ ],
+ "que_paso": "Al segundo o tercer día la semilla se hincha y aparece la raíz. Luego sube el tallo con sus primeras hojas. La semilla usó el agua y la energía guardada dentro de ella para germinar.",
+ "preguntas": [
+  "¿Qué parte de la planta salió primero?",
+  "¿Qué pasaría si no humedeces el algodón?",
+  "¿En qué día notaste el mayor cambio?"
+ ],
+ "glosario": {
+  "germina": "Cuando una semilla empieza a crecer y saca su primera raíz.",
+  "raíz": "La parte de la planta que sostiene y toma agua del suelo."
+ },
+ "repaso": [
+  {
+   "p": "¿Qué necesita una semilla para germinar?",
+   "o": [
+    "Agua, calor y aire",
+    "Solo oscuridad",
+    "Mucho azúcar"
+   ],
+   "c": 0,
+   "por": "La semilla usa agua y aire para despertar."
+  },
+  {
+   "p": "¿Qué sale primero de la semilla?",
+   "o": [
+    "Las flores",
+    "La raíz",
+    "El fruto"
+   ],
+   "c": 1,
+   "por": ""
+  },
+  {
+   "p": "¿Por qué dibujamos cada día?",
+   "o": [
+    "Para adornar",
+    "Para comparar los cambios",
+    "Para que crezca más rápido"
+   ],
+   "c": 1,
+   "por": "Registrar lo que ves es parte de la ciencia."
+  }
+ ],
+ "juegos": [
+  "ahorcado-naturales",
+  "completa-plantas"
+ ],
+ "id": "exp-germinador",
+ "tipo": "experimento",
+ "area": "naturales",
+ "titulo": "Germinador casero",
+ "grado": "1º a 3º",
+ "etiqueta": "Experimento"
+}

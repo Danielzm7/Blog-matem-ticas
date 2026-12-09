@@ -1,0 +1,42 @@
+{
+ "id": "ahorcado-naturales",
+ "titulo": "Ahorcado: seres vivos",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "ahorcado-naturales",
+ "mecanica": "ahorcado",
+ "tiempo": null,
+ "globos": 7,
+ "items": [
+  {
+   "pista": "Vuela de flor en flor y hace miel.",
+   "palabra": "abeja",
+   "imagen": "🐝"
+  },
+  {
+   "pista": "Es un animal verde que salta y vive cerca del agua.",
+   "palabra": "rana",
+   "imagen": "🐸"
+  },
+  {
+   "pista": "Da sombra y tiene tronco y hojas.",
+   "palabra": "arbol",
+   "imagen": "🌳"
+  },
+  {
+   "pista": "Alumbra el día.",
+   "palabra": "sol",
+   "imagen": "☀️"
+  },
+  {
+   "pista": "Es una flor amarilla muy alta.",
+   "palabra": "girasol",
+   "imagen": "🌻"
+  },
+  {
+   "pista": "Pone huevos y vuela.",
+   "palabra": "ave",
+   "imagen": "🐦"
+  }
+ ]
+}

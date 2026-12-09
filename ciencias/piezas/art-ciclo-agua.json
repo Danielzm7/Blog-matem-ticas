@@ -1,0 +1,78 @@
+{
+ "gancho": "El agua que bebes ya ha viajado muchísimo",
+ "intro": "El agua de la Tierra no se acaba ni se crea: da vueltas una y otra vez. A ese viaje lo llamamos ciclo del agua, y lo mueve el calor del Sol.",
+ "secciones": [
+  {
+   "titulo": "Evaporación",
+   "texto": "El Sol calienta ríos, lagos y mares. El agua se convierte en vapor y sube al aire.",
+   "imagen": "☀️"
+  },
+  {
+   "titulo": "Condensación",
+   "texto": "En lo alto hace frío. El vapor se enfría y se junta en gotitas que forman las nubes.",
+   "imagen": "☁️"
+  },
+  {
+   "titulo": "Precipitación",
+   "texto": "Cuando las gotas pesan mucho, caen como lluvia, granizo o nieve.",
+   "imagen": "🌧️"
+  },
+  {
+   "titulo": "Infiltración y escorrentía",
+   "texto": "Parte del agua entra en la tierra y otra corre hacia los ríos. Así el viaje vuelve a empezar.",
+   "imagen": "🏞️"
+  }
+ ],
+ "cuidado": "El agua dulce es un recurso limitado: cierra la llave mientras te cepillas y reporta las fugas.",
+ "sabias_que": [
+  "El mar guarda la mayor parte del agua del planeta.",
+  "Una nube puede pesar más que muchos elefantes juntos.",
+  "El agua puede ser líquida, sólida (hielo) o gas (vapor)."
+ ],
+ "glosario": {
+  "vapor": "Agua en forma de gas, que no se ve.",
+  "nubes": "Gotitas de agua muy pequeñas juntas en el cielo."
+ },
+ "repaso": [
+  {
+   "p": "¿Qué provoca la evaporación?",
+   "o": [
+    "El calor del Sol",
+    "El viento frío",
+    "La luna"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cómo se forman las nubes?",
+   "o": [
+    "El vapor se enfría y se junta en gotitas",
+    "Con humo",
+    "Con polvo"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué es la precipitación?",
+   "o": [
+    "Agua que cae del cielo",
+    "Agua que sube",
+    "Agua que se congela en el mar"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "cuestionario-agua",
+  "completa-agua"
+ ],
+ "id": "art-ciclo-agua",
+ "tipo": "articulo",
+ "area": "naturales",
+ "titulo": "El ciclo del agua",
+ "grado": "2º a 5º",
+ "etiqueta": "Artículo"
+}

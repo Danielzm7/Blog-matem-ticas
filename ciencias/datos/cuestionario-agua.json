@@ -1,0 +1,44 @@
+{
+ "id": "cuestionario-agua",
+ "titulo": "Lee y responde: el agua",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "cuestionario-agua",
+ "mecanica": "cuestionario",
+ "tiempo": null,
+ "items": [
+  {
+   "texto": "Sofía dejó un vaso con agua al sol. Al día siguiente había menos agua. El Sol convirtió parte del agua en vapor.",
+   "pregunta": "¿Por qué había menos agua?",
+   "opciones": [
+    "Se evaporó",
+    "Se la bebió el gato",
+    "Se congeló"
+   ],
+   "correcta": 0,
+   "tipo": "inferencia"
+  },
+  {
+   "texto": "En la montaña hace mucho frío. Allí el vapor del aire se vuelve gotitas y forma nubes que luego dan lluvia.",
+   "pregunta": "¿Qué forma las nubes?",
+   "opciones": [
+    "Gotitas de agua",
+    "Humo",
+    "Arena"
+   ],
+   "correcta": 0,
+   "tipo": "literal"
+  },
+  {
+   "texto": "Mateo cierra la llave mientras se cepilla los dientes. Dice que el agua dulce se puede acabar si no la cuidamos.",
+   "pregunta": "¿Por qué cierra la llave?",
+   "opciones": [
+    "Para cuidar el agua",
+    "Para jugar",
+    "Porque le da miedo"
+   ],
+   "correcta": 0,
+   "tipo": "literal"
+  }
+ ]
+}

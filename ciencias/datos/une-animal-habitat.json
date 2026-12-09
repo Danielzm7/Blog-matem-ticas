@@ -1,0 +1,35 @@
+{
+ "id": "une-animal-habitat",
+ "titulo": "Une el animal con su casa",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "une-animal-habitat",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "🐟",
+   "etiqueta": "río"
+  },
+  {
+   "visual": "🐝",
+   "etiqueta": "colmena"
+  },
+  {
+   "visual": "🐦",
+   "etiqueta": "nido"
+  },
+  {
+   "visual": "🐻",
+   "etiqueta": "cueva"
+  },
+  {
+   "visual": "🐜",
+   "etiqueta": "hormiguero"
+  },
+  {
+   "visual": "🐸",
+   "etiqueta": "charco"
+  }
+ ]
+}

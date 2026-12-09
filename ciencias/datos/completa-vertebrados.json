@@ -1,0 +1,67 @@
+{
+ "id": "completa-vertebrados",
+ "titulo": "Vertebrado o invertebrado",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "completa-vertebrados",
+ "mecanica": "completa",
+ "tiempo": null,
+ "items": [
+  {
+   "oracion": "La mariposa es un animal ___.",
+   "opciones": [
+    "invertebrado",
+    "vertebrado",
+    "mineral"
+   ],
+   "correcta": 0,
+   "pista": "No tiene columna"
+  },
+  {
+   "oracion": "El perro es un animal ___.",
+   "opciones": [
+    "vertebrado",
+    "invertebrado",
+    "vegetal"
+   ],
+   "correcta": 0,
+   "pista": "Tiene huesos"
+  },
+  {
+   "oracion": "La araña es un animal ___.",
+   "opciones": [
+    "invertebrado",
+    "vertebrado",
+    "vegetal"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "El pez es un animal ___.",
+   "opciones": [
+    "vertebrado",
+    "invertebrado",
+    "mineral"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "El caracol es un animal ___.",
+   "opciones": [
+    "invertebrado",
+    "vertebrado",
+    "vegetal"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "El águila es un animal ___.",
+   "opciones": [
+    "vertebrado",
+    "invertebrado",
+    "vegetal"
+   ],
+   "correcta": 0
+  }
+ ]
+}

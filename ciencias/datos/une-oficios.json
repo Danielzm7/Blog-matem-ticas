@@ -1,0 +1,35 @@
+{
+ "id": "une-oficios",
+ "titulo": "Une el oficio con su herramienta",
+ "grado": "1º a 3º",
+ "area": "sociales",
+ "tema": "une-oficios",
+ "mecanica": "une",
+ "tiempo": null,
+ "items": [
+  {
+   "visual": "🧑‍🍳",
+   "etiqueta": "olla"
+  },
+  {
+   "visual": "🧑‍🌾",
+   "etiqueta": "azadón"
+  },
+  {
+   "visual": "👩‍⚕️",
+   "etiqueta": "estetoscopio"
+  },
+  {
+   "visual": "👩‍🏫",
+   "etiqueta": "tablero"
+  },
+  {
+   "visual": "🧑‍🚒",
+   "etiqueta": "manguera"
+  },
+  {
+   "visual": "🧑‍🔧",
+   "etiqueta": "llave"
+  }
+ ]
+}

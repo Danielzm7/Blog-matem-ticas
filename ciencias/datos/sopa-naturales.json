@@ -1,0 +1,46 @@
+{
+ "id": "sopa-naturales",
+ "titulo": "Sopa de naturaleza",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "sopa-naturales",
+ "mecanica": "sopa",
+ "tiempo": null,
+ "tam": 8,
+ "direcciones": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "items": [
+  {
+   "palabra": "abeja",
+   "definicion": "Insecto que hace miel"
+  },
+  {
+   "palabra": "nube",
+   "definicion": "Gotitas de agua juntas en el cielo"
+  },
+  {
+   "palabra": "semilla",
+   "definicion": "Guarda una plantita dentro"
+  },
+  {
+   "palabra": "luna",
+   "definicion": "Gira alrededor de la Tierra"
+  },
+  {
+   "palabra": "raiz",
+   "definicion": "Parte de la planta que toma agua del suelo"
+  }
+ ]
+}

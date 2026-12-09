@@ -1,0 +1,78 @@
+{
+ "gancho": "Una región donde el mar baña la costa norte",
+ "imagen": "🏖️",
+ "descripcion": [
+  "La región Caribe está en el norte de Colombia, junto al mar Caribe. Tiene playas, ciénagas, llanuras y la Sierra Nevada de Santa Marta.",
+  "Su cultura es muy musical: el vallenato y la cumbia nacieron aquí. Ciudades como Barranquilla, Cartagena y Santa Marta son centros de turismo y comercio."
+ ],
+ "datos_curiosos": [
+  "La Sierra Nevada es la montaña costera más alta del mundo.",
+  "El Carnaval de Barranquilla es patrimonio cultural.",
+  "En la región viven pueblos como los arhuacos y los wayuu."
+ ],
+ "lado_titulo": "Ficha rápida",
+ "lado": [
+  [
+   "Ubicación",
+   "Norte de Colombia"
+  ],
+  [
+   "Ciudades",
+   "Barranquilla, Cartagena, Santa Marta"
+  ],
+  [
+   "Música",
+   "Vallenato y cumbia"
+  ],
+  [
+   "Clima",
+   "Caluroso, de tierra caliente"
+  ]
+ ],
+ "glosario": {
+  "región": "Parte de un país con características parecidas de clima, paisaje o cultura.",
+  "patrimonio": "Lo que heredamos y debemos cuidar."
+ },
+ "repaso": [
+  {
+   "p": "¿En qué parte del país queda la región Caribe?",
+   "o": [
+    "En el norte",
+    "En el sur",
+    "En el centro"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Qué música nació allí?",
+   "o": [
+    "El vallenato y la cumbia",
+    "El jazz",
+    "El rock"
+   ],
+   "c": 0,
+   "por": ""
+  },
+  {
+   "p": "¿Cuál es una ciudad caribeña?",
+   "o": [
+    "Cartagena",
+    "Pasto",
+    "Manizales"
+   ],
+   "c": 0,
+   "por": ""
+  }
+ ],
+ "juegos": [
+  "vf-sociales",
+  "rueda-sociales"
+ ],
+ "id": "ficha-caribe",
+ "tipo": "ficha",
+ "area": "sociales",
+ "titulo": "La región Caribe",
+ "grado": "3º a 5º",
+ "etiqueta": "Ficha de lugar"
+}

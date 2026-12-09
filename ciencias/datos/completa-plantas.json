@@ -1,0 +1,66 @@
+{
+ "id": "completa-plantas",
+ "titulo": "Completa: las plantas",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "completa-plantas",
+ "mecanica": "completa",
+ "tiempo": null,
+ "items": [
+  {
+   "oracion": "La semilla germina con ___ y aire.",
+   "opciones": [
+    "agua",
+    "arena",
+    "humo"
+   ],
+   "correcta": 0,
+   "pista": "Piensa en lo que riegas"
+  },
+  {
+   "oracion": "Las raíces toman agua de la ___.",
+   "opciones": [
+    "tierra",
+    "nube",
+    "luna"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "La parte verde que hace alimento es la ___.",
+   "opciones": [
+    "hoja",
+    "raíz",
+    "semilla"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Las flores se convierten en ___.",
+   "opciones": [
+    "frutos",
+    "piedras",
+    "raíces"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "Las plantas necesitan ___ del Sol.",
+   "opciones": [
+    "luz",
+    "ruido",
+    "frío"
+   ],
+   "correcta": 0
+  },
+  {
+   "oracion": "El tallo sostiene a la ___.",
+   "opciones": [
+    "planta",
+    "nube",
+    "casa"
+   ],
+   "correcta": 0
+  }
+ ]
+}
