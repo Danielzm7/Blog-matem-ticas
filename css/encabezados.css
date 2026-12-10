@@ -1,0 +1,60 @@
+/* Encabezados de sección (solo presentación). Componente .sh: tarjeta con etiqueta, título con palabra
+   resaltada, subtítulo, ilustración por materia (.sh-art, la agrega js/encabezados.js) y separador propio.
+   No cambia ningún juego, filtro, botón ni tarjeta. */
+.sh{--sh-t:#DDF1FC;--sh-d:#59B9E9;--sh-ink:#202D4A;position:relative;max-width:none!important;width:100%;box-sizing:border-box;
+  margin:0 0 46px;padding:26px 280px 28px 32px;min-height:150px;border:2.5px solid var(--sh-ink);border-radius:26px;
+  background:var(--sh-pat,none),linear-gradient(120deg,var(--sh-t) 0%,#fff 78%);box-shadow:6px 6px 0 var(--sh-d);display:block}
+.sh[data-c=sky]{--sh-t:#DDF1FC;--sh-d:#59B9E9}.sh[data-c=sun]{--sh-t:#FFF1C9;--sh-d:#FFD66B}
+.sh[data-c=rose]{--sh-t:#FCE3EC;--sh-d:#FF827C}.sh[data-c=mint]{--sh-t:#DDF5EC;--sh-d:#83D7BC}.sh[data-c=lilac]{--sh-t:#ECE6FC;--sh-d:#B9A5F1}
+/* fondo propio de cada materia */
+.sh[data-materia=mate]{--sh-pat:linear-gradient(rgba(32,45,74,.055) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(32,45,74,.055) 1px,transparent 1px) 0 0/24px 24px}
+.sh[data-materia=espanol]{--sh-pat:repeating-linear-gradient(transparent 0 27px,rgba(89,185,233,.28) 27px 29px)}
+.sh[data-materia=naturales]{--sh-pat:radial-gradient(circle,rgba(32,45,74,.09) 1.6px,transparent 2px) 0 0/22px 22px}
+.sh[data-materia=sociales]{--sh-pat:repeating-radial-gradient(circle at 92% 110%,transparent 0 22px,rgba(32,45,74,.06) 22px 24px)}
+/* separador creativo bajo la tarjeta */
+.sh::after{content:"";position:absolute;left:30px;right:30px;bottom:-30px;height:14px;background-repeat:repeat-x;background-position:left center;opacity:.55;pointer-events:none}
+.sh[data-materia=mate]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='14'%3E%3Cpath d='M0 7h48' stroke='%23202D4A' stroke-width='2'/%3E%3Cpath d='M1 2v10' stroke='%23202D4A' stroke-width='2'/%3E%3Ccircle cx='25' cy='7' r='4' fill='%23FFD66B' stroke='%23202D4A' stroke-width='2'/%3E%3C/svg%3E")}
+.sh[data-materia=espanol]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='14'%3E%3Cpath d='M0 4h32' stroke='%2359B9E9' stroke-width='2'/%3E%3Cpath d='M0 10h32' stroke='%23FF827C' stroke-width='2' stroke-dasharray='6 5'/%3E%3C/svg%3E")}
+.sh[data-materia=naturales]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14'%3E%3Cpath d='M0 7c7-9 14-9 21 0s14 9 21 0' fill='none' stroke='%23202D4A' stroke-width='2'/%3E%3Cpath d='M42 7c4-6 10-6 14-4-2 5-8 7-14 4z' fill='%2383D7BC' stroke='%23202D4A' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.sh[data-materia=sociales]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='14'%3E%3Cpath d='M0 7h28' stroke='%23202D4A' stroke-width='2' stroke-dasharray='5 5'/%3E%3Ccircle cx='36' cy='7' r='4' fill='%23FF827C' stroke='%23202D4A' stroke-width='2'/%3E%3C/svg%3E")}
+/* textos */
+.sh-tag{display:inline-flex;align-items:center;gap:9px;padding:4px 14px 4px 4px;border:2px solid var(--sh-ink);border-radius:99px;background:#fff;
+  font:700 12px/1 var(--body,Figtree,system-ui,sans-serif);letter-spacing:.09em;text-transform:uppercase;color:var(--sh-ink)}
+.sh-tag b{display:grid;place-items:center;min-width:26px;height:26px;padding:0 4px;box-sizing:border-box;border-radius:99px;background:var(--sh-d);border:2px solid var(--sh-ink);font:800 13px/1 var(--display,Figtree,sans-serif);letter-spacing:0}
+.sh .h2{margin:12px 0 0!important;font-family:var(--display,Figtree,sans-serif);font-weight:800;font-size:clamp(30px,4.2vw,50px)!important;line-height:1.03;letter-spacing:-.025em;color:var(--sh-ink);text-wrap:balance}
+.sh .h2 mark{background:linear-gradient(transparent 60%,var(--sh-d) 60% 94%,transparent 94%);color:inherit;padding:0 .1em;margin:0 -.06em;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sh .lead{margin:12px 0 0!important;max-width:50ch;font-size:clamp(16px,1.5vw,19px)!important;line-height:1.45;color:var(--ink-2,#4B5878);text-wrap:pretty}
+/* ilustración */
+.sh-art{position:absolute;right:20px;top:50%;width:240px;height:148px;transform:translateY(-50%);pointer-events:none}
+.sh-art svg{width:100%;height:100%;display:block;overflow:visible}
+.sh-art g.f{animation:shbob 6.5s ease-in-out infinite}
+@keyframes shbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.sh-art g.f{animation:none}}
+/* espacio entre secciones: menos aire arriba */
+.sec{padding-top:56px!important}
+.sec.band{margin-top:40px!important;padding-top:60px!important}
+@media(max-width:700px){.sec{padding-top:40px!important}.sec.band{margin-top:28px!important;padding-top:44px!important}}
+/* Los juegos: el botón «Ver todos los juegos» queda dentro de la tarjeta, a la derecha */
+@media(min-width:900px){
+  #juegos .gall{top:50px!important;right:34px!important;z-index:2}
+  #juegos .wrap:has(.gall:not([hidden])) .sh-art{right:285px}
+  #juegos .wrap:has(.gall:not([hidden])) .sh{padding-right:540px}
+}
+/* Ciencias (portada de materia) */
+.hero.sh{margin:22px 0 40px;padding:30px 290px 30px 32px}
+.hero.sh h1{margin:12px 0 8px}
+.bloque .sh{margin-bottom:40px}
+/* tableta */
+@media(max-width:1000px){.sh{padding-right:230px}.sh-art{width:200px;height:124px;right:14px}.hero.sh{padding-right:230px}
+  #juegos .wrap:has(.gall:not([hidden])) .sh{padding-right:230px}}
+/* teléfono */
+@media(max-width:700px){
+  .sh,.hero.sh{padding:24px 20px 24px;min-height:0;border-radius:22px;box-shadow:4px 4px 0 var(--sh-d);margin-bottom:38px}
+  .sh-art{width:122px;height:76px;right:6px;top:-22px;transform:none}
+  .sh .h2{font-size:clamp(28px,8.2vw,36px)!important}
+  .sh-tag{margin-right:96px}
+  .hero.sh .eyebrow{margin-right:96px}
+  .sh::after{left:18px;right:18px;bottom:-26px}
+  #juegos .wrap:has(.gall:not([hidden])) .sh,.hero.sh{padding-right:20px}
+  #juegos .wrap:has(.gall:not([hidden])) .sh-art{right:6px}
+}

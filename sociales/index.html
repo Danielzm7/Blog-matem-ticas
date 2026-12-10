@@ -9,14 +9,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="/ciencias/ciencias.css">
+<link rel="stylesheet" href="/css/encabezados.css">
+<script src="/js/encabezados.js" defer></script>
 </head>
 <body class="area" data-area="sociales">
 <header class="top"><div class="wrap"><a class="brand" href="/">← Semillas de Conocimiento</a><a class="btn sol" href="/naturales/">Ciencias naturales</a></div></header>
 <main class="wrap">
-  <section class="hero"><span class="eyebrow">Ciencias sociales</span><h1>Conocemos nuestro lugar y a su gente</h1><p>Mi barrio, mi comunidad, mis derechos y la historia. Elige un grado y empieza con una página para aprender o con un juego.</p>
+  <section class="hero sh" data-materia="sociales" data-art="hero" data-c="sky"><span class="eyebrow">Ciencias sociales</span><h1>Conocemos nuestro lugar y a su gente</h1><p>Mi barrio, mi comunidad, mis derechos y la historia. Elige un grado y empieza con una página para aprender o con un juego.</p>
   <div class="grados" id="grados" role="group" aria-label="Grado"></div></section>
-  <section class="bloque"><h2>Aprende y descubre</h2><p>Experimentos, fichas, artículos y libros para leer, escuchar e imprimir.</p><div class="ap" id="piezas" aria-live="polite"></div></section>
-  <section class="bloque"><h2>Juega y repasa</h2><p>Juegos cortos para practicar lo que aprendiste.</p><div class="ap" id="juegos" aria-live="polite"></div></section>
+  <section class="bloque"><div class="sh" data-materia="sociales" data-art="aprende" data-c="sky"><span class="sh-tag"><b>1</b>Explora</span><h2 class="h2">Aprende y <mark>descubre</mark></h2><p class="lead">Experimentos, fichas, artículos y libros para leer, escuchar e imprimir.</p></div><div class="ap" id="piezas" aria-live="polite"></div></section>
+  <section class="bloque"><div class="sh" data-materia="sociales" data-art="juega" data-c="rose"><span class="sh-tag"><b>2</b>Practica</span><h2 class="h2">Juega y <mark>repasa</mark></h2><p class="lead">Juegos cortos para practicar lo que aprendiste.</p></div><div class="ap" id="juegos" aria-live="polite"></div></section>
 </main>
 <script src="/ciencias/catalogo.js"></script>
 <script src="/ciencias/area.js"></script>

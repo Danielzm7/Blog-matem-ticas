@@ -1094,6 +1094,8 @@ section[id]{scroll-margin-top:76px}
 @media(max-width:900px){#juegos .gall{position:static;width:100%;margin:16px 0 0}}
 </style>
 <script src="/matematicas/js/juego-comun.js"></script>
+<link rel="stylesheet" href="/css/encabezados.css">
+<script src="/js/encabezados.js" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -1225,16 +1227,18 @@ section[id]{scroll-margin-top:76px}
 <section id="categorias" class="sec band bs" style="margin-top:84px;padding-top:84px">
   <div class="decos" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#p-abacus"/></svg><svg viewBox="0 0 64 64"><use href="#p-tri"/></svg><svg viewBox="0 0 64 64"><use href="#p-dice"/></svg></div>
   <div class="wrap">
-    <div class="sec-h">    <h2 class="h2">Elige tu mundo</h2>
-    <p class="lead" style="margin-top:14px">Toca un mundo y abajo aparecen solo sus juegos. Vuelve a tocarlo para ver todos.</p></div>
+    <div class="sec-h sh" data-materia="mate" data-art="mundos" data-c="sky"><span class="sh-tag"><b>01</b>Mundos</span>
+    <h2 class="h2">Elige tu <mark>mundo</mark></h2>
+    <p class="lead">Cada mundo es una aventura con números, formas y retos. Toca uno y abajo aparecen solo sus juegos; vuelve a tocarlo para ver todos.</p></div>
     <div class="cats" id="cats"></div>
   </div>
 </section>
 
 <section id="juegos" class="sec">
   <div class="wrap">
-    <div class="sec-h">    <h2 class="h2">Los juegos</h2>
-    <p class="lead" style="margin-top:14px">Combina los filtros para encontrar el juego perfecto.</p></div>
+    <div class="sec-h sh" data-materia="mate" data-art="juegos" data-c="sun"><span class="sh-tag"><b>02</b>Biblioteca</span>
+    <h2 class="h2">Los <mark>juegos</mark></h2>
+    <p class="lead">Cuenta, compara, arma y resuelve. Combina los filtros para encontrar el juego perfecto.</p></div>
     <button class="btn dark gall" id="gl-all" type="button" hidden>Ver todos los juegos <svg width="18" height="18"><use href="#i-arr"/></svg></button>
     <div class="fbar" role="group" aria-label="Filtros de juegos">
       <div class="frow" id="f-cat"><b>Mundo</b></div>
@@ -1254,8 +1258,9 @@ section[id]{scroll-margin-top:76px}
 <section id="ruleta" class="sec band bm" style="margin-top:84px;padding-top:84px">
   <div class="decos" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#p-dice"/></svg><svg viewBox="0 0 64 64"><use href="#p-star"/></svg></div>
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--mint-d)"><i></i>¿No sabes qué jugar?</span>
-    <h2 class="h2">¡Gira y descubre qué jugar!</h2></div>
+    <div class="sec-h sh" data-materia="mate" data-art="ruleta" data-c="mint"><span class="sh-tag"><b>?</b>¿No sabes qué jugar?</span>
+    <h2 class="h2">¡Gira y descubre qué <mark>jugar</mark>!</h2>
+    <p class="lead">Deja que la ruleta decida por ti y empieza a jugar.</p></div>
     <div class="rl">
       <div class="wheelw"><svg class="ptr" viewBox="0 0 38 44" aria-hidden="true"><path d="M19 42L3 8C3 3 8 1 12 1H26C30 1 35 3 35 8Z" fill="#202D4A"/><circle cx="19" cy="12" r="5" fill="#FFD66B"/></svg><svg class="wheel" id="wheel" viewBox="0 0 400 400" aria-hidden="true"></svg><button class="hub" id="hub" type="button" aria-label="Girar la ruleta">¡GIRA!</button></div>
       <div class="rbox" id="rbox"><div class="rmas"></div><span class="eyebrow" style="--c:var(--coral)"><i></i>Tu resultado</span><p class="big">Toca la ruleta y mira qué te toca.</p><p class="lead" style="font-size:17px">Te sorprenderá con un mundo y un juego para empezar.</p><button class="btn dark" id="spin" type="button" style="margin-top:18px">¡Gira la ruleta! <svg width="18" height="18"><use href="#i-arr"/></svg></button></div>
@@ -1265,16 +1270,18 @@ section[id]{scroll-margin-top:76px}
 
 <section id="reto" class="sec">
   <div class="wrap">
-    <div class="sec-h"><h2 class="h2">Reto matemático del día</h2></div>
+    <div class="sec-h sh" data-materia="mate" data-art="reto" data-c="rose"><span class="sh-tag"><b>04</b>Cada día</span>
+    <h2 class="h2">Reto matemático del <mark>día</mark></h2>
+    <p class="lead">Un desafío nuevo cada día. Piensa, responde y celebra cuando aciertes.</p></div>
     <div class="reto" id="reto-box"></div>
   </div>
 </section>
 
 <section id="logros" class="sec">
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--rose-d)"><i></i>Mis logros</span>
-    <h2 class="h2">Estrellas, medallas e insignias</h2>
-    <p class="lead" style="margin-top:14px">Cada juego terminado te regala estrellas. Aquí no hay carreras ni puestos: solo celebramos lo que ya sabes hacer.</p></div>
+    <div class="sec-h sh" data-materia="mate" data-art="logros" data-c="sun"><span class="sh-tag"><b>05</b>Mis logros</span>
+    <h2 class="h2"><mark>Estrellas</mark>, medallas e insignias</h2>
+    <p class="lead">Cada juego terminado te regala estrellas. Aquí no hay carreras ni puestos: solo celebramos lo que ya sabes hacer.</p></div>
     <div class="logros" id="logros-box"></div>
   </div>
 </section>
@@ -1282,18 +1289,18 @@ section[id]{scroll-margin-top:76px}
 <section id="videos" class="sec band bl" style="margin-top:84px;padding-top:84px">
   <div class="decos" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#p-compass"/></svg><svg viewBox="0 0 64 64"><use href="#p-ring"/></svg></div>
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--lilac-d)"><i></i>Videos</span>
-    <h2 class="h2">Videos</h2>
-    <p class="lead" style="margin-top:14px">Videos cortos para mirar con alguien cerca. Nada empieza solo: tú tocas el botón cuando estés listo.</p></div>
+    <div class="sec-h sh" data-materia="mate" data-art="videos" data-c="lilac"><span class="sh-tag"><b>06</b>Videos</span>
+    <h2 class="h2"><mark>Videos</mark></h2>
+    <p class="lead">Videos cortos para mirar con alguien cerca. Nada empieza solo: tú tocas el botón cuando estés listo.</p></div>
     <div class="vl" id="vl"></div>
   </div>
 </section>
 
 <section id="materiales" class="sec">
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--sky-d)"><i></i>Para imprimir y usar</span>
-    <h2 class="h2">Materiales para imprimir</h2>
-    <p class="lead" style="margin-top:14px">Actividades para resolver aquí mismo o imprimir en PDF. Elige la edad y te mostramos las mejores para ti.</p></div>
+    <div class="sec-h sh" data-materia="mate" data-art="materiales" data-c="sky"><span class="sh-tag"><b>07</b>Para imprimir y usar</span>
+    <h2 class="h2">Materiales para <mark>imprimir</mark></h2>
+    <p class="lead">Actividades para resolver aquí mismo o imprimir en PDF. Elige la edad y te mostramos las mejores para ti.</p></div>
     <div class="mlib">
       <div class="medad" role="group" aria-label="Edad del niño o la niña"><p class="mq">¿Cuántos años tienes?</p><div class="mbtns" id="mEdad"></div></div>
       <p class="mrec" id="mRec" aria-live="polite"></p>
@@ -1308,18 +1315,18 @@ section[id]{scroll-margin-top:76px}
 <section id="libre" class="sec band bw" style="margin-top:84px;padding-top:84px">
   <div class="decos" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#p-tri"/></svg><svg viewBox="0 0 64 64"><use href="#p-star"/></svg><svg viewBox="0 0 64 64"><use href="#p-dice"/></svg></div>
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--coral)"><i></i>Sin reglas ni puntos</span>
-    <h2 class="h2">Espacio de exploración libre</h2>
-    <p class="lead" style="margin-top:14px">Aquí no hay respuestas correctas: se construye, se prueba y se inventa.</p></div>
+    <div class="sec-h sh" data-materia="mate" data-art="libre" data-c="rose"><span class="sh-tag"><b>08</b>Sin reglas ni puntos</span>
+    <h2 class="h2">Espacio de exploración <mark>libre</mark></h2>
+    <p class="lead">Aquí no hay respuestas correctas: se construye, se prueba y se inventa.</p></div>
     <div class="free" id="free"></div>
   </div>
 </section>
 
 <section id="familias" class="sec">
   <div class="wrap">
-    <div class="sec-h"><span class="eyebrow" style="--c:var(--mint-d)"><i></i>Familias y docentes</span>
-    <h3 class="h2" style="font-size:clamp(26px,3.2vw,38px)">¿Cómo acompañar cada juego?</h3>
-    <p class="lead" style="margin-top:12px;font-size:17px">Elige un juego y encuentra la habilidad que trabaja, cómo acompañarlo y qué observar.</p></div>
+    <div class="sec-h sh" data-materia="mate" data-art="familias" data-c="mint"><span class="sh-tag"><b>09</b>Familias y docentes</span>
+    <h3 class="h2">¿Cómo <mark>acompañar</mark> cada juego?</h3>
+    <p class="lead">Elige un juego y encuentra la habilidad que trabaja, cómo acompañarlo y qué observar.</p></div>
     <div class="fam" id="fam"></div>
   </div>
 </section>
