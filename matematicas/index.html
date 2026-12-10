@@ -1087,9 +1087,11 @@ section[id]{scroll-margin-top:76px}
 @keyframes gmpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
 @media(prefers-reduced-motion:reduce){.gmore .btn{animation:none}}
 .fbar .rcount{margin-left:auto}
-.fbar .gall{min-height:44px;padding:0 20px;font-size:15px;margin:0}
-.fbar .gall[hidden]{display:none}
-@media(max-width:700px){.fbar .rcount{margin-left:0;flex:1 1 100%}.fbar .gall{flex:1 1 100%}}
+@media(max-width:700px){.fbar .rcount{margin-left:0;flex:1 1 100%}}
+#juegos .wrap{position:relative}
+#juegos .gall{position:absolute;right:0;top:6px;min-height:52px;padding:0 26px;font-size:16px;margin:0;z-index:2}
+#juegos .gall[hidden]{display:none}
+@media(max-width:900px){#juegos .gall{position:static;width:100%;margin:16px 0 0}}
 </style>
 <script src="/matematicas/js/juego-comun.js"></script>
 </head>
@@ -1233,10 +1235,11 @@ section[id]{scroll-margin-top:76px}
   <div class="wrap">
     <div class="sec-h">    <h2 class="h2">Los juegos</h2>
     <p class="lead" style="margin-top:14px">Combina los filtros para encontrar el juego perfecto.</p></div>
+    <button class="btn dark gall" id="gl-all" type="button" hidden>Ver todos los juegos</button>
     <div class="fbar" role="group" aria-label="Filtros de juegos">
       <div class="frow" id="f-cat"><b>Mundo</b></div>
       <div class="frow" id="f-age"><b>Edad</b></div>
-      <div class="ftool"><button class="fmas-b" id="f-mas" type="button" aria-expanded="false" aria-controls="fmas">Más filtros <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button class="linkbtn" id="f-reset" type="button">Quitar filtros</button><p class="rcount" id="rcount" role="status" aria-live="polite"></p><button class="btn dark gall" id="gl-all" type="button" hidden>Ver todos los juegos</button></div>
+      <div class="ftool"><button class="fmas-b" id="f-mas" type="button" aria-expanded="false" aria-controls="fmas">Más filtros <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button class="linkbtn" id="f-reset" type="button">Quitar filtros</button><p class="rcount" id="rcount" role="status" aria-live="polite"></p></div>
       <div class="fmas" id="fmas" hidden>
         <div class="frow" id="f-grado"><b>Grado</b></div>
         <div class="frow" id="f-hab"><b>Habilidad</b></div>
