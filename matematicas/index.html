@@ -1080,6 +1080,12 @@ section[id]{scroll-margin-top:76px}
 .rsel button{min-width:44px}
 .crumbs nav a{min-width:44px;justify-content:center}
 .fbar .rcount{font:600 14.5px/1.3 var(--body)!important;letter-spacing:0!important;text-transform:none!important}
+.gmore{padding:22px 0 6px}
+.gmore .btn{min-height:60px;padding:0 36px;font:800 20px/1 var(--display);background:var(--coral);color:#fff;border:3px solid var(--ink);box-shadow:0 6px 0 var(--ink);animation:gmpulse 2.6s ease-in-out infinite}
+.gmore .btn:hover{background:var(--sun-d);color:var(--ink);transform:translateY(-3px);box-shadow:0 9px 0 var(--ink)}
+.gmore .btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+@keyframes gmpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@media(prefers-reduced-motion:reduce){.gmore .btn{animation:none}}
 </style>
 <script src="/matematicas/js/juego-comun.js"></script>
 </head>
