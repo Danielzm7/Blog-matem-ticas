@@ -1086,6 +1086,10 @@ section[id]{scroll-margin-top:76px}
 .gmore .btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
 @keyframes gmpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
 @media(prefers-reduced-motion:reduce){.gmore .btn{animation:none}}
+.fbar .rcount{margin-left:auto}
+.fbar .gall{min-height:44px;padding:0 20px;font-size:15px;margin:0}
+.fbar .gall[hidden]{display:none}
+@media(max-width:700px){.fbar .rcount{margin-left:0;flex:1 1 100%}.fbar .gall{flex:1 1 100%}}
 </style>
 <script src="/matematicas/js/juego-comun.js"></script>
 </head>
@@ -1232,7 +1236,7 @@ section[id]{scroll-margin-top:76px}
     <div class="fbar" role="group" aria-label="Filtros de juegos">
       <div class="frow" id="f-cat"><b>Mundo</b></div>
       <div class="frow" id="f-age"><b>Edad</b></div>
-      <div class="ftool"><button class="fmas-b" id="f-mas" type="button" aria-expanded="false" aria-controls="fmas">Más filtros <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button class="linkbtn" id="f-reset" type="button">Quitar filtros</button><p class="rcount" id="rcount" role="status" aria-live="polite"></p></div>
+      <div class="ftool"><button class="fmas-b" id="f-mas" type="button" aria-expanded="false" aria-controls="fmas">Más filtros <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button class="linkbtn" id="f-reset" type="button">Quitar filtros</button><p class="rcount" id="rcount" role="status" aria-live="polite"></p><button class="btn dark gall" id="gl-all" type="button" hidden>Ver todos los juegos</button></div>
       <div class="fmas" id="fmas" hidden>
         <div class="frow" id="f-grado"><b>Grado</b></div>
         <div class="frow" id="f-hab"><b>Habilidad</b></div>
@@ -2293,6 +2297,7 @@ function renderGames(){
   if (key !== GL_KEY){ GL_KEY = key; GL_N = 12; }
   const list = all.slice(0, GL_N);
   $('#rcount').textContent = all.length ? (all.length > list.length ? `Mostrando ${list.length} de ${all.length} juegos` : `Mostrando ${all.length} ${all.length === 1 ? 'juego' : 'juegos'}`) : 'No hay juegos con estos filtros';
+  const ga = $('#gl-all'); if (ga) ga.hidden = all.length <= list.length;
   const nx = ['grado','hab','lvl'].filter(k => F[k] !== 'all').length + (F.fav ? 1 : 0), mb = $('#f-mas');
   if (mb) mb.firstChild.textContent = nx ? `Más filtros (${nx}) ` : 'Más filtros ';
   $('#gl').innerHTML = (all.length ? list.map(g => {
@@ -2859,6 +2864,7 @@ document.addEventListener('click', e => {
   if ((el = t.closest('[data-fcat]'))){ F.cat = el.dataset.fcat || null; renderCats(); renderFilters(); renderGames(); return; }
   if (t.closest('#f-fav')){ F.fav = !F.fav; renderFilters(); renderGames(); return; }
   if (t.closest('#f-reset') || t.closest('#f-reset2')){ resetFilters(); return; }
+  if (t.closest('#gl-all')){ GL_N = 9999; renderGames(); $('#gl').scrollIntoView({block:'start'}); return; }
   if (t.closest('#gl-more')){ GL_N += 12; renderGames(); const g = $('#gl .gc:nth-child(' + (GL_N - 11) + ') [data-play]'); if (g) g.focus({preventScroll:false}); return; }
   if (t.closest('#f-mas')){ const b = $('#f-mas'), o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o); $('#fmas').hidden = !o; return; }
   if ((el = t.closest('[data-fav]'))){ const id = el.dataset.fav, i = P.favs.indexOf(id); if (i >= 0) P.favs.splice(i, 1); else P.favs.push(id); saveP(); renderGames(); renderLogros(); return; }
