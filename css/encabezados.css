@@ -59,3 +59,5 @@
   .hero.sh .eyebrow{margin-right:100px}
   .sh::after{bottom:-22px}
 }
+/* los adornos sueltos de la esquina chocaban con la ilustración del encabezado */
+.sec>.decos{display:none!important}
