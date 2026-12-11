@@ -1,0 +1,87 @@
+{
+ "id": "pareja-crias",
+ "titulo": "¿Quién es su mamá?",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "pareja-crias",
+ "mecanica": "pareja",
+ "tiempo": null,
+ "mundo": "animales",
+ "grados": [
+  1,
+  2,
+  3
+ ],
+ "aprendo": "unir cada cría con su mamá",
+ "minutos": 3,
+ "dificultad": 1,
+ "sabias": "muchas crías se parecen a sus mamás, y otras cambian mucho al crecer.",
+ "items": [
+  {
+   "prompt": {
+    "tipo": "cria",
+    "img": "🐥",
+    "texto": "pollito"
+   },
+   "respuesta": {
+    "texto": "Gallina",
+    "img": "🐔"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "cria",
+    "img": "🐮",
+    "texto": "ternero"
+   },
+   "respuesta": {
+    "texto": "Vaca",
+    "img": "🐄"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "cria",
+    "img": "🐑",
+    "texto": "cordero"
+   },
+   "respuesta": {
+    "texto": "Oveja",
+    "img": "🐏"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "cria",
+    "img": "🐷",
+    "texto": "cerdito"
+   },
+   "respuesta": {
+    "texto": "Cerda",
+    "img": "🐖"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "cria",
+    "img": "🐱",
+    "texto": "gatito"
+   },
+   "respuesta": {
+    "texto": "Gata",
+    "img": "🐈"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "cria",
+    "img": "🐶",
+    "texto": "cachorro"
+   },
+   "respuesta": {
+    "texto": "Perra",
+    "img": "🐕"
+   }
+  }
+ ]
+}

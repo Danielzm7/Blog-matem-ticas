@@ -92,3 +92,16 @@
 .n8-aviso[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){.n8-h.salta .n8-pj,.n8-h.no .n8-pj{animation:none}.n8-pj{transition:none}}
 @media(min-width:700px){.n8{max-width:580px}.n8-h{aspect-ratio:1/1.22}.n8-svg{width:50px}}
+
+/* ficha 34 · pareja */
+.n4-par{max-width:620px;margin:0 auto;text-align:center}
+.n4-sil{display:grid;place-items:center;min-height:150px;margin-bottom:8px;background:var(--sun);border:2.5px solid var(--ink);border-radius:20px}
+.n4-s{display:grid;place-items:center;gap:4px;padding:10px;font-size:20px}.n4-s span{font-size:clamp(70px,20vw,104px);line-height:1}
+.n4-sh{filter:brightness(0);opacity:.85}.n4-s.rev span{filter:none;animation:n4-pop .4s}
+@keyframes n4-pop{from{transform:scale(.6)}}
+.n4-ptj{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.n4-pc{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:84px;padding:8px 4px;border:2.5px solid var(--ink);border-radius:16px;background:#fff;cursor:pointer;font:inherit}
+.n4-pc span{font-size:clamp(26px,7vw,38px);line-height:1}.n4-pc b{font-size:clamp(12px,3.2vw,16px)}
+.n4-pc.ok{background:var(--mint-d);opacity:.45}.n4-pc.no{background:var(--rose);animation:n8-tiembla .45s}.n4-pc.pista{outline:4px solid #f5a623;animation:n4-pop .5s}
+@media(max-width:480px){.n4-ptj{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){.n4-pc.no,.n4-pc.pista,.n4-s.rev span{animation:none}}

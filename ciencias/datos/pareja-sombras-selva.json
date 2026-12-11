@@ -1,0 +1,100 @@
+{
+ "id": "pareja-sombras-selva",
+ "titulo": "Sombras de la selva",
+ "grado": "Preescolar y 1º",
+ "area": "naturales",
+ "tema": "pareja-sombras-selva",
+ "mecanica": "pareja",
+ "tiempo": null,
+ "mundo": "animales",
+ "grados": [
+  0,
+  1
+ ],
+ "aprendo": "reconocer animales por su silueta",
+ "minutos": 3,
+ "dificultad": 1,
+ "sabias": "cada animal tiene una forma única, ¡por eso lo reconocemos hasta en sombra!",
+ "items": [
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🦒"
+   },
+   "respuesta": {
+    "texto": "Jirafa",
+    "img": "🦒"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🐊"
+   },
+   "respuesta": {
+    "texto": "Cocodrilo",
+    "img": "🐊"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🐘"
+   },
+   "respuesta": {
+    "texto": "Elefante",
+    "img": "🐘"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🦓"
+   },
+   "respuesta": {
+    "texto": "Cebra",
+    "img": "🦓"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🐒"
+   },
+   "respuesta": {
+    "texto": "Mono",
+    "img": "🐒"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🦁"
+   },
+   "respuesta": {
+    "texto": "León",
+    "img": "🦁"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🦍"
+   },
+   "respuesta": {
+    "texto": "Gorila",
+    "img": "🦍"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "silueta",
+    "img": "🐍"
+   },
+   "respuesta": {
+    "texto": "Serpiente",
+    "img": "🐍"
+   }
+  }
+ ]
+}

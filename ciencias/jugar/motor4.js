@@ -4,8 +4,8 @@
 (function(){
 'use strict';
 var M = window.EspanolMotor, MEC = M.MEC, E = M.E, $ = M.$, $$ = M.$$, esc = M.esc, baraja = M.baraja;
-['grupos', 'secuencia', 'diagrama', 'memoria', 'atrapa'].forEach(function(k){ M.CONJUNTO[k] = 1; });
-Object.assign(M.NOMBRE, {grupos: 'Ordena por grupo', quiz: 'Cuestionario', diagrama: 'Diagrama con etiquetas', memoria: 'Memoria de parejas', secuencia: 'Orden correcto', acertijo: 'Acertijo visual', atrapa: 'Atrapa la respuesta'});
+['grupos', 'secuencia', 'diagrama', 'memoria', 'atrapa', 'pareja'].forEach(function(k){ M.CONJUNTO[k] = 1; });
+Object.assign(M.NOMBRE, {grupos: 'Ordena por grupo', quiz: 'Cuestionario', diagrama: 'Diagrama con etiquetas', memoria: 'Memoria de parejas', secuencia: 'Orden correcto', acertijo: 'Acertijo visual', pareja: 'Cada uno con su pareja', atrapa: 'Atrapa la respuesta'});
 Object.assign(M.INSTR, {
   grupos: 'Toca una tarjeta y luego toca el grupo donde va. Cuando termines pulsa «Revisar».',
   quiz: 'Lee la pregunta y elige la respuesta. Si te equivocas, te explicamos por qué.',
@@ -13,6 +13,7 @@ Object.assign(M.INSTR, {
   memoria: 'Voltea dos cartas y encuentra las parejas.',
   secuencia: 'Toca un paso y luego su lugar en la fila. Pulsa «Revisar» cuando termines.',
   acertijo: 'Las casillas se van abriendo. Cuando creas saber qué es, toca «¡Ya sé!». Entre menos casillas abiertas, más estrellas.',
+  pareja: 'Mira lo de arriba y toca la tarjeta que le corresponde.',
   atrapa: 'Toca solo a los gusanitos con la respuesta que cumple la consigna. Si te equivocas, te explicamos.'
 });
 function alive(box){ return box.isConnected && !!document.body.contains(box); }
@@ -41,7 +42,7 @@ MEC.grupos = function(box, items, c){
     var s = st[i], ok = items[i].grupo === G[k].id; sel = -1;
     if (facil){
       if (ok){ s.g = k; s.fijo = true; if (s.p === null) s.p = 1; c.suena('bien'); c.msg('¡Sí! ' + (items[i].texto) + ' va en «' + G[k].nombre + '».', 'ok'); }
-      else { if (s.p === null) s.p = 0; c.error(); c.suena('mal'); s.mal = true; c.msg('Casi. Prueba en otro grupo.', 'no'); }
+      else { if (s.p === null) s.p = 0; c.error(); c.suena('clic'); s.mal = true; c.msg('Casi. Prueba en otro grupo.', 'no'); }
       pinta(); termina();
     } else { s.g = k; s.mal = false; c.suena('clic'); pinta(); }
   }
@@ -96,7 +97,7 @@ MEC.diagrama = function(box, pts, c){
       hechos[p] = 1; var b = pb[p]; b.classList.add('ok'); b.textContent = pts[p].etiqueta; b.disabled = true; $('.n4-e[data-e="' + e + '"]', box).remove();
       c.suena('bien'); c.msg(pts[p].dato || '¡Muy bien!', 'ok');
       if (Object.keys(hechos).length === tot){ var f = pts.filter(function(x, i){ return !intentos[i]; }).length; c.msg((d.sabias ? '¿Sabías que… ' + d.sabias : '¡Completaste el dibujo! 🎉'), 'ok'); c.fin(f); }
-    } else { intentos[p] = 1; c.error(); c.suena('mal'); c.msg('Casi. Pista: ' + (pts[p].pista || 'mira bien la forma y el lugar.'), 'no'); }
+    } else { intentos[p] = 1; c.error(); c.suena('clic'); c.msg('Casi. Pista: ' + (pts[p].pista || 'mira bien la forma y el lugar.'), 'no'); }
     marca();
   }
   box.addEventListener('click', function(ev){
@@ -119,7 +120,7 @@ MEC.memoria = function(box, pares, c){
     var a = cartas[abiertas[0]], z = cartas[abiertas[1]], ia = abiertas[0], iz = abiertas[1]; abiertas = [];
     if (a.k === z.k){ hechas++; [ia, iz].forEach(function(i){ bs[i].classList.add('par'); }); c.suena('bien'); c.msg('¡Pareja!', 'ok');
       if (hechas === pares.length){ var pts = Math.max(1, pares.length - Math.floor(fallos / 2)); c.msg('¡Encontraste todas las parejas! 🎉', 'ok'); c.fin(pts); } }
-    else { fallos++; c.error(); c.suena('mal'); bloq = true; c.msg('Esas no son pareja. ¡Recuerda dónde están!', 'no');
+    else { fallos++; c.error(); c.suena('clic'); bloq = true; c.msg('Esas no son pareja. ¡Recuerda dónde están!', 'no');
       setTimeout(function(){ if (!alive(box)) return; [ia, iz].forEach(function(i){ bs[i].classList.remove('abierta'); }); bloq = false; c.msg(''); }, 1100); }
   });
 };
@@ -290,5 +291,35 @@ MEC.atrapa = function(box, rondas, c){
   };
   var reloj = setInterval(tic, 100);
   ronda(0);
+};
+
+/* Cada uno con su pareja (ficha 34, motor 4): una silueta o pista arriba y tarjetas de respuesta abajo */
+MEC.pareja = function(box, pares, c){
+  var n = pares.length, resp = baraja(pares.map(function(p, i){ return i; })), orden = baraja(pares.map(function(p, i){ return i; })), hechas = {}, k = 0, errores = 0, seguidos = 0, limpias = 0, fin = false, bloq = false, estrellas = 3, falloActual = false;
+  box.innerHTML = '<div class="n4-par"><div class="n4-sil" id="n4-sil" aria-live="polite"></div><p class="n4-cnt" id="n4-pc"></p><div class="n4-ptj" id="n4-ptj"></div></div>';
+  var sil = $('#n4-sil', box), pt = $('#n4-ptj', box), pc = $('#n4-pc', box);
+  pt.innerHTML = resp.map(function(i){ var r = pares[i].respuesta; return '<button type="button" class="n4-pc" data-i="' + i + '">' + (r.img ? '<span aria-hidden="true">' + esc(r.img) + '</span>' : '') + '<b>' + esc(r.texto) + '</b></button>'; }).join('');
+  function actual(){ return orden[k]; }
+  function pinta(hint){
+    var p = pares[actual()].prompt, estr = '⭐'.repeat(Math.max(0, Math.floor(estrellas)));
+    sil.innerHTML = '<div class="n4-s">' + (p.img ? '<span class="' + (p.tipo === 'silueta' ? 'n4-sh' : '') + '" aria-hidden="true">' + esc(p.img) + '</span>' : '') + (p.texto ? '<b>' + esc(p.texto) + '</b>' : '') + '</div>';
+    sil.setAttribute('aria-label', p.texto || 'Silueta ' + (k + 1) + ' de ' + n);
+    pc.textContent = 'Pareja ' + (k + 1) + ' de ' + n + ' · Estrellas de ayuda: ' + (estr || '0');
+    $$('.n4-pc', pt).forEach(function(b){ b.classList.toggle('pista', !!hint && +b.dataset.i === actual() && !hechas[b.dataset.i]); });
+  }
+  pt.addEventListener('click', function(e){
+    var b = e.target.closest('.n4-pc'); if (!b || fin || bloq || E.pausado || hechas[b.dataset.i]) return; var i = +b.dataset.i, P = pares[actual()];
+    if (i === actual()){
+      bloq = true; c.suena('bien'); hechas[i] = 1; b.classList.add('ok'); b.disabled = true;
+      sil.innerHTML = '<div class="n4-s rev">' + (P.respuesta.img ? '<span aria-hidden="true">' + esc(P.respuesta.img) + '</span>' : '') + '<b>' + esc(P.respuesta.texto) + '</b></div>';
+      if (!falloActual) limpias++; falloActual = false; seguidos = 0; c.msg('¡Muy bien! Es ' + P.respuesta.texto + '.', 'ok');
+      setTimeout(function(){ if (!alive(box)) return; k++; bloq = false; if (k >= n){ fin = true; E.pr = {errores: errores, n: n}; c.fin(limpias); } else { pinta(); c.msg(''); } }, 1100);
+    } else {
+      errores++; seguidos++; falloActual = true; estrellas = Math.max(0, estrellas - .25); c.error(); c.suena('clic'); b.classList.add('no'); setTimeout(function(){ b.classList.remove('no'); }, 500);
+      c.msg('Casi: esa es ' + pares[i].respuesta.texto + '. ¡Mira otra vez!', 'no'); pinta(seguidos >= 3);
+    }
+  });
+  M.EXTRA.pareja = function(){ var e = E.pr ? E.pr.errores : 0, n3 = Math.max(1, Math.round(3 - e * .25)); return {estr: n3 >= 3 ? '🌟🌟🌟' : n3 === 2 ? '🌟🌟' : '🌟', html: (E.datos.sabias ? '<p class="n4-sab"><b>¿Sabías que…?</b> ' + esc(E.datos.sabias) + '</p>' : '')}; };
+  pinta();
 };
 })();

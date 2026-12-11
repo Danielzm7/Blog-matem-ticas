@@ -380,6 +380,24 @@ window.CIENCIAS = {
    "icono": "🐋"
   },
   {
+   "id": "pareja-sombras-selva",
+   "area": "naturales",
+   "titulo": "Sombras de la selva",
+   "grado": "Preescolar y 1º",
+   "mecanica": "pareja",
+   "desc": "Une cada sombra con su animal.",
+   "icono": "🦒"
+  },
+  {
+   "id": "pareja-crias",
+   "area": "naturales",
+   "titulo": "¿Quién es su mamá?",
+   "grado": "1º a 3º",
+   "mecanica": "pareja",
+   "desc": "Une cada cría con su mamá.",
+   "icono": "🐥"
+  },
+  {
    "id": "acertijo-planeta",
    "area": "naturales",
    "titulo": "Acertijo: astro oculto",

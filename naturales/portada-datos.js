@@ -255,6 +255,10 @@ window.NAT_PORTADA = {
 "ic": "cartas",
 "v": [
 [
+"pareja-crias",
+"¿Quién es su mamá?"
+],
+[
 "memoria-crias",
 "Memoria de parejas"
 ]
@@ -296,6 +300,10 @@ window.NAT_PORTADA = {
 ],
 "ic": "lupa",
 "v": [
+[
+"pareja-sombras-selva",
+"Sombras de la selva"
+],
 [
 "acertijo-animal",
 "Descubre el animal"
