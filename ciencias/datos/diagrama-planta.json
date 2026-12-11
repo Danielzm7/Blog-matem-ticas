@@ -1,0 +1,54 @@
+{
+ "id": "diagrama-planta",
+ "titulo": "Diagrama: partes de la planta",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "diagrama-planta",
+ "mecanica": "diagrama",
+ "tiempo": null,
+ "svg": "<circle cx=\"340\" cy=\"45\" r=\"26\" fill=\"#FFD66B\" stroke=\"#202D4A\" stroke-width=\"3\"/><rect y=\"205\" width=\"400\" height=\"75\" fill=\"#B98A5E\"/><path d=\"M0 205q50-14 100 0t100 0 100 0 100 0v14H0z\" fill=\"#8BC34A\"/><path d=\"M200 216v26M200 232l-32 22M200 232l34 20M200 246l-14 20M200 246l18 18\" stroke=\"#6B4A2B\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M200 212V108\" stroke=\"#3E9B4F\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M200 172c-20-30-60-34-78-14 20 26 56 30 78 14z\" fill=\"#6FCB6B\" stroke=\"#202D4A\" stroke-width=\"3\"/><path d=\"M200 152c22-32 62-34 80-12-20 26-58 32-80 12z\" fill=\"#6FCB6B\" stroke=\"#202D4A\" stroke-width=\"3\"/><circle cx=\"224\" cy=\"85\" r=\"15\" fill=\"#FF827C\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"212\" cy=\"106\" r=\"15\" fill=\"#FF827C\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"188\" cy=\"106\" r=\"15\" fill=\"#FF827C\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"176\" cy=\"85\" r=\"15\" fill=\"#FF827C\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"188\" cy=\"64\" r=\"15\" fill=\"#FF827C\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"212\" cy=\"64\" r=\"15\" fill=\"#FF827C\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"200\" cy=\"85\" r=\"13\" fill=\"#FFD66B\" stroke=\"#202D4A\" stroke-width=\"2.5\"/>",
+ "alt": "Una planta con flor, hojas, tallo y raíces",
+ "sabias": "algunas plantas del desierto tienen raíces larguísimas para buscar agua.",
+ "items": [
+  {
+   "id": "flor",
+   "x": 0.5,
+   "y": 0.3,
+   "etiqueta": "Flor",
+   "pista": "está arriba y tiene colores.",
+   "dato": "La flor produce las semillas."
+  },
+  {
+   "id": "hoja",
+   "x": 0.62,
+   "y": 0.5,
+   "etiqueta": "Hoja",
+   "pista": "es verde y plana.",
+   "dato": "Las hojas fabrican el alimento con la luz."
+  },
+  {
+   "id": "tallo",
+   "x": 0.5,
+   "y": 0.7,
+   "etiqueta": "Tallo",
+   "pista": "sostiene a la planta.",
+   "dato": "El tallo sostiene la planta y lleva el agua."
+  },
+  {
+   "id": "raiz",
+   "x": 0.43,
+   "y": 0.9,
+   "etiqueta": "Raíz",
+   "pista": "está bajo la tierra.",
+   "dato": "Las raíces toman el agua del suelo."
+  },
+  {
+   "id": "suelo",
+   "x": 0.82,
+   "y": 0.84,
+   "etiqueta": "Suelo",
+   "pista": "es donde crece la planta.",
+   "dato": "En el suelo hay agua y minerales."
+  }
+ ]
+}

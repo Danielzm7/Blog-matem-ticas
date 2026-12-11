@@ -264,7 +264,7 @@ MEC.une = function(box, pares, c){
   dibuja();
 };
 
-window.EspanolMotor = {mudo: function(){ return audio.mudo; }, MEC: MEC, E: E, CONFIG: CONFIG, NOMBRE: NOMBRE, INSTR: INSTR, SON: SON, $: $, $$: $$, esc: esc, baraja: baraja, norm: norm, arrastrable: arrastrable, fmt: fmt, hud: hud};
+window.EspanolMotor = {mudo: function(){ return audio.mudo; }, CONJUNTO: CONJUNTO, MEC: MEC, E: E, CONFIG: CONFIG, NOMBRE: NOMBRE, INSTR: INSTR, SON: SON, $: $, $$: $$, esc: esc, baraja: baraja, norm: norm, arrastrable: arrastrable, fmt: fmt, hud: hud};
 
 /* ---------------- arranque ---------------- */
 var VOL = '/naturales/';

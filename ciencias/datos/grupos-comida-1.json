@@ -1,0 +1,75 @@
+{
+ "id": "grupos-comida-1",
+ "titulo": "Comida sana y de vez en cuando",
+ "grado": "Preescolar y 1º",
+ "area": "naturales",
+ "tema": "grupos-comida-1",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "sana",
+   "nombre": "Todos los días",
+   "emoji": "🥦"
+  },
+  {
+   "id": "veces",
+   "nombre": "De vez en cuando",
+   "emoji": "🍬"
+  }
+ ],
+ "facil": true,
+ "resumen": "Las frutas, las verduras y el agua nos cuidan. Los dulces son para de vez en cuando.",
+ "items": [
+  {
+   "texto": "Manzana",
+   "emoji": "🍎",
+   "grupo": "sana"
+  },
+  {
+   "texto": "Zanahoria",
+   "emoji": "🥕",
+   "grupo": "sana"
+  },
+  {
+   "texto": "Agua",
+   "emoji": "💧",
+   "grupo": "sana"
+  },
+  {
+   "texto": "Banano",
+   "emoji": "🍌",
+   "grupo": "sana"
+  },
+  {
+   "texto": "Leche",
+   "emoji": "🥛",
+   "grupo": "sana"
+  },
+  {
+   "texto": "Caramelo",
+   "emoji": "🍬",
+   "grupo": "veces"
+  },
+  {
+   "texto": "Gaseosa",
+   "emoji": "🥤",
+   "grupo": "veces"
+  },
+  {
+   "texto": "Papas de paquete",
+   "emoji": "🍟",
+   "grupo": "veces"
+  },
+  {
+   "texto": "Pastel",
+   "emoji": "🍰",
+   "grupo": "veces"
+  },
+  {
+   "texto": "Helado",
+   "emoji": "🍦",
+   "grupo": "veces"
+  }
+ ]
+}

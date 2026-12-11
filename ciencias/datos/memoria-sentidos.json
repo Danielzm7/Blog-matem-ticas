@@ -1,0 +1,31 @@
+{
+ "id": "memoria-sentidos",
+ "titulo": "Memoria: los sentidos",
+ "grado": "Preescolar y 1º",
+ "area": "naturales",
+ "tema": "memoria-sentidos",
+ "mecanica": "memoria",
+ "tiempo": null,
+ "items": [
+  {
+   "a": "👁️",
+   "b": "Vista"
+  },
+  {
+   "a": "👂",
+   "b": "Oído"
+  },
+  {
+   "a": "👃",
+   "b": "Olfato"
+  },
+  {
+   "a": "👅",
+   "b": "Gusto"
+  },
+  {
+   "a": "✋",
+   "b": "Tacto"
+  }
+ ]
+}

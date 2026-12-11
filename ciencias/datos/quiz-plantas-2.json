@@ -1,0 +1,88 @@
+{
+ "id": "quiz-plantas-2",
+ "titulo": "Preguntas: nutrición y reproducción de las plantas",
+ "grado": "4º y 5º",
+ "area": "naturales",
+ "tema": "quiz-plantas-2",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿Cómo se llama el proceso con el que las plantas fabrican su alimento?",
+   "img": "🌿",
+   "opciones": [
+    "Fotosíntesis",
+    "Digestión",
+    "Respiración"
+   ],
+   "correcta": 0,
+   "explica": "En la fotosíntesis usan luz, agua y dióxido de carbono."
+  },
+  {
+   "pregunta": "¿Qué gas sueltan las plantas durante la fotosíntesis?",
+   "img": "🌳",
+   "opciones": [
+    "Oxígeno",
+    "Humo",
+    "Gas de cocina"
+   ],
+   "correcta": 0,
+   "explica": "Las plantas liberan el oxígeno que respiramos."
+  },
+  {
+   "pregunta": "¿Qué sustancia verde atrapa la luz del sol en las hojas?",
+   "img": "🍃",
+   "opciones": [
+    "Clorofila",
+    "Resina",
+    "Arena"
+   ],
+   "correcta": 0,
+   "explica": "La clorofila da el color verde y captura la luz."
+  },
+  {
+   "pregunta": "¿Qué líquido lleva los nutrientes por la planta?",
+   "img": "💧",
+   "opciones": [
+    "La savia",
+    "La sangre",
+    "El aceite"
+   ],
+   "correcta": 0,
+   "explica": "La savia viaja por conductos del tallo."
+  },
+  {
+   "pregunta": "¿Cómo se llama el paso del polen de una flor a otra?",
+   "img": "🌼",
+   "opciones": [
+    "Polinización",
+    "Evaporación",
+    "Condensación"
+   ],
+   "correcta": 0,
+   "explica": "El viento y los animales llevan el polen."
+  },
+  {
+   "pregunta": "¿Qué animales ayudan a polinizar?",
+   "img": "🐝",
+   "opciones": [
+    "Abejas y mariposas",
+    "Peces",
+    "Lombrices"
+   ],
+   "correcta": 0,
+   "explica": "Al visitar flores, llevan el polen en su cuerpo."
+  },
+  {
+   "pregunta": "¿Qué se forma en la flor después de la polinización?",
+   "img": "🍎",
+   "opciones": [
+    "El fruto con semillas",
+    "La raíz",
+    "La hoja"
+   ],
+   "correcta": 0,
+   "explica": "El fruto protege las semillas."
+  }
+ ]
+}

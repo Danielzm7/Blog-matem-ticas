@@ -1,0 +1,73 @@
+{
+ "id": "atrapa-reciclaje",
+ "titulo": "Atrapa: reciclaje",
+ "grado": "1º a 5º",
+ "area": "naturales",
+ "tema": "atrapa-reciclaje",
+ "mecanica": "atrapa",
+ "tiempo": null,
+ "items": [
+  {
+   "consigna": "Toca lo que va con el papel y el cartón",
+   "correctas": [
+    [
+     "📰",
+     "periódico"
+    ],
+    [
+     "📦",
+     "caja"
+    ],
+    [
+     "📄",
+     "hoja"
+    ]
+   ],
+   "incorrectas": [
+    [
+     "🍌",
+     "cáscara"
+    ],
+    [
+     "🍾",
+     "vidrio"
+    ],
+    [
+     "🧴",
+     "plástico"
+    ]
+   ]
+  },
+  {
+   "consigna": "Toca los residuos orgánicos",
+   "correctas": [
+    [
+     "🍌",
+     "cáscara"
+    ],
+    [
+     "🥬",
+     "lechuga"
+    ],
+    [
+     "🥚",
+     "cáscara de huevo"
+    ]
+   ],
+   "incorrectas": [
+    [
+     "📰",
+     "periódico"
+    ],
+    [
+     "🧴",
+     "plástico"
+    ],
+    [
+     "🥫",
+     "lata"
+    ]
+   ]
+  }
+ ]
+}

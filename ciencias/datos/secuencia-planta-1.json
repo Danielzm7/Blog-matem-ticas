@@ -1,0 +1,28 @@
+{
+ "id": "secuencia-planta-1",
+ "titulo": "Orden correcto: de semilla a flor",
+ "grado": "1º y 2º",
+ "area": "naturales",
+ "tema": "secuencia-planta-1",
+ "mecanica": "secuencia",
+ "tiempo": null,
+ "resumen": "Así empieza el ciclo de nuevo con otra semilla.",
+ "items": [
+  {
+   "texto": "Semilla",
+   "emoji": "🌰"
+  },
+  {
+   "texto": "Brote",
+   "emoji": "🌱"
+  },
+  {
+   "texto": "Planta",
+   "emoji": "🌿"
+  },
+  {
+   "texto": "Flor",
+   "emoji": "🌸"
+  }
+ ]
+}

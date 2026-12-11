@@ -1,0 +1,32 @@
+{
+ "id": "secuencia-planta-2",
+ "titulo": "Orden correcto: ciclo de vida de la planta",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "secuencia-planta-2",
+ "mecanica": "secuencia",
+ "tiempo": null,
+ "resumen": "El fruto guarda nuevas semillas.",
+ "items": [
+  {
+   "texto": "Semilla",
+   "emoji": "🌰"
+  },
+  {
+   "texto": "Brote",
+   "emoji": "🌱"
+  },
+  {
+   "texto": "Planta joven",
+   "emoji": "🌿"
+  },
+  {
+   "texto": "Flor",
+   "emoji": "🌸"
+  },
+  {
+   "texto": "Fruto",
+   "emoji": "🍎"
+  }
+ ]
+}

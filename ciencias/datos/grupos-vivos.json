@@ -1,0 +1,75 @@
+{
+ "id": "grupos-vivos",
+ "titulo": "Seres vivos y no vivos",
+ "grado": "Preescolar y 1º",
+ "area": "naturales",
+ "tema": "grupos-vivos",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "vivo",
+   "nombre": "Seres vivos",
+   "emoji": "🌱"
+  },
+  {
+   "id": "no",
+   "nombre": "No vivos",
+   "emoji": "🪨"
+  }
+ ],
+ "facil": true,
+ "resumen": "Los seres vivos nacen, crecen, se alimentan y se reproducen.",
+ "items": [
+  {
+   "texto": "Perro",
+   "emoji": "🐕",
+   "grupo": "vivo"
+  },
+  {
+   "texto": "Árbol",
+   "emoji": "🌳",
+   "grupo": "vivo"
+  },
+  {
+   "texto": "Flor",
+   "emoji": "🌻",
+   "grupo": "vivo"
+  },
+  {
+   "texto": "Mariposa",
+   "emoji": "🦋",
+   "grupo": "vivo"
+  },
+  {
+   "texto": "Niña",
+   "emoji": "👧",
+   "grupo": "vivo"
+  },
+  {
+   "texto": "Piedra",
+   "emoji": "🪨",
+   "grupo": "no"
+  },
+  {
+   "texto": "Silla",
+   "emoji": "🪑",
+   "grupo": "no"
+  },
+  {
+   "texto": "Pelota",
+   "emoji": "⚽",
+   "grupo": "no"
+  },
+  {
+   "texto": "Libro",
+   "emoji": "📘",
+   "grupo": "no"
+  },
+  {
+   "texto": "Lápiz",
+   "emoji": "✏️",
+   "grupo": "no"
+  }
+ ]
+}

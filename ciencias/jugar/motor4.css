@@ -1,0 +1,61 @@
+/* Estilos de las mecánicas de Ciencias naturales (motor4.js) */
+.n4-grp{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:12px;margin-bottom:14px}
+.n4-col{border:2.5px dashed var(--ink);border-radius:20px;padding:10px;background:var(--sky);min-height:130px}
+.n4-col:nth-child(2){background:var(--sun)}.n4-col:nth-child(3){background:var(--mint)}.n4-col:nth-child(4){background:var(--rose)}
+.n4-col.lista{border-style:solid;box-shadow:0 0 0 4px rgba(255,255,255,.7);cursor:pointer}
+.n4-col h3{margin:0 0 8px;font:800 clamp(17px,2.4vw,22px) var(--display);text-align:center}
+.n4-cs,.n4-pool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.n4-pool{min-height:70px;padding:8px}
+.n4-card{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 14px;border:2px solid var(--ink);border-radius:16px;background:#fff;font:800 clamp(16px,2.2vw,20px) var(--body);color:var(--ink);box-shadow:0 3px 0 var(--ink);cursor:pointer}
+.n4-card span{font-size:1.5em;line-height:1}.n4-card b{font-weight:800}
+.n4-card.sel{background:var(--sun-d);transform:translateY(-2px)}.n4-card.ok{background:var(--mint-d);box-shadow:none;cursor:default}.n4-card.mal{background:var(--rose);animation:n4-sac .35s}
+@keyframes n4-sac{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.n4-acc{text-align:center;margin-top:12px}.n4-acc .btn{min-width:160px}
+.n4-img{font-size:clamp(64px,12vw,110px);text-align:center;line-height:1.1}
+/* diagrama */
+.n4-dg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.n4-lam{position:relative;border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;background:#DDF1FC}
+.n4-lam svg{display:block;width:100%;height:auto}
+.n4-pt{position:absolute;transform:translate(-50%,-50%);min-width:44px;height:44px;padding:0 8px;border:2.5px solid var(--ink);border-radius:99px;background:#fff;font:800 18px var(--display);color:var(--ink);box-shadow:0 3px 0 var(--ink);cursor:pointer}
+.n4-pt.sel{background:var(--sun-d);animation:n4-lat 1s infinite}.n4-pt.ok{background:var(--mint-d);font-size:15px;box-shadow:none;cursor:default}
+@keyframes n4-lat{50%{transform:translate(-50%,-50%) scale(1.12)}}
+.n4-et{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.n4-e{min-height:48px;padding:8px 16px;border:2px solid var(--ink);border-radius:14px;background:#fff;font:800 20px var(--display);color:var(--ink);box-shadow:0 4px 0 var(--ink);cursor:pointer}
+.n4-e.sel{background:var(--sun-d)}
+@media(max-width:700px){.n4-dg{grid-template-columns:1fr}.n4-grp{grid-template-columns:1fr 1fr}.n4-pt{min-width:40px;height:40px;font-size:15px}}
+/* memoria */
+.n4-mem{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:10px;max-width:680px;margin:0 auto}
+.n4-m{position:relative;aspect-ratio:1/1.05;border:2.5px solid var(--ink);border-radius:18px;background:var(--sky);font:800 clamp(30px,6vw,52px) var(--display);color:var(--ink);box-shadow:0 4px 0 var(--ink);cursor:pointer;padding:0}
+.n4-m .f{display:none;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:4px;font-size:clamp(15px,2.6vw,24px);line-height:1.1;word-break:break-word}
+.n4-m .f:first-line{font-size:inherit}
+.n4-m .b{font-size:clamp(28px,5vw,44px);opacity:.55}
+.n4-m.abierta,.n4-m.par{background:#fff}.n4-m.abierta .f,.n4-m.par .f{display:flex}.n4-m.abierta .b,.n4-m.par .b{display:none}
+.n4-m.par{background:var(--mint-d);box-shadow:none}
+.n4-m .f{font-size:clamp(26px,5vw,44px)}
+/* secuencia */
+.n4-fila{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:14px}
+.n4-slot{position:relative;display:flex;align-items:center;justify-content:center;min-width:128px;min-height:90px;padding:20px 8px 8px;border:2.5px dashed var(--ink);border-radius:18px;background:var(--sun);cursor:pointer;flex:1 1 128px;max-width:190px}
+.n4-slot i{position:absolute;top:-14px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font:800 15px var(--display);font-style:normal}
+.n4-slot.llena{border-style:solid;background:#fff}.n4-slot.luz{background:var(--mint-d);transform:scale(1.05);transition:.2s}
+.n4-slot .n4-card{flex-direction:column;gap:2px;text-align:center;box-shadow:none;border:0;background:transparent;padding:2px}
+.n4-slot .n4-card.sel{background:transparent}
+/* acertijo */
+.n4-ac{display:grid;gap:16px;max-width:620px;margin:0 auto}
+.n4-vis{position:relative;aspect-ratio:1/1;max-width:300px;width:100%;margin:0 auto;border:2.5px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff}
+.n4-big{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(120px,26vw,200px)}
+.n4-cas{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr)}
+.n4-cas i{display:grid;place-items:center;background:var(--lilac-d);border:1.5px solid var(--ink);font:800 16px var(--display);font-style:normal;color:var(--ink);transition:opacity .4s}
+.n4-cas i.open{opacity:0;pointer-events:none}
+.n4-q{text-align:center}.n4-q .preg{margin:4px 0 12px}.n4-q .btn{margin-top:14px}
+.opc4 button.mal{background:var(--rose)}
+/* atrapa */
+.n4-ata{max-width:560px;margin:0 auto;text-align:center}
+.n4-cons{font:800 clamp(20px,3vw,26px) var(--display);margin:4px 0 14px;padding:10px 16px;background:var(--sun);border:2px solid var(--ink);border-radius:16px}
+.n4-hoy{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.n4-h{aspect-ratio:1/.9;border:2.5px solid var(--ink);border-radius:50% 50% 24px 24px;background:#C9A27E;box-shadow:inset 0 10px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 14px var(--body);color:var(--ink);padding:0}
+.n4-h span{font-size:clamp(34px,8vw,56px);line-height:1}.n4-h small{font-size:13px}
+.n4-h.on{background:#fff;animation:n4-sale .25s}.n4-h.bien{background:var(--mint-d)}.n4-h.mal{background:var(--rose)}
+@keyframes n4-sale{from{transform:translateY(16px);opacity:.3}}
+.n4-cnt{margin:12px 0 0;font:800 18px var(--body)}
+@media(prefers-reduced-motion:reduce){.n4-pt.sel,.n4-h.on,.n4-card.mal{animation:none}}
+.n4-acc [hidden],.n4-pool[hidden]{display:none!important}

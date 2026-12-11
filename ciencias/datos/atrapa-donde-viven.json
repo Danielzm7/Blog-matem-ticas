@@ -1,0 +1,81 @@
+{
+ "id": "atrapa-donde-viven",
+ "titulo": "Atrapa: dónde viven",
+ "grado": "Preescolar y 1º",
+ "area": "naturales",
+ "tema": "atrapa-donde-viven",
+ "mecanica": "atrapa",
+ "tiempo": null,
+ "items": [
+  {
+   "consigna": "Toca los animales que viven en el agua",
+   "correctas": [
+    [
+     "🐟",
+     "pez"
+    ],
+    [
+     "🐬",
+     "delfín"
+    ],
+    [
+     "🐙",
+     "pulpo"
+    ],
+    [
+     "🐳",
+     "ballena"
+    ]
+   ],
+   "incorrectas": [
+    [
+     "🐕",
+     "perro"
+    ],
+    [
+     "🦅",
+     "águila"
+    ],
+    [
+     "🐄",
+     "vaca"
+    ]
+   ]
+  },
+  {
+   "consigna": "Toca los animales que vuelan",
+   "correctas": [
+    [
+     "🦅",
+     "águila"
+    ],
+    [
+     "🦋",
+     "mariposa"
+    ],
+    [
+     "🦜",
+     "loro"
+    ],
+    [
+     "🦇",
+     "murciélago"
+    ]
+   ],
+   "incorrectas": [
+    [
+     "🐕",
+     "perro"
+    ],
+    [
+     "🐟",
+     "pez"
+    ],
+    [
+     "🐄",
+     "vaca"
+    ]
+   ]
+  }
+ ]
+}

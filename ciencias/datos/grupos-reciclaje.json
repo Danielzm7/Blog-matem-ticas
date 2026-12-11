@@ -1,0 +1,79 @@
+{
+ "id": "grupos-reciclaje",
+ "titulo": "Reciclaje por colores",
+ "grado": "1º a 5º",
+ "area": "naturales",
+ "tema": "grupos-reciclaje",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "papel",
+   "nombre": "Papel y cartón",
+   "emoji": "📰"
+  },
+  {
+   "id": "vidrio",
+   "nombre": "Vidrio",
+   "emoji": "🍾"
+  },
+  {
+   "id": "plastico",
+   "nombre": "Plástico",
+   "emoji": "🧴"
+  },
+  {
+   "id": "org",
+   "nombre": "Orgánico",
+   "emoji": "🍌"
+  }
+ ],
+ "resumen": "Separar los residuos ayuda a que se puedan volver a usar.",
+ "items": [
+  {
+   "texto": "Periódico",
+   "emoji": "📰",
+   "grupo": "papel"
+  },
+  {
+   "texto": "Caja de cartón",
+   "emoji": "📦",
+   "grupo": "papel"
+  },
+  {
+   "texto": "Hojas usadas",
+   "emoji": "📄",
+   "grupo": "papel"
+  },
+  {
+   "texto": "Frasco",
+   "emoji": "🫙",
+   "grupo": "vidrio"
+  },
+  {
+   "texto": "Botella de vidrio",
+   "emoji": "🍾",
+   "grupo": "vidrio"
+  },
+  {
+   "texto": "Botella de plástico",
+   "emoji": "🧴",
+   "grupo": "plastico"
+  },
+  {
+   "texto": "Bolsa",
+   "emoji": "🛍️",
+   "grupo": "plastico"
+  },
+  {
+   "texto": "Cáscara de banano",
+   "emoji": "🍌",
+   "grupo": "org"
+  },
+  {
+   "texto": "Restos de comida",
+   "emoji": "🥬",
+   "grupo": "org"
+  }
+ ]
+}

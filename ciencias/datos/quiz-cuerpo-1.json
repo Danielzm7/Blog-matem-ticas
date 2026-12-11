@@ -1,0 +1,77 @@
+{
+ "id": "quiz-cuerpo-1",
+ "titulo": "Preguntas: mi cuerpo por dentro",
+ "grado": "1º y 2º",
+ "area": "naturales",
+ "tema": "quiz-cuerpo-1",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿Qué órgano bombea la sangre?",
+   "img": "❤️",
+   "opciones": [
+    "El corazón",
+    "El estómago",
+    "Los pulmones"
+   ],
+   "correcta": 0,
+   "explica": "El corazón late y empuja la sangre por todo el cuerpo."
+  },
+  {
+   "pregunta": "¿Con qué órganos respiramos?",
+   "img": "🫁",
+   "opciones": [
+    "Los pulmones",
+    "El cerebro",
+    "El corazón"
+   ],
+   "correcta": 0,
+   "explica": "Los pulmones reciben el aire que respiramos."
+  },
+  {
+   "pregunta": "¿Qué órgano piensa y da las órdenes al cuerpo?",
+   "img": "🧠",
+   "opciones": [
+    "El cerebro",
+    "Los pulmones",
+    "El estómago"
+   ],
+   "correcta": 0,
+   "explica": "El cerebro controla lo que pensamos, sentimos y hacemos."
+  },
+  {
+   "pregunta": "¿A dónde llega la comida que tragamos?",
+   "img": "🍽️",
+   "opciones": [
+    "Al estómago",
+    "A los pulmones",
+    "Al cerebro"
+   ],
+   "correcta": 0,
+   "explica": "En el estómago la comida empieza a digerirse."
+  },
+  {
+   "pregunta": "¿Qué nos sostiene y da forma al cuerpo?",
+   "img": "🦴",
+   "opciones": [
+    "Los huesos",
+    "La piel",
+    "El pelo"
+   ],
+   "correcta": 0,
+   "explica": "El esqueleto está hecho de huesos."
+  },
+  {
+   "pregunta": "¿Qué cubre y protege todo el cuerpo?",
+   "img": "🧍",
+   "opciones": [
+    "La piel",
+    "Los huesos",
+    "El corazón"
+   ],
+   "correcta": 0,
+   "explica": "La piel nos protege del frío, del calor y de los golpes."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "abrecajas-ecosistema",
+ "titulo": "Abrecajas del ecosistema",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "abrecajas-ecosistema",
+ "mecanica": "abrecajas",
+ "tiempo": null,
+ "items": [
+  {
+   "numero": 1,
+   "contenido": "Nombra tres seres vivos que habiten en un bosque."
+  },
+  {
+   "numero": 2,
+   "contenido": "¿Qué necesita un pez para vivir? Piensa en tres cosas."
+  },
+  {
+   "numero": 3,
+   "contenido": "Explica con tus palabras qué es una cadena alimentaria. Da un ejemplo."
+  },
+  {
+   "numero": 4,
+   "contenido": "¿Qué pasaría si desaparecieran todas las abejas? Cuéntalo."
+  },
+  {
+   "numero": 5,
+   "contenido": "Di dos formas de cuidar el agua en tu casa."
+  },
+  {
+   "numero": 6,
+   "contenido": "Nombra un productor, un consumidor y un descomponedor."
+  },
+  {
+   "numero": 7,
+   "contenido": "¿Qué diferencia hay entre un animal herbívoro y uno carnívoro?"
+  },
+  {
+   "numero": 8,
+   "contenido": "Describe un ecosistema que conozcas: ¿qué plantas y animales tiene?"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "grupos-materiales",
+ "titulo": "Duro o blando",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "grupos-materiales",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "duro",
+   "nombre": "Duro",
+   "emoji": "🪨"
+  },
+  {
+   "id": "blando",
+   "nombre": "Blando",
+   "emoji": "🧸"
+  }
+ ],
+ "resumen": "Cada material sirve para algo según sea duro o blando.",
+ "items": [
+  {
+   "texto": "Piedra",
+   "emoji": "🪨",
+   "grupo": "duro"
+  },
+  {
+   "texto": "Clavo",
+   "emoji": "🔩",
+   "grupo": "duro"
+  },
+  {
+   "texto": "Vidrio",
+   "emoji": "🥛",
+   "grupo": "duro"
+  },
+  {
+   "texto": "Madera",
+   "emoji": "🪵",
+   "grupo": "duro"
+  },
+  {
+   "texto": "Algodón",
+   "emoji": "☁️",
+   "grupo": "blando"
+  },
+  {
+   "texto": "Esponja",
+   "emoji": "🧽",
+   "grupo": "blando"
+  },
+  {
+   "texto": "Almohada",
+   "emoji": "🛏️",
+   "grupo": "blando"
+  },
+  {
+   "texto": "Plastilina",
+   "emoji": "🟣",
+   "grupo": "blando"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "grupos-estados",
+ "titulo": "Sólido, líquido o gas",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "grupos-estados",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "sol",
+   "nombre": "Sólido",
+   "emoji": "🧊"
+  },
+  {
+   "id": "liq",
+   "nombre": "Líquido",
+   "emoji": "💧"
+  },
+  {
+   "id": "gas",
+   "nombre": "Gas",
+   "emoji": "☁️"
+  }
+ ],
+ "resumen": "Un mismo material, como el agua, puede cambiar de estado.",
+ "items": [
+  {
+   "texto": "Piedra",
+   "emoji": "🪨",
+   "grupo": "sol"
+  },
+  {
+   "texto": "Madera",
+   "emoji": "🪵",
+   "grupo": "sol"
+  },
+  {
+   "texto": "Hielo",
+   "emoji": "🧊",
+   "grupo": "sol"
+  },
+  {
+   "texto": "Libro",
+   "emoji": "📘",
+   "grupo": "sol"
+  },
+  {
+   "texto": "Agua",
+   "emoji": "💧",
+   "grupo": "liq"
+  },
+  {
+   "texto": "Leche",
+   "emoji": "🥛",
+   "grupo": "liq"
+  },
+  {
+   "texto": "Jugo",
+   "emoji": "🧃",
+   "grupo": "liq"
+  },
+  {
+   "texto": "Aceite",
+   "emoji": "🫗",
+   "grupo": "liq"
+  },
+  {
+   "texto": "Vapor de agua",
+   "emoji": "♨️",
+   "grupo": "gas"
+  },
+  {
+   "texto": "Aire",
+   "emoji": "🌬️",
+   "grupo": "gas"
+  },
+  {
+   "texto": "Oxígeno",
+   "emoji": "🫧",
+   "grupo": "gas"
+  }
+ ]
+}

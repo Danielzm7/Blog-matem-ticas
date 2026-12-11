@@ -144,6 +144,321 @@ window.CIENCIAS = {
    "mecanica": "rueda",
    "desc": "Responde en voz alta lo que sale en la rueda.",
    "icono": "🎡"
+  },
+  {
+   "id": "quiz-sentidos",
+   "area": "naturales",
+   "titulo": "Preguntas: los cinco sentidos",
+   "grado": "Preescolar a 2º",
+   "mecanica": "quiz",
+   "desc": "Con qué parte del cuerpo sentimos cada cosa.",
+   "icono": "👀"
+  },
+  {
+   "id": "quiz-cuerpo-1",
+   "area": "naturales",
+   "titulo": "Preguntas: mi cuerpo por dentro",
+   "grado": "1º y 2º",
+   "mecanica": "quiz",
+   "desc": "Órganos que trabajan sin parar.",
+   "icono": "❤️"
+  },
+  {
+   "id": "quiz-cuerpo-2",
+   "area": "naturales",
+   "titulo": "Preguntas: huesos y músculos",
+   "grado": "4º y 5º",
+   "mecanica": "quiz",
+   "desc": "Sistema óseo y muscular.",
+   "icono": "🦴"
+  },
+  {
+   "id": "quiz-plantas-1",
+   "area": "naturales",
+   "titulo": "Preguntas: las plantas",
+   "grado": "1º y 2º",
+   "mecanica": "quiz",
+   "desc": "Lo que las plantas necesitan para vivir.",
+   "icono": "🌱"
+  },
+  {
+   "id": "quiz-plantas-2",
+   "area": "naturales",
+   "titulo": "Preguntas: nutrición y reproducción de las plantas",
+   "grado": "4º y 5º",
+   "mecanica": "quiz",
+   "desc": "Fotosíntesis, polinización y frutos.",
+   "icono": "🌻"
+  },
+  {
+   "id": "quiz-materia",
+   "area": "naturales",
+   "titulo": "Preguntas: estados de la materia",
+   "grado": "3º a 5º",
+   "mecanica": "quiz",
+   "desc": "Sólido, líquido y gas.",
+   "icono": "🧊"
+  },
+  {
+   "id": "quiz-sistema-solar",
+   "area": "naturales",
+   "titulo": "Preguntas: el sistema solar",
+   "grado": "3º a 5º",
+   "mecanica": "quiz",
+   "desc": "Planetas, Sol, Luna y galaxias.",
+   "icono": "🪐"
+  },
+  {
+   "id": "quiz-clima",
+   "area": "naturales",
+   "titulo": "Preguntas: el clima y las estaciones",
+   "grado": "Preescolar a 3º",
+   "mecanica": "quiz",
+   "desc": "Lluvia, sol, viento y temperatura.",
+   "icono": "⛅"
+  },
+  {
+   "id": "grupos-comida-1",
+   "area": "naturales",
+   "titulo": "Comida sana y de vez en cuando",
+   "grado": "Preescolar y 1º",
+   "mecanica": "grupos",
+   "desc": "Separa lo que comemos todos los días de lo que es de vez en cuando.",
+   "icono": "🥦"
+  },
+  {
+   "id": "grupos-comida-2",
+   "area": "naturales",
+   "titulo": "Los grupos de alimentos",
+   "grado": "3º a 5º",
+   "mecanica": "grupos",
+   "desc": "Frutas y verduras, proteínas y cereales.",
+   "icono": "🥗"
+  },
+  {
+   "id": "grupos-donde-viven",
+   "area": "naturales",
+   "titulo": "¿Dónde viven los animales?",
+   "grado": "Preescolar y 1º",
+   "mecanica": "grupos",
+   "desc": "Agua, aire o tierra.",
+   "icono": "🌊"
+  },
+  {
+   "id": "grupos-vertebrados",
+   "area": "naturales",
+   "titulo": "Vertebrados e invertebrados",
+   "grado": "2º a 4º",
+   "mecanica": "grupos",
+   "desc": "¿Tiene huesos por dentro o no?",
+   "icono": "🦴"
+  },
+  {
+   "id": "grupos-estados",
+   "area": "naturales",
+   "titulo": "Sólido, líquido o gas",
+   "grado": "2º a 4º",
+   "mecanica": "grupos",
+   "desc": "Clasifica la materia según su estado.",
+   "icono": "🧊"
+  },
+  {
+   "id": "grupos-energia",
+   "area": "naturales",
+   "titulo": "Energías renovables y no renovables",
+   "grado": "4º y 5º",
+   "mecanica": "grupos",
+   "desc": "Las que se renuevan y las que se acaban.",
+   "icono": "☀️"
+  },
+  {
+   "id": "grupos-materiales",
+   "area": "naturales",
+   "titulo": "Duro o blando",
+   "grado": "1º a 3º",
+   "mecanica": "grupos",
+   "desc": "Propiedades de los materiales.",
+   "icono": "🧱"
+  },
+  {
+   "id": "grupos-reciclaje",
+   "area": "naturales",
+   "titulo": "Reciclaje por colores",
+   "grado": "1º a 5º",
+   "mecanica": "grupos",
+   "desc": "Cada residuo va en su caneca.",
+   "icono": "♻️"
+  },
+  {
+   "id": "grupos-vivos",
+   "area": "naturales",
+   "titulo": "Seres vivos y no vivos",
+   "grado": "Preescolar y 1º",
+   "mecanica": "grupos",
+   "desc": "Los que nacen, crecen y mueren, y los que no.",
+   "icono": "🌱"
+  },
+  {
+   "id": "memoria-sentidos",
+   "area": "naturales",
+   "titulo": "Memoria: los sentidos",
+   "grado": "Preescolar y 1º",
+   "mecanica": "memoria",
+   "desc": "Une cada sentido con su órgano.",
+   "icono": "👂"
+  },
+  {
+   "id": "memoria-crias",
+   "area": "naturales",
+   "titulo": "Memoria: la cría y su mamá",
+   "grado": "1º a 3º",
+   "mecanica": "memoria",
+   "desc": "Cada animal y el nombre de su cría.",
+   "icono": "🐣"
+  },
+  {
+   "id": "memoria-energia",
+   "area": "naturales",
+   "titulo": "Memoria: formas de energía",
+   "grado": "4º y 5º",
+   "mecanica": "memoria",
+   "desc": "Cada fuente con su energía.",
+   "icono": "⚡"
+  },
+  {
+   "id": "memoria-clima",
+   "area": "naturales",
+   "titulo": "Memoria: el tiempo atmosférico",
+   "grado": "Preescolar a 2º",
+   "mecanica": "memoria",
+   "desc": "Dibujo y nombre del clima.",
+   "icono": "🌦️"
+  },
+  {
+   "id": "secuencia-planta-1",
+   "area": "naturales",
+   "titulo": "Orden correcto: de semilla a flor",
+   "grado": "1º y 2º",
+   "mecanica": "secuencia",
+   "desc": "Cómo crece una planta.",
+   "icono": "🌱"
+  },
+  {
+   "id": "secuencia-planta-2",
+   "area": "naturales",
+   "titulo": "Orden correcto: ciclo de vida de la planta",
+   "grado": "3º a 5º",
+   "mecanica": "secuencia",
+   "desc": "Semilla, planta, flor y fruto.",
+   "icono": "🍎"
+  },
+  {
+   "id": "secuencia-agua",
+   "area": "naturales",
+   "titulo": "Orden correcto: el ciclo del agua",
+   "grado": "2º a 4º",
+   "mecanica": "secuencia",
+   "desc": "Evaporación, nubes, lluvia y regreso.",
+   "icono": "💧"
+  },
+  {
+   "id": "secuencia-mariposa",
+   "area": "naturales",
+   "titulo": "Orden correcto: la mariposa",
+   "grado": "1º a 3º",
+   "mecanica": "secuencia",
+   "desc": "La metamorfosis paso a paso.",
+   "icono": "🦋"
+  },
+  {
+   "id": "acertijo-animal",
+   "area": "naturales",
+   "titulo": "Animal oculto",
+   "grado": "1º a 3º",
+   "mecanica": "acertijo",
+   "desc": "Adivina el animal con pistas.",
+   "icono": "🐋"
+  },
+  {
+   "id": "acertijo-planeta",
+   "area": "naturales",
+   "titulo": "Planeta oculto",
+   "grado": "3º a 5º",
+   "mecanica": "acertijo",
+   "desc": "Descubre el astro con pistas.",
+   "icono": "🪐"
+  },
+  {
+   "id": "atrapa-donde-viven",
+   "area": "naturales",
+   "titulo": "Atrapa: dónde viven",
+   "grado": "Preescolar y 1º",
+   "mecanica": "atrapa",
+   "desc": "Toca solo los animales de la consigna.",
+   "icono": "🐠"
+  },
+  {
+   "id": "atrapa-vertebrados",
+   "area": "naturales",
+   "titulo": "Atrapa: con huesos o sin huesos",
+   "grado": "2º a 4º",
+   "mecanica": "atrapa",
+   "desc": "Vertebrados e invertebrados.",
+   "icono": "🎯"
+  },
+  {
+   "id": "atrapa-reciclaje",
+   "area": "naturales",
+   "titulo": "Atrapa: reciclaje",
+   "grado": "1º a 5º",
+   "mecanica": "atrapa",
+   "desc": "Papel, orgánico y más.",
+   "icono": "🗑️"
+  },
+  {
+   "id": "diagrama-planta",
+   "area": "naturales",
+   "titulo": "Diagrama: partes de la planta",
+   "grado": "1º a 3º",
+   "mecanica": "diagrama",
+   "desc": "Pon cada nombre en su lugar.",
+   "icono": "🌻"
+  },
+  {
+   "id": "diagrama-sentidos",
+   "area": "naturales",
+   "titulo": "Diagrama: los sentidos",
+   "grado": "Preescolar a 2º",
+   "mecanica": "diagrama",
+   "desc": "Cada órgano de los sentidos.",
+   "icono": "👃"
+  },
+  {
+   "id": "diagrama-agua",
+   "area": "naturales",
+   "titulo": "Diagrama: el ciclo del agua",
+   "grado": "3º a 5º",
+   "mecanica": "diagrama",
+   "desc": "Los lugares por donde pasa el agua.",
+   "icono": "🌧️"
+  },
+  {
+   "id": "anagrama-arbol",
+   "area": "naturales",
+   "titulo": "Anagrama: partes del árbol",
+   "grado": "2º a 4º",
+   "mecanica": "anagrama",
+   "desc": "Ordena las letras del nombre.",
+   "icono": "🌳"
+  },
+  {
+   "id": "abrecajas-ecosistema",
+   "area": "naturales",
+   "titulo": "Abrecajas del ecosistema",
+   "grado": "3º a 5º",
+   "mecanica": "abrecajas",
+   "desc": "Tarjetas para pensar y conversar.",
+   "icono": "📦"
   }
  ],
  "piezas": [

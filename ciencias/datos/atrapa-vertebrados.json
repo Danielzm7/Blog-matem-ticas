@@ -1,0 +1,81 @@
+{
+ "id": "atrapa-vertebrados",
+ "titulo": "Atrapa: con huesos o sin huesos",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "atrapa-vertebrados",
+ "mecanica": "atrapa",
+ "tiempo": null,
+ "items": [
+  {
+   "consigna": "Toca los animales vertebrados",
+   "correctas": [
+    [
+     "🐟",
+     "pez"
+    ],
+    [
+     "🐈",
+     "gato"
+    ],
+    [
+     "🦅",
+     "águila"
+    ],
+    [
+     "🐸",
+     "rana"
+    ]
+   ],
+   "incorrectas": [
+    [
+     "🦋",
+     "mariposa"
+    ],
+    [
+     "🐌",
+     "caracol"
+    ],
+    [
+     "🐙",
+     "pulpo"
+    ]
+   ]
+  },
+  {
+   "consigna": "Toca los animales invertebrados",
+   "correctas": [
+    [
+     "🦋",
+     "mariposa"
+    ],
+    [
+     "🐌",
+     "caracol"
+    ],
+    [
+     "🕷️",
+     "araña"
+    ],
+    [
+     "🐙",
+     "pulpo"
+    ]
+   ],
+   "incorrectas": [
+    [
+     "🐈",
+     "gato"
+    ],
+    [
+     "🐟",
+     "pez"
+    ],
+    [
+     "🐕",
+     "perro"
+    ]
+   ]
+  }
+ ]
+}

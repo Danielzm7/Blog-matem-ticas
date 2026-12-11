@@ -1,0 +1,28 @@
+{
+ "id": "secuencia-mariposa",
+ "titulo": "Orden correcto: la mariposa",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "secuencia-mariposa",
+ "mecanica": "secuencia",
+ "tiempo": null,
+ "resumen": "A este cambio de forma se le llama metamorfosis.",
+ "items": [
+  {
+   "texto": "Huevo",
+   "emoji": "🥚"
+  },
+  {
+   "texto": "Oruga",
+   "emoji": "🐛"
+  },
+  {
+   "texto": "Crisálida",
+   "emoji": "🌰"
+  },
+  {
+   "texto": "Mariposa",
+   "emoji": "🦋"
+  }
+ ]
+}

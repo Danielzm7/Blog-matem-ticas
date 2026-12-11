@@ -1,0 +1,35 @@
+{
+ "id": "memoria-clima",
+ "titulo": "Memoria: el tiempo atmosférico",
+ "grado": "Preescolar a 2º",
+ "area": "naturales",
+ "tema": "memoria-clima",
+ "mecanica": "memoria",
+ "tiempo": null,
+ "items": [
+  {
+   "a": "🌧️",
+   "b": "lluvia"
+  },
+  {
+   "a": "☀️",
+   "b": "sol"
+  },
+  {
+   "a": "❄️",
+   "b": "nieve"
+  },
+  {
+   "a": "🌬️",
+   "b": "viento"
+  },
+  {
+   "a": "⛈️",
+   "b": "tormenta"
+  },
+  {
+   "a": "🌈",
+   "b": "arco iris"
+  }
+ ]
+}

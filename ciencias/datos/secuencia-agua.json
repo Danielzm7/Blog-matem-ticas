@@ -1,0 +1,28 @@
+{
+ "id": "secuencia-agua",
+ "titulo": "Orden correcto: el ciclo del agua",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "secuencia-agua",
+ "mecanica": "secuencia",
+ "tiempo": null,
+ "resumen": "El agua nunca se acaba: da vueltas todo el tiempo.",
+ "items": [
+  {
+   "texto": "El sol calienta el agua",
+   "emoji": "☀️"
+  },
+  {
+   "texto": "El vapor sube y forma nubes",
+   "emoji": "☁️"
+  },
+  {
+   "texto": "Cae la lluvia",
+   "emoji": "🌧️"
+  },
+  {
+   "texto": "El agua vuelve al río y al mar",
+   "emoji": "🏞️"
+  }
+ ]
+}

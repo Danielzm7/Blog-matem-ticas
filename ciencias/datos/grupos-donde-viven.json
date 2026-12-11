@@ -1,0 +1,80 @@
+{
+ "id": "grupos-donde-viven",
+ "titulo": "¿Dónde viven los animales?",
+ "grado": "Preescolar y 1º",
+ "area": "naturales",
+ "tema": "grupos-donde-viven",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "agua",
+   "nombre": "Agua",
+   "emoji": "🌊"
+  },
+  {
+   "id": "aire",
+   "nombre": "Aire",
+   "emoji": "☁️"
+  },
+  {
+   "id": "tierra",
+   "nombre": "Tierra",
+   "emoji": "🌳"
+  }
+ ],
+ "facil": true,
+ "resumen": "Cada animal vive donde encuentra lo que necesita.",
+ "items": [
+  {
+   "texto": "Pez",
+   "emoji": "🐟",
+   "grupo": "agua"
+  },
+  {
+   "texto": "Delfín",
+   "emoji": "🐬",
+   "grupo": "agua"
+  },
+  {
+   "texto": "Pulpo",
+   "emoji": "🐙",
+   "grupo": "agua"
+  },
+  {
+   "texto": "Águila",
+   "emoji": "🦅",
+   "grupo": "aire"
+  },
+  {
+   "texto": "Mariposa",
+   "emoji": "🦋",
+   "grupo": "aire"
+  },
+  {
+   "texto": "Loro",
+   "emoji": "🦜",
+   "grupo": "aire"
+  },
+  {
+   "texto": "Vaca",
+   "emoji": "🐄",
+   "grupo": "tierra"
+  },
+  {
+   "texto": "Perro",
+   "emoji": "🐕",
+   "grupo": "tierra"
+  },
+  {
+   "texto": "León",
+   "emoji": "🦁",
+   "grupo": "tierra"
+  },
+  {
+   "texto": "Conejo",
+   "emoji": "🐇",
+   "grupo": "tierra"
+  }
+ ]
+}

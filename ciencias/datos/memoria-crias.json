@@ -1,0 +1,35 @@
+{
+ "id": "memoria-crias",
+ "titulo": "Memoria: la cría y su mamá",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "memoria-crias",
+ "mecanica": "memoria",
+ "tiempo": null,
+ "items": [
+  {
+   "a": "🐄",
+   "b": "ternero"
+  },
+  {
+   "a": "🐑",
+   "b": "cordero"
+  },
+  {
+   "a": "🐓",
+   "b": "pollito"
+  },
+  {
+   "a": "🐕",
+   "b": "cachorro"
+  },
+  {
+   "a": "🐈",
+   "b": "gatito"
+  },
+  {
+   "a": "🐴",
+   "b": "potro"
+  }
+ ]
+}

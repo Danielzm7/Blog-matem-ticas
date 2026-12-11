@@ -1,0 +1,77 @@
+{
+ "id": "quiz-sentidos",
+ "titulo": "Preguntas: los cinco sentidos",
+ "grado": "Preescolar a 2º",
+ "area": "naturales",
+ "tema": "quiz-sentidos",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿Con qué parte del cuerpo vemos?",
+   "img": "👀",
+   "opciones": [
+    "Los ojos",
+    "Las orejas",
+    "La nariz"
+   ],
+   "correcta": 0,
+   "explica": "Con los ojos vemos colores, formas y luces."
+  },
+  {
+   "pregunta": "¿Con qué oímos los sonidos?",
+   "img": "👂",
+   "opciones": [
+    "Las orejas",
+    "Los ojos",
+    "Las manos"
+   ],
+   "correcta": 0,
+   "explica": "Las orejas atrapan los sonidos y los llevan al cerebro."
+  },
+  {
+   "pregunta": "¿Con qué sentimos el olor de una flor?",
+   "img": "🌸",
+   "opciones": [
+    "La nariz",
+    "La boca",
+    "Los ojos"
+   ],
+   "correcta": 0,
+   "explica": "La nariz tiene sensores para los olores."
+  },
+  {
+   "pregunta": "¿Qué sentido usamos para saber si algo está frío o caliente?",
+   "img": "✋",
+   "opciones": [
+    "El tacto",
+    "El oído",
+    "La vista"
+   ],
+   "correcta": 0,
+   "explica": "El tacto está en toda la piel."
+  },
+  {
+   "pregunta": "¿Con qué saboreamos la comida?",
+   "img": "👅",
+   "opciones": [
+    "La lengua",
+    "Las orejas",
+    "Las manos"
+   ],
+   "correcta": 0,
+   "explica": "La lengua distingue lo dulce, lo salado, lo ácido y lo amargo."
+  },
+  {
+   "pregunta": "¿Qué sentido te avisa que suena el timbre?",
+   "img": "🔔",
+   "opciones": [
+    "El oído",
+    "El gusto",
+    "El olfato"
+   ],
+   "correcta": 0,
+   "explica": "El oído nos permite escuchar."
+  }
+ ]
+}

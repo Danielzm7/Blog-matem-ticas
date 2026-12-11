@@ -1,0 +1,187 @@
+{
+ "id": "acertijo-animal",
+ "titulo": "Animal oculto",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "acertijo-animal",
+ "mecanica": "acertijo",
+ "tiempo": null,
+ "items": [
+  {
+   "img": "🐋",
+   "opciones": [
+    "Ballena",
+    "Tiburón",
+    "Delfín"
+   ],
+   "correcta": 0,
+   "dato": "La ballena es un mamífero: respira aire y amamanta a sus crías.",
+   "preguntas": [
+    {
+     "p": "¿Vive en el agua?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Respira aire con pulmones?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Es enorme?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene huesos por dentro?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "img": "🦋",
+   "opciones": [
+    "Mariposa",
+    "Abeja",
+    "Libélula"
+   ],
+   "correcta": 0,
+   "dato": "La mariposa fue antes una oruga.",
+   "preguntas": [
+    {
+     "p": "¿Tiene alas de colores?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene huesos por dentro?",
+     "opciones": [
+      "No",
+      "Sí"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿De pequeña fue una oruga?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Es un insecto?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "img": "🐘",
+   "opciones": [
+    "Elefante",
+    "Rinoceronte",
+    "Hipopótamo"
+   ],
+   "correcta": 0,
+   "dato": "Su trompa le sirve para oler, beber y agarrar.",
+   "preguntas": [
+    {
+     "p": "¿Vive en la tierra?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene trompa?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Es el animal terrestre más grande?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene colmillos de marfil?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "img": "🐢",
+   "opciones": [
+    "Tortuga",
+    "Cangrejo",
+    "Caracol"
+   ],
+   "correcta": 0,
+   "dato": "Su caparazón es parte de su esqueleto.",
+   "preguntas": [
+    {
+     "p": "¿Tiene caparazón?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Pone huevos?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene huesos?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Camina muy despacio?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    }
+   ]
+  }
+ ]
+}

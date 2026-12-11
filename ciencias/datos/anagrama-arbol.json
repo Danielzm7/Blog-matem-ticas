@@ -1,0 +1,35 @@
+{
+ "id": "anagrama-arbol",
+ "titulo": "Anagrama: partes del árbol",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "anagrama-arbol",
+ "mecanica": "anagrama",
+ "tiempo": null,
+ "items": [
+  {
+   "imagen": "🌳",
+   "palabra": "copa"
+  },
+  {
+   "imagen": "🪵",
+   "palabra": "tronco"
+  },
+  {
+   "imagen": "🍃",
+   "palabra": "hoja"
+  },
+  {
+   "imagen": "🌿",
+   "palabra": "rama"
+  },
+  {
+   "imagen": "🌰",
+   "palabra": "semilla"
+  },
+  {
+   "imagen": "🍎",
+   "palabra": "fruto"
+  }
+ ]
+}

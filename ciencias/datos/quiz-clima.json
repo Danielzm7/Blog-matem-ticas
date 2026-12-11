@@ -1,0 +1,77 @@
+{
+ "id": "quiz-clima",
+ "titulo": "Preguntas: el clima y las estaciones",
+ "grado": "Preescolar a 3º",
+ "area": "naturales",
+ "tema": "quiz-clima",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿Qué cae cuando hay muchas nubes grises?",
+   "img": "🌧️",
+   "opciones": [
+    "Lluvia",
+    "Sol",
+    "Estrellas"
+   ],
+   "correcta": 0,
+   "explica": "Las gotas de las nubes caen como lluvia."
+  },
+  {
+   "pregunta": "¿Qué usamos para protegernos de la lluvia?",
+   "img": "☔",
+   "opciones": [
+    "Un paraguas",
+    "Un abanico",
+    "Un sombrero de playa"
+   ],
+   "correcta": 0,
+   "explica": "El paraguas nos mantiene secos."
+  },
+  {
+   "pregunta": "¿Cuál es la estación más fría en países con cuatro estaciones?",
+   "img": "❄️",
+   "opciones": [
+    "Invierno",
+    "Verano",
+    "Primavera"
+   ],
+   "correcta": 0,
+   "explica": "En invierno hace frío y a veces nieva."
+  },
+  {
+   "pregunta": "¿Qué aparece cuando hay sol y lluvia a la vez?",
+   "img": "🌈",
+   "opciones": [
+    "Un arco iris",
+    "La Luna",
+    "Nieve"
+   ],
+   "correcta": 0,
+   "explica": "La luz del sol se separa en colores en las gotas."
+  },
+  {
+   "pregunta": "¿Qué instrumento mide la temperatura?",
+   "img": "🌡️",
+   "opciones": [
+    "El termómetro",
+    "La regla",
+    "La balanza"
+   ],
+   "correcta": 0,
+   "explica": "El termómetro nos dice qué tan frío o caliente está."
+  },
+  {
+   "pregunta": "¿Qué es el viento?",
+   "img": "🌬️",
+   "opciones": [
+    "Aire en movimiento",
+    "Agua que sube",
+    "Nubes quietas"
+   ],
+   "correcta": 0,
+   "explica": "El viento mueve las hojas y las nubes."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "grupos-vertebrados",
+ "titulo": "Vertebrados e invertebrados",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "grupos-vertebrados",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "vert",
+   "nombre": "Vertebrados",
+   "emoji": "🦴"
+  },
+  {
+   "id": "inv",
+   "nombre": "Invertebrados",
+   "emoji": "🐛"
+  }
+ ],
+ "resumen": "Los vertebrados tienen columna vertebral; los invertebrados no.",
+ "items": [
+  {
+   "texto": "Perro",
+   "emoji": "🐕",
+   "grupo": "vert"
+  },
+  {
+   "texto": "Pez",
+   "emoji": "🐟",
+   "grupo": "vert"
+  },
+  {
+   "texto": "Águila",
+   "emoji": "🦅",
+   "grupo": "vert"
+  },
+  {
+   "texto": "Rana",
+   "emoji": "🐸",
+   "grupo": "vert"
+  },
+  {
+   "texto": "Serpiente",
+   "emoji": "🐍",
+   "grupo": "vert"
+  },
+  {
+   "texto": "Mariposa",
+   "emoji": "🦋",
+   "grupo": "inv"
+  },
+  {
+   "texto": "Caracol",
+   "emoji": "🐌",
+   "grupo": "inv"
+  },
+  {
+   "texto": "Araña",
+   "emoji": "🕷️",
+   "grupo": "inv"
+  },
+  {
+   "texto": "Pulpo",
+   "emoji": "🐙",
+   "grupo": "inv"
+  },
+  {
+   "texto": "Abeja",
+   "emoji": "🐝",
+   "grupo": "inv"
+  }
+ ]
+}

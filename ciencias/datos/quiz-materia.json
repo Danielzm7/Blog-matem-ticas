@@ -1,0 +1,88 @@
+{
+ "id": "quiz-materia",
+ "titulo": "Preguntas: estados de la materia",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "quiz-materia",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿En qué estado está el agua cuando es hielo?",
+   "img": "🧊",
+   "opciones": [
+    "Sólido",
+    "Líquido",
+    "Gaseoso"
+   ],
+   "correcta": 0,
+   "explica": "El hielo es agua en estado sólido."
+  },
+  {
+   "pregunta": "¿Qué le pasa al hielo cuando se calienta?",
+   "img": "🫠",
+   "opciones": [
+    "Se derrite y pasa a líquido",
+    "Se vuelve más duro",
+    "Se convierte en piedra"
+   ],
+   "correcta": 0,
+   "explica": "Ese cambio se llama fusión."
+  },
+  {
+   "pregunta": "¿Cómo se llama el paso de líquido a gas?",
+   "img": "♨️",
+   "opciones": [
+    "Evaporación",
+    "Congelación",
+    "Fusión"
+   ],
+   "correcta": 0,
+   "explica": "Al calentarse, el agua líquida se evapora."
+  },
+  {
+   "pregunta": "¿Qué estado tiene forma propia y no se derrama?",
+   "img": "🪨",
+   "opciones": [
+    "Sólido",
+    "Líquido",
+    "Gas"
+   ],
+   "correcta": 0,
+   "explica": "Los sólidos conservan su forma."
+  },
+  {
+   "pregunta": "¿Qué es la materia?",
+   "img": "🌍",
+   "opciones": [
+    "Todo lo que ocupa espacio y tiene masa",
+    "Solo lo que vemos",
+    "Solo los sólidos"
+   ],
+   "correcta": 0,
+   "explica": "El aire también es materia, aunque no lo veamos."
+  },
+  {
+   "pregunta": "¿Qué pasa cuando se enfría el vapor de agua?",
+   "img": "☁️",
+   "opciones": [
+    "Se condensa y forma gotitas",
+    "Se evapora más",
+    "Desaparece"
+   ],
+   "correcta": 0,
+   "explica": "Por eso se empañan los vidrios."
+  },
+  {
+   "pregunta": "¿Cuál de estos es un líquido?",
+   "img": "🧃",
+   "opciones": [
+    "El jugo",
+    "El aire",
+    "La madera"
+   ],
+   "correcta": 0,
+   "explica": "Los líquidos fluyen y toman la forma del recipiente."
+  }
+ ]
+}

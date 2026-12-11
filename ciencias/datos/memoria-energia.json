@@ -1,0 +1,35 @@
+{
+ "id": "memoria-energia",
+ "titulo": "Memoria: formas de energía",
+ "grado": "4º y 5º",
+ "area": "naturales",
+ "tema": "memoria-energia",
+ "mecanica": "memoria",
+ "tiempo": null,
+ "items": [
+  {
+   "a": "☀️",
+   "b": "Solar"
+  },
+  {
+   "a": "💨",
+   "b": "Eólica"
+  },
+  {
+   "a": "🌊",
+   "b": "Mareomotriz"
+  },
+  {
+   "a": "💧",
+   "b": "Hidráulica"
+  },
+  {
+   "a": "🔥",
+   "b": "Térmica"
+  },
+  {
+   "a": "🔋",
+   "b": "Química"
+  }
+ ]
+}

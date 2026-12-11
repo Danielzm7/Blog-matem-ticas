@@ -1,0 +1,89 @@
+{
+ "id": "grupos-comida-2",
+ "titulo": "Los grupos de alimentos",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "grupos-comida-2",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "fv",
+   "nombre": "Frutas y verduras",
+   "emoji": "🥦"
+  },
+  {
+   "id": "lp",
+   "nombre": "Proteínas y lácteos",
+   "emoji": "🥚"
+  },
+  {
+   "id": "ce",
+   "nombre": "Cereales y tubérculos",
+   "emoji": "🌽"
+  }
+ ],
+ "resumen": "Una comida variada incluye de los tres grupos.",
+ "items": [
+  {
+   "texto": "Espinaca",
+   "emoji": "🥬",
+   "grupo": "fv"
+  },
+  {
+   "texto": "Mango",
+   "emoji": "🥭",
+   "grupo": "fv"
+  },
+  {
+   "texto": "Tomate",
+   "emoji": "🍅",
+   "grupo": "fv"
+  },
+  {
+   "texto": "Leche",
+   "emoji": "🥛",
+   "grupo": "lp"
+  },
+  {
+   "texto": "Queso",
+   "emoji": "🧀",
+   "grupo": "lp"
+  },
+  {
+   "texto": "Huevo",
+   "emoji": "🥚",
+   "grupo": "lp"
+  },
+  {
+   "texto": "Pollo",
+   "emoji": "🍗",
+   "grupo": "lp"
+  },
+  {
+   "texto": "Arroz",
+   "emoji": "🍚",
+   "grupo": "ce"
+  },
+  {
+   "texto": "Pan",
+   "emoji": "🍞",
+   "grupo": "ce"
+  },
+  {
+   "texto": "Papa",
+   "emoji": "🥔",
+   "grupo": "ce"
+  },
+  {
+   "texto": "Maíz",
+   "emoji": "🌽",
+   "grupo": "ce"
+  },
+  {
+   "texto": "Lentejas",
+   "emoji": "🫘",
+   "grupo": "lp"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "quiz-plantas-1",
+ "titulo": "Preguntas: las plantas",
+ "grado": "1º y 2º",
+ "area": "naturales",
+ "tema": "quiz-plantas-1",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿Qué necesita una planta para crecer?",
+   "img": "🌱",
+   "opciones": [
+    "Agua, luz y aire",
+    "Solo azúcar",
+    "Solo sombra"
+   ],
+   "correcta": 0,
+   "explica": "Las plantas fabrican su alimento con luz, agua y aire."
+  },
+  {
+   "pregunta": "¿Qué parte de la planta toma el agua del suelo?",
+   "img": "🌿",
+   "opciones": [
+    "La raíz",
+    "La flor",
+    "La hoja"
+   ],
+   "correcta": 0,
+   "explica": "Las raíces chupan el agua y la llevan hacia arriba."
+  },
+  {
+   "pregunta": "¿Qué parte sostiene a la planta?",
+   "img": "🌾",
+   "opciones": [
+    "El tallo",
+    "El fruto",
+    "La semilla"
+   ],
+   "correcta": 0,
+   "explica": "El tallo sostiene las hojas y las flores."
+  },
+  {
+   "pregunta": "¿De dónde sale una planta nueva?",
+   "img": "🌰",
+   "opciones": [
+    "De una semilla",
+    "De una piedra",
+    "De una nube"
+   ],
+   "correcta": 0,
+   "explica": "Cuando una semilla encuentra agua y tierra, germina."
+  },
+  {
+   "pregunta": "¿Qué parte tiene colores y huele rico?",
+   "img": "🌸",
+   "opciones": [
+    "La flor",
+    "La raíz",
+    "El tallo"
+   ],
+   "correcta": 0,
+   "explica": "Las flores atraen a las abejas y mariposas."
+  },
+  {
+   "pregunta": "¿Qué pasa si una planta no recibe agua?",
+   "img": "🥀",
+   "opciones": [
+    "Se marchita",
+    "Crece más",
+    "Se vuelve animal"
+   ],
+   "correcta": 0,
+   "explica": "Sin agua las hojas se secan y la planta se marchita."
+  }
+ ]
+}

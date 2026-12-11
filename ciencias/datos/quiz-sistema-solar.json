@@ -1,0 +1,99 @@
+{
+ "id": "quiz-sistema-solar",
+ "titulo": "Preguntas: el sistema solar",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "quiz-sistema-solar",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿Cómo se llama la estrella de nuestro sistema solar?",
+   "img": "☀️",
+   "opciones": [
+    "El Sol",
+    "La Luna",
+    "Marte"
+   ],
+   "correcta": 0,
+   "explica": "El Sol nos da luz y calor."
+  },
+  {
+   "pregunta": "¿Cuántos planetas tiene el sistema solar?",
+   "img": "🪐",
+   "opciones": [
+    "8",
+    "9",
+    "5"
+   ],
+   "correcta": 0,
+   "explica": "Son ocho: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno."
+  },
+  {
+   "pregunta": "¿Cuál es el planeta más grande?",
+   "img": "🟠",
+   "opciones": [
+    "Júpiter",
+    "La Tierra",
+    "Marte"
+   ],
+   "correcta": 0,
+   "explica": "Júpiter es un gigante de gas."
+  },
+  {
+   "pregunta": "¿Qué planeta tiene anillos muy visibles?",
+   "img": "🪐",
+   "opciones": [
+    "Saturno",
+    "Venus",
+    "Mercurio"
+   ],
+   "correcta": 0,
+   "explica": "Sus anillos son de hielo y roca."
+  },
+  {
+   "pregunta": "¿Cómo se llama el satélite natural de la Tierra?",
+   "img": "🌙",
+   "opciones": [
+    "La Luna",
+    "El Sol",
+    "Venus"
+   ],
+   "correcta": 0,
+   "explica": "La Luna gira alrededor de nuestro planeta."
+  },
+  {
+   "pregunta": "¿Qué planeta es conocido como el planeta rojo?",
+   "img": "🔴",
+   "opciones": [
+    "Marte",
+    "Neptuno",
+    "Venus"
+   ],
+   "correcta": 0,
+   "explica": "Su suelo tiene mucho óxido de hierro."
+  },
+  {
+   "pregunta": "¿Qué es la Vía Láctea?",
+   "img": "🌌",
+   "opciones": [
+    "Nuestra galaxia",
+    "Un planeta",
+    "Un cometa"
+   ],
+   "correcta": 0,
+   "explica": "Es el conjunto de estrellas donde está el Sol."
+  },
+  {
+   "pregunta": "¿Cuánto tarda la Tierra en dar una vuelta al Sol?",
+   "img": "🌍",
+   "opciones": [
+    "Un año",
+    "Un día",
+    "Un mes"
+   ],
+   "correcta": 0,
+   "explica": "Esa vuelta se llama traslación."
+  }
+ ]
+}

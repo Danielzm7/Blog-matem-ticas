@@ -1,0 +1,88 @@
+{
+ "id": "quiz-cuerpo-2",
+ "titulo": "Preguntas: huesos y músculos",
+ "grado": "4º y 5º",
+ "area": "naturales",
+ "tema": "quiz-cuerpo-2",
+ "mecanica": "quiz",
+ "tiempo": null,
+ "items": [
+  {
+   "pregunta": "¿Cuántos huesos tiene aproximadamente una persona adulta?",
+   "img": "🦴",
+   "opciones": [
+    "206",
+    "20",
+    "1000"
+   ],
+   "correcta": 0,
+   "explica": "Un adulto tiene 206 huesos; los bebés nacen con más."
+  },
+  {
+   "pregunta": "¿Qué une los músculos con los huesos?",
+   "img": "💪",
+   "opciones": [
+    "Los tendones",
+    "Las venas",
+    "Los pulmones"
+   ],
+   "correcta": 0,
+   "explica": "Los tendones son cordones fuertes que sujetan el músculo al hueso."
+  },
+  {
+   "pregunta": "¿Qué hueso protege el cerebro?",
+   "img": "💀",
+   "opciones": [
+    "El cráneo",
+    "El fémur",
+    "La costilla"
+   ],
+   "correcta": 0,
+   "explica": "El cráneo es como un casco natural."
+  },
+  {
+   "pregunta": "¿Cuál es el hueso más largo del cuerpo?",
+   "img": "🦵",
+   "opciones": [
+    "El fémur",
+    "El húmero",
+    "La tibia"
+   ],
+   "correcta": 0,
+   "explica": "El fémur está en el muslo."
+  },
+  {
+   "pregunta": "¿Qué hacen los músculos al contraerse?",
+   "img": "💪",
+   "opciones": [
+    "Se acortan y mueven los huesos",
+    "Fabrican sangre",
+    "Guardan aire"
+   ],
+   "correcta": 0,
+   "explica": "Al contraerse tiran de los huesos y producen movimiento."
+  },
+  {
+   "pregunta": "¿Cómo se llama el lugar donde se unen dos huesos?",
+   "img": "🦿",
+   "opciones": [
+    "Articulación",
+    "Tendón",
+    "Piel"
+   ],
+   "correcta": 0,
+   "explica": "Las articulaciones, como la rodilla, permiten doblar el cuerpo."
+  },
+  {
+   "pregunta": "¿Qué órganos protegen las costillas?",
+   "img": "🫁",
+   "opciones": [
+    "El corazón y los pulmones",
+    "Solo el estómago",
+    "Los músculos"
+   ],
+   "correcta": 0,
+   "explica": "Las costillas forman una jaula que cuida el corazón y los pulmones."
+  }
+ ]
+}

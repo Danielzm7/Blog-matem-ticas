@@ -1,0 +1,64 @@
+{
+ "id": "grupos-energia",
+ "titulo": "Energías renovables y no renovables",
+ "grado": "4º y 5º",
+ "area": "naturales",
+ "tema": "grupos-energia",
+ "mecanica": "grupos",
+ "tiempo": null,
+ "grupos": [
+  {
+   "id": "ren",
+   "nombre": "Renovables",
+   "emoji": "♻️"
+  },
+  {
+   "id": "no",
+   "nombre": "No renovables",
+   "emoji": "🛢️"
+  }
+ ],
+ "resumen": "Las renovables no se agotan y cuidan más el planeta.",
+ "items": [
+  {
+   "texto": "Sol",
+   "emoji": "☀️",
+   "grupo": "ren"
+  },
+  {
+   "texto": "Viento",
+   "emoji": "💨",
+   "grupo": "ren"
+  },
+  {
+   "texto": "Agua de un río",
+   "emoji": "🏞️",
+   "grupo": "ren"
+  },
+  {
+   "texto": "Olas del mar",
+   "emoji": "🌊",
+   "grupo": "ren"
+  },
+  {
+   "texto": "Petróleo",
+   "emoji": "🛢️",
+   "grupo": "no"
+  },
+  {
+   "texto": "Carbón",
+   "emoji": "⛏️",
+   "grupo": "no"
+  },
+  {
+   "texto": "Gas natural",
+   "emoji": "🔥",
+   "grupo": "no"
+  },
+  {
+   "texto": "Gasolina",
+   "emoji": "⛽",
+   "grupo": "no"
+  }
+ ]
+}

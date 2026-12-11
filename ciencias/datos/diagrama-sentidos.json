@@ -1,0 +1,54 @@
+{
+ "id": "diagrama-sentidos",
+ "titulo": "Diagrama: los sentidos",
+ "grado": "Preescolar a 2º",
+ "area": "naturales",
+ "tema": "diagrama-sentidos",
+ "mecanica": "diagrama",
+ "tiempo": null,
+ "svg": "<ellipse cx=\"106\" cy=\"150\" rx=\"14\" ry=\"26\" fill=\"#F4B98A\" stroke=\"#202D4A\" stroke-width=\"3\"/><ellipse cx=\"294\" cy=\"150\" rx=\"14\" ry=\"26\" fill=\"#F4B98A\" stroke=\"#202D4A\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"150\" r=\"95\" fill=\"#F9C9A0\" stroke=\"#202D4A\" stroke-width=\"3\"/><ellipse cx=\"165\" cy=\"130\" rx=\"17\" ry=\"12\" fill=\"#fff\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"165\" cy=\"130\" r=\"6\" fill=\"#202D4A\"/><ellipse cx=\"235\" cy=\"130\" rx=\"17\" ry=\"12\" fill=\"#fff\" stroke=\"#202D4A\" stroke-width=\"2.5\"/><circle cx=\"235\" cy=\"130\" r=\"6\" fill=\"#202D4A\"/><path d=\"M148 108q17-10 34 0M218 108q17-10 34 0\" stroke=\"#202D4A\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M200 140v28q-9 6-18 0\" stroke=\"#C9825A\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M168 198q32 26 64 0z\" fill=\"#E85A52\" stroke=\"#202D4A\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"305\" y=\"218\" width=\"52\" height=\"40\" rx=\"12\" fill=\"#F9C9A0\" stroke=\"#202D4A\" stroke-width=\"3\"/><rect x=\"307\" y=\"196\" width=\"11\" height=\"32\" rx=\"5\" fill=\"#F9C9A0\" stroke=\"#202D4A\" stroke-width=\"3\"/><rect x=\"321\" y=\"196\" width=\"11\" height=\"32\" rx=\"5\" fill=\"#F9C9A0\" stroke=\"#202D4A\" stroke-width=\"3\"/><rect x=\"335\" y=\"196\" width=\"11\" height=\"32\" rx=\"5\" fill=\"#F9C9A0\" stroke=\"#202D4A\" stroke-width=\"3\"/><rect x=\"349\" y=\"196\" width=\"11\" height=\"32\" rx=\"5\" fill=\"#F9C9A0\" stroke=\"#202D4A\" stroke-width=\"3\"/>",
+ "alt": "Una cara y una mano",
+ "sabias": "la piel es el órgano más grande de tu cuerpo.",
+ "items": [
+  {
+   "id": "ojo",
+   "x": 0.59,
+   "y": 0.46,
+   "etiqueta": "Ojos",
+   "pista": "sirve para ver.",
+   "dato": "Con los ojos vemos."
+  },
+  {
+   "id": "oido",
+   "x": 0.27,
+   "y": 0.54,
+   "etiqueta": "Oído",
+   "pista": "sirve para escuchar.",
+   "dato": "Con los oídos escuchamos."
+  },
+  {
+   "id": "nariz",
+   "x": 0.5,
+   "y": 0.6,
+   "etiqueta": "Nariz",
+   "pista": "está en medio de la cara.",
+   "dato": "Con la nariz olemos."
+  },
+  {
+   "id": "boca",
+   "x": 0.5,
+   "y": 0.74,
+   "etiqueta": "Boca",
+   "pista": "sirve para saborear.",
+   "dato": "Con la lengua, dentro de la boca, saboreamos."
+  },
+  {
+   "id": "piel",
+   "x": 0.83,
+   "y": 0.83,
+   "etiqueta": "Piel",
+   "pista": "cubre todo el cuerpo.",
+   "dato": "La piel nos deja sentir frío, calor y caricias."
+  }
+ ]
+}

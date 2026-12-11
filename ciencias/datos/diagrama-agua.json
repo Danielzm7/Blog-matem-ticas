@@ -1,0 +1,62 @@
+{
+ "id": "diagrama-agua",
+ "titulo": "Diagrama: el ciclo del agua",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "diagrama-agua",
+ "mecanica": "diagrama",
+ "tiempo": null,
+ "svg": "<circle cx=\"335\" cy=\"45\" r=\"24\" fill=\"#FFD66B\" stroke=\"#202D4A\" stroke-width=\"3\"/><path d=\"M140 84a22 22 0 0 1 20-30a30 30 0 0 1 56 8a20 20 0 0 1 4 22z\" fill=\"#fff\" stroke=\"#202D4A\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M160 98l-6 18M184 98l-6 18M208 98l-6 18M172 124l-6 18M196 124l-6 18\" stroke=\"#59B9E9\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M30 215L130 105L225 215z\" fill=\"#9CA9C4\" stroke=\"#202D4A\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M130 105l-22 24 16-6 10 11 14-12z\" fill=\"#fff\" stroke=\"#202D4A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M160 186q24 22 64 24\" stroke=\"#59B9E9\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M300 198q-14-22 0-40t0-38\" stroke=\"#7DB8E0\" stroke-width=\"5\" stroke-dasharray=\"2 9\" stroke-linecap=\"round\" fill=\"none\"/><rect y=\"210\" width=\"400\" height=\"70\" fill=\"#59B9E9\"/><path d=\"M0 226q25-12 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\" opacity=\".7\"/>",
+ "alt": "Sol, nube, lluvia, montaña, río y mar",
+ "sabias": "el agua que bebes puede haber sido lluvia hace millones de años.",
+ "items": [
+  {
+   "id": "sol",
+   "x": 0.84,
+   "y": 0.16,
+   "etiqueta": "Sol",
+   "pista": "da calor.",
+   "dato": "El Sol calienta el agua y la hace subir."
+  },
+  {
+   "id": "nube",
+   "x": 0.45,
+   "y": 0.2,
+   "etiqueta": "Nube",
+   "pista": "está en el cielo y es blanca.",
+   "dato": "En las nubes el vapor se junta en gotitas."
+  },
+  {
+   "id": "lluvia",
+   "x": 0.45,
+   "y": 0.43,
+   "etiqueta": "Lluvia",
+   "pista": "cae del cielo.",
+   "dato": "La lluvia devuelve el agua a la Tierra."
+  },
+  {
+   "id": "montana",
+   "x": 0.33,
+   "y": 0.62,
+   "etiqueta": "Montaña",
+   "pista": "es lo más alto.",
+   "dato": "En la montaña el agua baja formando ríos."
+  },
+  {
+   "id": "vapor",
+   "x": 0.75,
+   "y": 0.5,
+   "etiqueta": "Vapor",
+   "pista": "sube desde el mar.",
+   "dato": "El agua caliente se evapora y sube."
+  },
+  {
+   "id": "mar",
+   "x": 0.83,
+   "y": 0.89,
+   "etiqueta": "Mar",
+   "pista": "es agua salada y muy grande.",
+   "dato": "Los mares guardan casi toda el agua del planeta."
+  }
+ ]
+}

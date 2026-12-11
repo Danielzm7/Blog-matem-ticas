@@ -1,0 +1,143 @@
+{
+ "id": "acertijo-planeta",
+ "titulo": "Planeta oculto",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "acertijo-planeta",
+ "mecanica": "acertijo",
+ "tiempo": null,
+ "items": [
+  {
+   "img": "🪐",
+   "opciones": [
+    "Saturno",
+    "Júpiter",
+    "Marte"
+   ],
+   "correcta": 0,
+   "dato": "Los anillos de Saturno son de hielo y roca.",
+   "preguntas": [
+    {
+     "p": "¿Es un planeta gigante de gas?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene anillos muy visibles?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Es el sexto planeta desde el Sol?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene una superficie sólida?",
+     "opciones": [
+      "No",
+      "Sí"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "img": "🌍",
+   "opciones": [
+    "Tierra",
+    "Marte",
+    "Venus"
+   ],
+   "correcta": 0,
+   "dato": "Es el único planeta que sabemos que tiene vida.",
+   "preguntas": [
+    {
+     "p": "¿Tiene agua líquida en la superficie?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Tiene una luna?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Es el tercer planeta desde el Sol?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Hay vida en él?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    }
+   ]
+  },
+  {
+   "img": "☀️",
+   "opciones": [
+    "Sol",
+    "Luna",
+    "Júpiter"
+   ],
+   "correcta": 0,
+   "dato": "El Sol es una estrella y hace posible la vida.",
+   "preguntas": [
+    {
+     "p": "¿Produce su propia luz?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Es una estrella?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Está en el centro del sistema solar?",
+     "opciones": [
+      "Sí",
+      "No"
+     ],
+     "correcta": 0
+    },
+    {
+     "p": "¿Es más pequeño que la Tierra?",
+     "opciones": [
+      "No",
+      "Sí"
+     ],
+     "correcta": 0
+    }
+   ]
+  }
+ ]
+}
