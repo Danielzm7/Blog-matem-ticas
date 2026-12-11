@@ -1,0 +1,120 @@
+{
+ "id": "acertijo-partes-planta",
+ "titulo": "Acertijo: partes de la planta",
+ "grado": "1º a 3º",
+ "area": "naturales",
+ "tema": "acertijo-partes-planta",
+ "mecanica": "acertijo",
+ "tiempo": null,
+ "mundo": "plantas",
+ "grados": [
+  1,
+  2,
+  3
+ ],
+ "aprendo": "reconocer raíz, tallo, hoja, flor, fruto y semilla",
+ "minutos": 4,
+ "dificultad": 1,
+ "sabias": "las plantas respiran y comen por sus hojas y beben por sus raíces.",
+ "items": [
+  {
+   "img": "🥕",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Raíz",
+    "Hoja",
+    "Flor"
+   ],
+   "correcta": 0,
+   "explica": "La zanahoria es una raíz: sostiene la planta y toma agua del suelo."
+  },
+  {
+   "img": "🍃",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Tallo",
+    "Hoja",
+    "Fruto"
+   ],
+   "correcta": 1,
+   "explica": "La hoja fabrica el alimento de la planta con la luz del sol."
+  },
+  {
+   "img": "🌸",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Flor",
+    "Raíz",
+    "Semilla"
+   ],
+   "correcta": 0,
+   "explica": "La flor guarda lo necesario para que nazcan frutos y semillas."
+  },
+  {
+   "img": "🍎",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Hoja",
+    "Tallo",
+    "Fruto"
+   ],
+   "correcta": 2,
+   "explica": "El fruto protege a las semillas."
+  },
+  {
+   "img": "🌰",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Semilla",
+    "Raíz",
+    "Flor"
+   ],
+   "correcta": 0,
+   "explica": "De una semilla puede nacer una planta nueva."
+  },
+  {
+   "img": "🪵",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Flor",
+    "Tallo",
+    "Hoja"
+   ],
+   "correcta": 1,
+   "explica": "El tallo sostiene la planta y lleva el agua hacia arriba."
+  },
+  {
+   "img": "🌻",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Raíz",
+    "Fruto",
+    "Flor"
+   ],
+   "correcta": 2,
+   "explica": "El girasol es una flor muy grande que gira hacia el sol."
+  },
+  {
+   "img": "🥬",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Hoja",
+    "Raíz",
+    "Semilla"
+   ],
+   "correcta": 0,
+   "explica": "La lechuga que comemos son sus hojas."
+  },
+  {
+   "img": "🌶️",
+   "pregunta": "¿Qué parte de la planta es?",
+   "opciones": [
+    "Raíz",
+    "Fruto",
+    "Tallo"
+   ],
+   "correcta": 1,
+   "explica": "El ají es un fruto: dentro lleva semillas."
+  }
+ ]
+}

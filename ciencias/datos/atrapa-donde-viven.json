@@ -6,75 +6,144 @@
  "tema": "atrapa-donde-viven",
  "mecanica": "atrapa",
  "tiempo": null,
+ "mundo": "animales",
+ "grados": [
+  0,
+  1
+ ],
+ "aprendo": "saber dónde viven los animales",
+ "minutos": 3,
+ "dificultad": 1,
+ "segundos": 54,
+ "sabias": "cada animal vive en el lugar que le da lo que necesita.",
  "items": [
   {
-   "consigna": "Toca los animales que viven en el agua",
+   "consigna": "Toca los que viven en el agua",
+   "explica": "Los peces y los delfines viven en el agua.",
    "correctas": [
-    [
-     "🐟",
-     "pez"
-    ],
-    [
-     "🐬",
-     "delfín"
-    ],
-    [
-     "🐙",
-     "pulpo"
-    ],
-    [
-     "🐳",
-     "ballena"
-    ]
+    {
+     "t": "pez",
+     "e": "🐟"
+    },
+    {
+     "t": "delfín",
+     "e": "🐬"
+    },
+    {
+     "t": "tortuga",
+     "e": "🐢"
+    },
+    {
+     "t": "pulpo",
+     "e": "🐙"
+    },
+    {
+     "t": "ballena",
+     "e": "🐋"
+    }
    ],
    "incorrectas": [
-    [
-     "🐕",
-     "perro"
-    ],
-    [
-     "🦅",
-     "águila"
-    ],
-    [
-     "🐄",
-     "vaca"
-    ]
+    {
+     "t": "vaca",
+     "e": "🐄",
+     "nota": "La vaca vive en la tierra."
+    },
+    {
+     "t": "perro",
+     "e": "🐕",
+     "nota": "El perro vive en la tierra."
+    },
+    {
+     "t": "águila",
+     "e": "🦅",
+     "nota": "El águila vuela por el aire."
+    }
    ]
   },
   {
-   "consigna": "Toca los animales que vuelan",
+   "consigna": "Toca los que vuelan",
+   "explica": "Las aves y los insectos con alas vuelan.",
    "correctas": [
-    [
-     "🦅",
-     "águila"
-    ],
-    [
-     "🦋",
-     "mariposa"
-    ],
-    [
-     "🦜",
-     "loro"
-    ],
-    [
-     "🦇",
-     "murciélago"
-    ]
+    {
+     "t": "pájaro",
+     "e": "🐦"
+    },
+    {
+     "t": "mariposa",
+     "e": "🦋"
+    },
+    {
+     "t": "abeja",
+     "e": "🐝"
+    },
+    {
+     "t": "águila",
+     "e": "🦅"
+    },
+    {
+     "t": "loro",
+     "e": "🦜"
+    }
    ],
    "incorrectas": [
-    [
-     "🐕",
-     "perro"
-    ],
-    [
-     "🐟",
-     "pez"
-    ],
-    [
-     "🐄",
-     "vaca"
-    ]
+    {
+     "t": "pez",
+     "e": "🐟",
+     "nota": "El pez no vuela: nada."
+    },
+    {
+     "t": "gato",
+     "e": "🐈",
+     "nota": "El gato camina."
+    },
+    {
+     "t": "caracol",
+     "e": "🐌",
+     "nota": "El caracol se arrastra."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca los que caminan en la tierra",
+   "explica": "Hay muchos animales que caminan sobre la tierra.",
+   "correctas": [
+    {
+     "t": "perro",
+     "e": "🐕"
+    },
+    {
+     "t": "vaca",
+     "e": "🐄"
+    },
+    {
+     "t": "caballo",
+     "e": "🐴"
+    },
+    {
+     "t": "elefante",
+     "e": "🐘"
+    },
+    {
+     "t": "gato",
+     "e": "🐈"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "pez",
+     "e": "🐟",
+     "nota": "El pez vive en el agua."
+    },
+    {
+     "t": "pájaro",
+     "e": "🐦",
+     "nota": "El pájaro vuela."
+    },
+    {
+     "t": "delfín",
+     "e": "🐬",
+     "nota": "El delfín nada."
+    }
    ]
   }
  ]

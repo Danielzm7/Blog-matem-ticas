@@ -373,7 +373,7 @@ window.CIENCIAS = {
   {
    "id": "acertijo-animal",
    "area": "naturales",
-   "titulo": "Animal oculto",
+   "titulo": "Acertijo: animal oculto",
    "grado": "1º a 3º",
    "mecanica": "acertijo",
    "desc": "Adivina el animal con pistas.",
@@ -382,11 +382,38 @@ window.CIENCIAS = {
   {
    "id": "acertijo-planeta",
    "area": "naturales",
-   "titulo": "Planeta oculto",
+   "titulo": "Acertijo: astro oculto",
    "grado": "3º a 5º",
    "mecanica": "acertijo",
    "desc": "Descubre el astro con pistas.",
    "icono": "🪐"
+  },
+  {
+   "id": "acertijo-vertebrados",
+   "area": "naturales",
+   "titulo": "Acertijo: grupos de vertebrados",
+   "grado": "2º a 4º",
+   "mecanica": "acertijo",
+   "desc": "Descubre a qué grupo pertenece.",
+   "icono": "🐾"
+  },
+  {
+   "id": "acertijo-partes-planta",
+   "area": "naturales",
+   "titulo": "Acertijo: partes de la planta",
+   "grado": "1º a 3º",
+   "mecanica": "acertijo",
+   "desc": "Descubre qué parte de la planta es.",
+   "icono": "🌱"
+  },
+  {
+   "id": "atrapa-energias",
+   "area": "naturales",
+   "titulo": "Atrapa: energías renovables",
+   "grado": "3º a 5º",
+   "mecanica": "atrapa",
+   "desc": "Solar, eólica, agua y más.",
+   "icono": "⚡"
   },
   {
    "id": "atrapa-donde-viven",

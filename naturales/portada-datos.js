@@ -222,6 +222,10 @@ window.NAT_PORTADA = {
 "ic": "lupa",
 "v": [
 [
+"acertijo-vertebrados",
+"Acertijo de grupos"
+],
+[
 "grupos-vertebrados",
 "Ordena por grupo"
 ],
@@ -335,6 +339,10 @@ window.NAT_PORTADA = {
 "ic": "lupa",
 "v": [
 [
+"acertijo-partes-planta",
+"Acertijo de partes"
+],
+[
 "diagrama-planta",
 "Diagrama de la planta"
 ],
@@ -438,6 +446,10 @@ window.NAT_PORTADA = {
 ],
 "ic": "rueda",
 "v": [
+[
+"atrapa-energias",
+"Atrapa la respuesta"
+],
 [
 "grupos-energia",
 "Renovables o no renovables"

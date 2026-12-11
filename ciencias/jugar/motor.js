@@ -12,6 +12,7 @@ function guarda(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch
 
 /* ---------------- configuración (ajustable) ---------------- */
 var CONJUNTO = {alinea: 1, une: 1, sopa: 1, magneticas: 1, abrecajas: 1, rueda: 1, cartas: 1};   // juegos de una sola pantalla (el total son los elementos del conjunto)
+var EXTRA = {};   // ganchos opcionales por mecánica (estrellas y texto extra en la pantalla final)
 var CONFIG = {pausaAcierto: 1400, pausaFallo: 2300, globos: 7};
 var NOMBRE = {cuestionario: 'Comprensión lectora', 'verdadero-falso': 'Verdadero o falso', ahorcado: 'Ahorcado con globos', anagrama: 'Anagrama', une: 'Une las parejas'};
 var INSTR = {cuestionario: 'Lee el texto y elige la respuesta.', 'verdadero-falso': 'Lee la oración, mira el dibujo y decide si es verdadera.', ahorcado: 'Toca las letras para adivinar la palabra. Cada error revienta un globo.', anagrama: 'Ordena las letras para formar la palabra. Toca o arrastra las fichas.', une: 'Arrastra cada nombre a su pareja, o toca el nombre y luego su casilla. Después toca «Enviar respuestas».'};
@@ -90,10 +91,11 @@ function final(){
   var nuevo = E.aciertos > antes.a || (E.aciertos === antes.a && E.seg < antes.s);
   if (nuevo){ M[id] = {a: E.aciertos, s: E.seg}; guarda(k, M); }
   var alin = E.juego.mecanica === 'alinea', estr = alin && E.aciertos >= E.total ? '🌟🌟🌟' : E.aciertos === E.total ? '🌟🌟🌟' : E.aciertos >= E.total * .6 ? '🌟🌟' : '🌟';
+  var ex = EXTRA[E.juego.mecanica] ? EXTRA[E.juego.mecanica]() : null; if (ex && ex.estr) estr = ex.estr;
   var velo = $('#velo'); velo.hidden = false;
   velo.innerHTML = '<div class="tarj"><h2>' + (E.aciertos >= E.total ? (alin ? '¡Tiempo!' : '¡Perfecto!') : '¡Terminaste!') + '</h2><div style="font-size:40px" aria-hidden="true">' + estr + '</div>'
     + '<div class="stats"><div><b>' + E.aciertos + ' / ' + E.total + '</b><small>' + (alin ? 'puntos' : 'aciertos') + '</small></div><div><b>' + fmt(E.seg) + '</b><small>tiempo</small></div>' + (E.errores ? '<div><b>' + E.errores + '</b><small>intentos por mejorar</small></div>' : '') + '</div>'
-    + (nuevo ? '<p><b>¡Nuevo mejor resultado!</b></p>' : '<p>Tu mejor: ' + M[id].a + ' de ' + E.total + ' en ' + fmt(M[id].s) + '.</p>')
+    + (ex && ex.html ? ex.html : '') + (nuevo ? '<p><b>¡Nuevo mejor resultado!</b></p>' : '<p>Tu mejor: ' + M[id].a + ' de ' + E.total + ' en ' + fmt(M[id].s) + '.</p>')
     + '<div class="acs"><button class="btn verde" id="v-rep" type="button">Repetir</button><a class="btn" href="' + VOL + '">Elegir otro juego</a></div></div>';
   $('#v-rep').addEventListener('click', inicia); $('#v-rep').focus();
 }
@@ -264,7 +266,7 @@ MEC.une = function(box, pares, c){
   dibuja();
 };
 
-window.EspanolMotor = {mudo: function(){ return audio.mudo; }, CONJUNTO: CONJUNTO, MEC: MEC, E: E, CONFIG: CONFIG, NOMBRE: NOMBRE, INSTR: INSTR, SON: SON, $: $, $$: $$, esc: esc, baraja: baraja, norm: norm, arrastrable: arrastrable, fmt: fmt, hud: hud};
+window.EspanolMotor = {EXTRA: EXTRA, mudo: function(){ return audio.mudo; }, CONJUNTO: CONJUNTO, MEC: MEC, E: E, CONFIG: CONFIG, NOMBRE: NOMBRE, INSTR: INSTR, SON: SON, $: $, $$: $$, esc: esc, baraja: baraja, norm: norm, arrastrable: arrastrable, fmt: fmt, hud: hud};
 
 /* ---------------- arranque ---------------- */
 var VOL = '/naturales/';

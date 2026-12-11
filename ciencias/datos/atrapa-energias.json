@@ -1,0 +1,143 @@
+{
+ "id": "atrapa-energias",
+ "titulo": "Atrapa: energías renovables",
+ "grado": "3º a 5º",
+ "area": "naturales",
+ "tema": "atrapa-energias",
+ "mecanica": "atrapa",
+ "tiempo": null,
+ "mundo": "tierra",
+ "grados": [
+  3,
+  4,
+  5
+ ],
+ "aprendo": "diferenciar energías renovables y no renovables",
+ "minutos": 3,
+ "dificultad": 2,
+ "segundos": 54,
+ "sabias": "el Sol, el viento y el agua se renuevan solos, ¡no se acaban!",
+ "items": [
+  {
+   "consigna": "Toca las energías renovables",
+   "explica": "Las renovables vienen de fuentes que no se acaban.",
+   "correctas": [
+    {
+     "t": "sol",
+     "e": "☀️"
+    },
+    {
+     "t": "viento",
+     "e": "💨"
+    },
+    {
+     "t": "agua",
+     "e": "💧"
+    },
+    {
+     "t": "mareas",
+     "e": "🌊"
+    },
+    {
+     "t": "biomasa",
+     "e": "🌱"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "carbón",
+     "e": "🪨",
+     "nota": "El carbón no es renovable: se acaba y contamina."
+    },
+    {
+     "t": "petróleo",
+     "e": "🛢️",
+     "nota": "El petróleo no es renovable: tarda millones de años en formarse."
+    },
+    {
+     "t": "gas natural",
+     "e": "🔥",
+     "nota": "El gas natural no es renovable."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca las fuentes NO renovables",
+   "explica": "Las no renovables se agotan con el uso.",
+   "correctas": [
+    {
+     "t": "carbón",
+     "e": "🪨"
+    },
+    {
+     "t": "petróleo",
+     "e": "🛢️"
+    },
+    {
+     "t": "gas natural",
+     "e": "🔥"
+    },
+    {
+     "t": "gasolina",
+     "e": "⛽"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "sol",
+     "e": "☀️",
+     "nota": "El Sol es renovable: no se acaba."
+    },
+    {
+     "t": "viento",
+     "e": "💨",
+     "nota": "El viento es renovable."
+    },
+    {
+     "t": "agua",
+     "e": "💧",
+     "nota": "El agua que corre produce energía renovable."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca lo que usa el viento o el agua",
+   "explica": "Las turbinas giran con el viento o con el agua.",
+   "correctas": [
+    {
+     "t": "molino",
+     "e": "🌬️"
+    },
+    {
+     "t": "represa",
+     "e": "🏞️"
+    },
+    {
+     "t": "turbina",
+     "e": "🌀"
+    },
+    {
+     "t": "velero",
+     "e": "⛵"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "estufa de gas",
+     "e": "🍳",
+     "nota": "La estufa de gas quema gas natural."
+    },
+    {
+     "t": "carro",
+     "e": "🚗",
+     "nota": "El carro de gasolina quema combustible."
+    },
+    {
+     "t": "panel solar",
+     "e": "🔆",
+     "nota": "El panel usa la luz del sol, no el viento ni el agua."
+    }
+   ]
+  }
+ ]
+}

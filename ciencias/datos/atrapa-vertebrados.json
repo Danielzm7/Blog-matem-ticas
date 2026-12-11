@@ -6,75 +6,168 @@
  "tema": "atrapa-vertebrados",
  "mecanica": "atrapa",
  "tiempo": null,
+ "mundo": "animales",
+ "grados": [
+  2,
+  3,
+  4
+ ],
+ "aprendo": "distinguir vertebrados, invertebrados y mamíferos",
+ "minutos": 3,
+ "dificultad": 2,
+ "segundos": 54,
+ "sabias": "los vertebrados tienen columna, y los invertebrados son la mayoría de los animales.",
  "items": [
   {
    "consigna": "Toca los animales vertebrados",
+   "explica": "Los vertebrados tienen huesos y columna.",
    "correctas": [
-    [
-     "🐟",
-     "pez"
-    ],
-    [
-     "🐈",
-     "gato"
-    ],
-    [
-     "🦅",
-     "águila"
-    ],
-    [
-     "🐸",
-     "rana"
-    ]
+    {
+     "t": "pez",
+     "e": "🐟"
+    },
+    {
+     "t": "gato",
+     "e": "🐈"
+    },
+    {
+     "t": "águila",
+     "e": "🦅"
+    },
+    {
+     "t": "rana",
+     "e": "🐸"
+    },
+    {
+     "t": "serpiente",
+     "e": "🐍"
+    },
+    {
+     "t": "caballo",
+     "e": "🐴"
+    }
    ],
    "incorrectas": [
-    [
-     "🦋",
-     "mariposa"
-    ],
-    [
-     "🐌",
-     "caracol"
-    ],
-    [
-     "🐙",
-     "pulpo"
-    ]
+    {
+     "t": "caracol",
+     "e": "🐌",
+     "nota": "Ese no es vertebrado: el caracol no tiene huesos."
+    },
+    {
+     "t": "mariposa",
+     "e": "🦋",
+     "nota": "Ese no es vertebrado: la mariposa no tiene huesos."
+    },
+    {
+     "t": "araña",
+     "e": "🕷️",
+     "nota": "La araña es invertebrada: no tiene columna."
+    },
+    {
+     "t": "pulpo",
+     "e": "🐙",
+     "nota": "El pulpo es invertebrado: no tiene huesos."
+    }
    ]
   },
   {
    "consigna": "Toca los animales invertebrados",
+   "explica": "Los invertebrados no tienen columna ni huesos.",
    "correctas": [
-    [
-     "🦋",
-     "mariposa"
-    ],
-    [
-     "🐌",
-     "caracol"
-    ],
-    [
-     "🕷️",
-     "araña"
-    ],
-    [
-     "🐙",
-     "pulpo"
-    ]
+    {
+     "t": "mariposa",
+     "e": "🦋"
+    },
+    {
+     "t": "caracol",
+     "e": "🐌"
+    },
+    {
+     "t": "araña",
+     "e": "🕷️"
+    },
+    {
+     "t": "pulpo",
+     "e": "🐙"
+    },
+    {
+     "t": "abeja",
+     "e": "🐝"
+    },
+    {
+     "t": "hormiga",
+     "e": "🐜"
+    }
    ],
    "incorrectas": [
-    [
-     "🐈",
-     "gato"
-    ],
-    [
-     "🐟",
-     "pez"
-    ],
-    [
-     "🐕",
-     "perro"
-    ]
+    {
+     "t": "gato",
+     "e": "🐈",
+     "nota": "El gato tiene huesos: es vertebrado."
+    },
+    {
+     "t": "pez",
+     "e": "🐟",
+     "nota": "El pez tiene espinas y columna: es vertebrado."
+    },
+    {
+     "t": "perro",
+     "e": "🐕",
+     "nota": "El perro tiene huesos: es vertebrado."
+    },
+    {
+     "t": "rana",
+     "e": "🐸",
+     "nota": "La rana tiene columna: es vertebrada."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca los mamíferos",
+   "explica": "Los mamíferos tienen pelo y toman leche de su mamá.",
+   "correctas": [
+    {
+     "t": "gato",
+     "e": "🐈"
+    },
+    {
+     "t": "perro",
+     "e": "🐕"
+    },
+    {
+     "t": "delfín",
+     "e": "🐬"
+    },
+    {
+     "t": "vaca",
+     "e": "🐄"
+    },
+    {
+     "t": "murciélago",
+     "e": "🦇"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "águila",
+     "e": "🦅",
+     "nota": "El águila es un ave, no un mamífero."
+    },
+    {
+     "t": "pez",
+     "e": "🐟",
+     "nota": "El pez no es mamífero: no toma leche."
+    },
+    {
+     "t": "serpiente",
+     "e": "🐍",
+     "nota": "La serpiente es un reptil."
+    },
+    {
+     "t": "rana",
+     "e": "🐸",
+     "nota": "La rana es un anfibio."
+    }
    ]
   }
  ]

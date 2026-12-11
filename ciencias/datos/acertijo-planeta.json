@@ -1,143 +1,109 @@
 {
  "id": "acertijo-planeta",
- "titulo": "Planeta oculto",
+ "titulo": "Acertijo: astro oculto",
  "grado": "3º a 5º",
  "area": "naturales",
  "tema": "acertijo-planeta",
  "mecanica": "acertijo",
  "tiempo": null,
+ "mundo": "planeta",
+ "grados": [
+  3,
+  4,
+  5
+ ],
+ "aprendo": "reconocer astros y objetos del espacio",
+ "minutos": 4,
+ "dificultad": 2,
+ "sabias": "el Sol es una estrella y la Tierra es un planeta que gira a su alrededor.",
  "items": [
   {
-   "img": "🪐",
-   "opciones": [
-    "Saturno",
-    "Júpiter",
-    "Marte"
-   ],
-   "correcta": 0,
-   "dato": "Los anillos de Saturno son de hielo y roca.",
-   "preguntas": [
-    {
-     "p": "¿Es un planeta gigante de gas?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene anillos muy visibles?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Es el sexto planeta desde el Sol?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene una superficie sólida?",
-     "opciones": [
-      "No",
-      "Sí"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
    "img": "🌍",
+   "pregunta": "¿Qué objeto del espacio es?",
    "opciones": [
     "Tierra",
     "Marte",
-    "Venus"
+    "Luna"
    ],
    "correcta": 0,
-   "dato": "Es el único planeta que sabemos que tiene vida.",
-   "preguntas": [
-    {
-     "p": "¿Tiene agua líquida en la superficie?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene una luna?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Es el tercer planeta desde el Sol?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Hay vida en él?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    }
-   ]
+   "explica": "La Tierra es el planeta donde vivimos."
   },
   {
-   "img": "☀️",
+   "img": "🌙",
+   "pregunta": "¿Qué objeto del espacio es?",
    "opciones": [
     "Sol",
     "Luna",
-    "Júpiter"
+    "Cometa"
+   ],
+   "correcta": 1,
+   "explica": "La Luna es el satélite natural de la Tierra."
+  },
+  {
+   "img": "☀️",
+   "pregunta": "¿Qué objeto del espacio es?",
+   "opciones": [
+    "Sol",
+    "Luna",
+    "Estrella fugaz"
    ],
    "correcta": 0,
-   "dato": "El Sol es una estrella y hace posible la vida.",
-   "preguntas": [
-    {
-     "p": "¿Produce su propia luz?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Es una estrella?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Está en el centro del sistema solar?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Es más pequeño que la Tierra?",
-     "opciones": [
-      "No",
-      "Sí"
-     ],
-     "correcta": 0
-    }
-   ]
+   "explica": "El Sol es la estrella que da luz y calor a la Tierra."
+  },
+  {
+   "img": "🪐",
+   "pregunta": "¿Qué objeto del espacio es?",
+   "opciones": [
+    "Júpiter",
+    "Saturno",
+    "Marte"
+   ],
+   "correcta": 1,
+   "explica": "Saturno es famoso por sus anillos."
+  },
+  {
+   "img": "⭐",
+   "pregunta": "¿Qué objeto del espacio es?",
+   "opciones": [
+    "Planeta",
+    "Estrella",
+    "Satélite"
+   ],
+   "correcta": 1,
+   "explica": "Las estrellas brillan con luz propia."
+  },
+  {
+   "img": "☄️",
+   "pregunta": "¿Qué objeto del espacio es?",
+   "opciones": [
+    "Cometa",
+    "Planeta",
+    "Luna"
+   ],
+   "correcta": 0,
+   "explica": "Los cometas son bolas de hielo y polvo con una cola brillante."
+  },
+  {
+   "img": "🛰️",
+   "pregunta": "¿Qué objeto del espacio es?",
+   "opciones": [
+    "Estrella",
+    "Satélite artificial",
+    "Planeta"
+   ],
+   "correcta": 1,
+   "explica": "Los satélites artificiales los construimos las personas."
+  },
+  {
+   "img": "🔭",
+   "pregunta": "¿Qué objeto del espacio es?",
+   "opciones": [
+    "Microscopio",
+    "Telescopio",
+    "Lupa"
+   ],
+   "correcta": 1,
+   "explica": "El telescopio sirve para mirar objetos lejanos."
   }
  ]
 }

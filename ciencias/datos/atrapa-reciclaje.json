@@ -6,67 +6,104 @@
  "tema": "atrapa-reciclaje",
  "mecanica": "atrapa",
  "tiempo": null,
+ "mundo": "tierra",
+ "grados": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "aprendo": "separar residuos orgánicos y reciclables",
+ "minutos": 3,
+ "dificultad": 2,
+ "segundos": 50,
+ "sabias": "separar la basura ayuda a que el papel, el plástico y el vidrio vuelvan a usarse.",
  "items": [
   {
-   "consigna": "Toca lo que va con el papel y el cartón",
+   "consigna": "Toca los residuos orgánicos (caneca verde)",
+   "explica": "Los orgánicos son restos de comida y plantas.",
    "correctas": [
-    [
-     "📰",
-     "periódico"
-    ],
-    [
-     "📦",
-     "caja"
-    ],
-    [
-     "📄",
-     "hoja"
-    ]
+    {
+     "t": "cáscara de banano",
+     "e": "🍌"
+    },
+    {
+     "t": "restos de manzana",
+     "e": "🍎"
+    },
+    {
+     "t": "hojas secas",
+     "e": "🍂"
+    },
+    {
+     "t": "cáscara de huevo",
+     "e": "🥚"
+    },
+    {
+     "t": "pan duro",
+     "e": "🍞"
+    }
    ],
    "incorrectas": [
-    [
-     "🍌",
-     "cáscara"
-    ],
-    [
-     "🍾",
-     "vidrio"
-    ],
-    [
-     "🧴",
-     "plástico"
-    ]
+    {
+     "t": "botella",
+     "e": "🧴",
+     "nota": "La botella de plástico se recicla, no es orgánica."
+    },
+    {
+     "t": "periódico",
+     "e": "📰",
+     "nota": "El periódico es papel: se recicla."
+    },
+    {
+     "t": "lata",
+     "e": "🥫",
+     "nota": "La lata es de metal: se recicla."
+    }
    ]
   },
   {
-   "consigna": "Toca los residuos orgánicos",
+   "consigna": "Toca lo que se puede reciclar (caneca blanca)",
+   "explica": "Papel, cartón, plástico, vidrio y metal se pueden reciclar limpios.",
    "correctas": [
-    [
-     "🍌",
-     "cáscara"
-    ],
-    [
-     "🥬",
-     "lechuga"
-    ],
-    [
-     "🥚",
-     "cáscara de huevo"
-    ]
+    {
+     "t": "botella",
+     "e": "🧴"
+    },
+    {
+     "t": "periódico",
+     "e": "📰"
+    },
+    {
+     "t": "lata",
+     "e": "🥫"
+    },
+    {
+     "t": "caja",
+     "e": "📦"
+    },
+    {
+     "t": "frasco de vidrio",
+     "e": "🫙"
+    }
    ],
    "incorrectas": [
-    [
-     "📰",
-     "periódico"
-    ],
-    [
-     "🧴",
-     "plástico"
-    ],
-    [
-     "🥫",
-     "lata"
-    ]
+    {
+     "t": "cáscara de banano",
+     "e": "🍌",
+     "nota": "La cáscara es orgánica."
+    },
+    {
+     "t": "restos de comida",
+     "e": "🍝",
+     "nota": "Los restos de comida son orgánicos."
+    },
+    {
+     "t": "hojas secas",
+     "e": "🍂",
+     "nota": "Las hojas son orgánicas."
+    }
    ]
   }
  ]

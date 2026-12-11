@@ -1,0 +1,221 @@
+{
+ "id": "acertijo-vertebrados",
+ "titulo": "Acertijo: grupos de vertebrados",
+ "grado": "2º a 4º",
+ "area": "naturales",
+ "tema": "acertijo-vertebrados",
+ "mecanica": "acertijo",
+ "tiempo": null,
+ "mundo": "animales",
+ "grados": [
+  2,
+  3,
+  4
+ ],
+ "aprendo": "clasificar vertebrados en mamíferos, aves, reptiles, anfibios y peces",
+ "minutos": 4,
+ "dificultad": 2,
+ "sabias": "los vertebrados son los animales con huesos y columna: mamíferos, aves, reptiles, anfibios y peces.",
+ "items": [
+  {
+   "img": "🐈",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    },
+    {
+     "t": "Ave",
+     "e": "🪶"
+    },
+    {
+     "t": "Reptil",
+     "e": "🦎"
+    }
+   ],
+   "correcta": 0,
+   "explica": "El gato es mamífero: tiene pelo y amamanta a sus crías."
+  },
+  {
+   "img": "🦅",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Reptil",
+     "e": "🦎"
+    },
+    {
+     "t": "Ave",
+     "e": "🪶"
+    },
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    }
+   ],
+   "correcta": 1,
+   "explica": "El águila es un ave: tiene plumas y pone huevos."
+  },
+  {
+   "img": "🐍",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Anfibio",
+     "e": "💧"
+    },
+    {
+     "t": "Pez",
+     "e": "🐟"
+    },
+    {
+     "t": "Reptil",
+     "e": "🦎"
+    }
+   ],
+   "correcta": 2,
+   "explica": "La serpiente es un reptil: su piel tiene escamas secas."
+  },
+  {
+   "img": "🐸",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Anfibio",
+     "e": "💧"
+    },
+    {
+     "t": "Reptil",
+     "e": "🦎"
+    },
+    {
+     "t": "Pez",
+     "e": "🐟"
+    }
+   ],
+   "correcta": 0,
+   "explica": "La rana es un anfibio: de pequeña vive en el agua y de grande también en tierra."
+  },
+  {
+   "img": "🐟",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Pez",
+     "e": "🐟"
+    },
+    {
+     "t": "Anfibio",
+     "e": "💧"
+    },
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    }
+   ],
+   "correcta": 0,
+   "explica": "Los peces respiran con branquias y viven en el agua."
+  },
+  {
+   "img": "🐘",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Reptil",
+     "e": "🦎"
+    },
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    },
+    {
+     "t": "Ave",
+     "e": "🪶"
+    }
+   ],
+   "correcta": 1,
+   "explica": "El elefante es mamífero: sus crías toman leche."
+  },
+  {
+   "img": "🐧",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Ave",
+     "e": "🪶"
+    },
+    {
+     "t": "Pez",
+     "e": "🐟"
+    },
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    }
+   ],
+   "correcta": 0,
+   "explica": "El pingüino es un ave que no vuela, pero nada muy bien."
+  },
+  {
+   "img": "🐢",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Anfibio",
+     "e": "💧"
+    },
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    },
+    {
+     "t": "Reptil",
+     "e": "🦎"
+    }
+   ],
+   "correcta": 2,
+   "explica": "La tortuga es un reptil: tiene escamas y un caparazón."
+  },
+  {
+   "img": "🦈",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    },
+    {
+     "t": "Pez",
+     "e": "🐟"
+    },
+    {
+     "t": "Reptil",
+     "e": "🦎"
+    }
+   ],
+   "correcta": 1,
+   "explica": "El tiburón es un pez: respira con branquias."
+  },
+  {
+   "img": "🐬",
+   "pregunta": "¿A qué grupo de vertebrados pertenece?",
+   "opciones": [
+    {
+     "t": "Pez",
+     "e": "🐟"
+    },
+    {
+     "t": "Mamífero",
+     "e": "🐾"
+    },
+    {
+     "t": "Anfibio",
+     "e": "💧"
+    }
+   ],
+   "correcta": 1,
+   "explica": "El delfín vive en el mar, pero es mamífero: respira aire y toma leche de su mamá."
+  }
+ ]
+}

@@ -1,187 +1,109 @@
 {
  "id": "acertijo-animal",
- "titulo": "Animal oculto",
+ "titulo": "Acertijo: animal oculto",
  "grado": "1º a 3º",
  "area": "naturales",
  "tema": "acertijo-animal",
  "mecanica": "acertijo",
  "tiempo": null,
+ "mundo": "animales",
+ "grados": [
+  1,
+  2,
+  3
+ ],
+ "aprendo": "reconocer animales y una característica suya",
+ "minutos": 4,
+ "dificultad": 1,
+ "sabias": "hay animales con huesos y animales sin huesos.",
  "items": [
   {
    "img": "🐋",
+   "pregunta": "¿Qué animal es?",
    "opciones": [
     "Ballena",
     "Tiburón",
     "Delfín"
    ],
    "correcta": 0,
-   "dato": "La ballena es un mamífero: respira aire y amamanta a sus crías.",
-   "preguntas": [
-    {
-     "p": "¿Vive en el agua?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Respira aire con pulmones?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Es enorme?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene huesos por dentro?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    }
-   ]
+   "explica": "La ballena es un mamífero: respira aire y amamanta a sus crías."
   },
   {
    "img": "🦋",
+   "pregunta": "¿Qué animal es?",
    "opciones": [
-    "Mariposa",
     "Abeja",
+    "Mariposa",
     "Libélula"
    ],
-   "correcta": 0,
-   "dato": "La mariposa fue antes una oruga.",
-   "preguntas": [
-    {
-     "p": "¿Tiene alas de colores?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene huesos por dentro?",
-     "opciones": [
-      "No",
-      "Sí"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿De pequeña fue una oruga?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Es un insecto?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    }
-   ]
-  },
-  {
-   "img": "🐘",
-   "opciones": [
-    "Elefante",
-    "Rinoceronte",
-    "Hipopótamo"
-   ],
-   "correcta": 0,
-   "dato": "Su trompa le sirve para oler, beber y agarrar.",
-   "preguntas": [
-    {
-     "p": "¿Vive en la tierra?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene trompa?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Es el animal terrestre más grande?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene colmillos de marfil?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    }
-   ]
+   "correcta": 1,
+   "explica": "La mariposa fue antes una oruga."
   },
   {
    "img": "🐢",
+   "pregunta": "¿Qué animal es?",
    "opciones": [
     "Tortuga",
-    "Cangrejo",
-    "Caracol"
+    "Armadillo",
+    "Sapo"
    ],
    "correcta": 0,
-   "dato": "Su caparazón es parte de su esqueleto.",
-   "preguntas": [
-    {
-     "p": "¿Tiene caparazón?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Pone huevos?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Tiene huesos?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    },
-    {
-     "p": "¿Camina muy despacio?",
-     "opciones": [
-      "Sí",
-      "No"
-     ],
-     "correcta": 0
-    }
-   ]
+   "explica": "La tortuga lleva su casa: un caparazón."
+  },
+  {
+   "img": "🐝",
+   "pregunta": "¿Qué animal es?",
+   "opciones": [
+    "Mosca",
+    "Abeja",
+    "Mariposa"
+   ],
+   "correcta": 1,
+   "explica": "La abeja hace miel y ayuda a las flores."
+  },
+  {
+   "img": "🐘",
+   "pregunta": "¿Qué animal es?",
+   "opciones": [
+    "Elefante",
+    "Hipopótamo",
+    "Rinoceronte"
+   ],
+   "correcta": 0,
+   "explica": "El elefante usa su trompa para beber y oler."
+  },
+  {
+   "img": "🦒",
+   "pregunta": "¿Qué animal es?",
+   "opciones": [
+    "Caballo",
+    "Jirafa",
+    "Ciervo"
+   ],
+   "correcta": 1,
+   "explica": "La jirafa tiene el cuello largo para alcanzar las hojas altas."
+  },
+  {
+   "img": "🐙",
+   "pregunta": "¿Qué animal es?",
+   "opciones": [
+    "Pulpo",
+    "Medusa",
+    "Cangrejo"
+   ],
+   "correcta": 0,
+   "explica": "El pulpo tiene ocho brazos y no tiene huesos."
+  },
+  {
+   "img": "🦉",
+   "pregunta": "¿Qué animal es?",
+   "opciones": [
+    "Búho",
+    "Loro",
+    "Murciélago"
+   ],
+   "correcta": 0,
+   "explica": "El búho ve muy bien de noche."
   }
  ]
 }
