@@ -1,0 +1,34 @@
+{
+ "titulo": "Gusanitos súper locos",
+ "grado": "Preescolar a 5º",
+ "mecanica": "topos",
+ "grados": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "mundo": "reflejos",
+ "aprendo": "reflejos y puntería",
+ "minutos": 2,
+ "dificultad": 1,
+ "segundos": 60,
+ "meta": 400,
+ "items": [
+  {
+   "nombre": "a"
+  },
+  {
+   "nombre": "b"
+  },
+  {
+   "nombre": "c"
+  }
+ ],
+ "id": "topos-locos",
+ "area": "recreo",
+ "tema": "topos-locos",
+ "tiempo": null
+}

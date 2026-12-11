@@ -1,0 +1,27 @@
+{
+ "titulo": "Pixel art",
+ "grado": "Preescolar a 5º",
+ "mecanica": "pixel",
+ "grados": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "mundo": "dibujo",
+ "aprendo": "pintar cuadrito a cuadrito",
+ "minutos": 10,
+ "dificultad": 1,
+ "cuadricula": 16,
+ "items": [
+  {
+   "nombre": "Lienzo de cuadritos"
+  }
+ ],
+ "id": "pixel-art",
+ "area": "recreo",
+ "tema": "pixel-art",
+ "tiempo": null
+}

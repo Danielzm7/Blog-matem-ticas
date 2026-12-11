@@ -229,6 +229,7 @@ MEC.acertijo = function(box, it, c){
 
 /* N8 · Atrapa la respuesta: 12 huecos (4×3), gusanitos de huerta con letrero */
 var GUS = '<svg class="n8-svg" viewBox="0 0 60 64" aria-hidden="true"><ellipse cx="30" cy="52" rx="19" ry="11" fill="#9bd86f" stroke="#2f5d1a" stroke-width="3"/><ellipse cx="30" cy="38" rx="17" ry="11" fill="#a9e07b" stroke="#2f5d1a" stroke-width="3"/><circle cx="30" cy="22" r="16" fill="#bdea8c" stroke="#2f5d1a" stroke-width="3"/><circle cx="24" cy="21" r="3.6" fill="#fff" stroke="#2f5d1a" stroke-width="1.6"/><circle cx="36" cy="21" r="3.6" fill="#fff" stroke="#2f5d1a" stroke-width="1.6"/><circle cx="24.8" cy="21.6" r="1.6" fill="#2f5d1a"/><circle cx="36.8" cy="21.6" r="1.6" fill="#2f5d1a"/><path d="M23 29 q7 6 14 0" fill="none" stroke="#2f5d1a" stroke-width="2.6" stroke-linecap="round"/><path d="M30 7 q-1 -7 7 -6 q1 7 -7 6z" fill="#5fae3b" stroke="#2f5d1a" stroke-width="2"/></svg>';
+M.GUS = GUS; M.opN = opN; M.gradoDe = gradoDe;
 var NIV = [{max: 2, vida: 3600, cada: 2000}, {max: 2, vida: 3000, cada: 1700}, {max: 3, vida: 2500, cada: 1400}, {max: 3, vida: 2200, cada: 1200}, {max: 4, vida: 1900, cada: 1000}, {max: 4, vida: 1600, cada: 900}];
 MEC.atrapa = function(box, rondas, c){
   var d = E.datos, g = gradoDe(d), sin = (d.sinTiempo != null ? !!d.sinTiempo : g === 0), cfg = NIV[Math.max(0, Math.min(5, g))];

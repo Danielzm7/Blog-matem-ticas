@@ -504,6 +504,42 @@ window.CIENCIAS = {
    "mecanica": "abrecajas",
    "desc": "Tarjetas para pensar y conversar.",
    "icono": "📦"
+  },
+  {
+   "id": "topos-locos",
+   "area": "recreo",
+   "titulo": "Gusanitos súper locos",
+   "grado": "Preescolar a 5º",
+   "mecanica": "topos",
+   "desc": "Toca a los gusanitos y suma puntos.",
+   "icono": "🐛"
+  },
+  {
+   "id": "dibujemos",
+   "area": "recreo",
+   "titulo": "Dibujemos",
+   "grado": "Preescolar a 5º",
+   "mecanica": "lienzo",
+   "desc": "Dibuja y colorea sin reglas.",
+   "icono": "🎨"
+  },
+  {
+   "id": "pixel-art",
+   "area": "recreo",
+   "titulo": "Pixel art",
+   "grado": "Preescolar a 5º",
+   "mecanica": "pixel",
+   "desc": "Pinta cuadritos de colores.",
+   "icono": "🟪"
+  },
+  {
+   "id": "contemos-colores",
+   "area": "recreo",
+   "titulo": "Contemos con colores",
+   "grado": "Preescolar a 2º",
+   "mecanica": "contar",
+   "desc": "Cuenta frutas por color.",
+   "icono": "🍎"
   }
  ],
  "piezas": [

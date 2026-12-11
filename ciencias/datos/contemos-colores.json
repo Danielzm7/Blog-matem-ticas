@@ -1,0 +1,62 @@
+{
+ "titulo": "Contemos con colores",
+ "grado": "Preescolar a 2º",
+ "mecanica": "contar",
+ "grados": [
+  0,
+  1,
+  2
+ ],
+ "mundo": "dibujo",
+ "aprendo": "contar y clasificar del 1 al 10",
+ "minutos": 4,
+ "dificultad": 1,
+ "animal": "🐰",
+ "fruta": "manzanas",
+ "items": [
+  {
+   "cid": 0,
+   "n": 1
+  },
+  {
+   "cid": 1,
+   "n": 2
+  },
+  {
+   "cid": 2,
+   "n": 3
+  },
+  {
+   "cid": 3,
+   "n": 4
+  },
+  {
+   "cid": 4,
+   "n": 5
+  },
+  {
+   "cid": 0,
+   "n": 6
+  },
+  {
+   "cid": 1,
+   "n": 7
+  },
+  {
+   "cid": 2,
+   "n": 8
+  },
+  {
+   "cid": 3,
+   "n": 9
+  },
+  {
+   "cid": 4,
+   "n": 10
+  }
+ ],
+ "id": "contemos-colores",
+ "area": "recreo",
+ "tema": "contemos-colores",
+ "tiempo": null
+}

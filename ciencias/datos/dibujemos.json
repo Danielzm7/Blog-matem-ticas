@@ -1,0 +1,33 @@
+{
+ "titulo": "Dibujemos",
+ "grado": "Preescolar a 5º",
+ "mecanica": "lienzo",
+ "grados": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "mundo": "dibujo",
+ "aprendo": "crear con colores y trazos",
+ "minutos": 10,
+ "dificultad": 1,
+ "plantillas": [
+  "sol",
+  "casa",
+  "flor",
+  "pez",
+  "estrella"
+ ],
+ "items": [
+  {
+   "nombre": "Lienzo libre"
+  }
+ ],
+ "id": "dibujemos",
+ "area": "recreo",
+ "tema": "dibujemos",
+ "tiempo": null
+}
