@@ -540,6 +540,60 @@ window.CIENCIAS = {
    "mecanica": "contar",
    "desc": "Cuenta frutas por color.",
    "icono": "🍎"
+  },
+  {
+   "id": "regalos-multiplos",
+   "area": "navidad",
+   "titulo": "Atrapa regalos: múltiplos",
+   "grado": "2º a 5º",
+   "mecanica": "regalos",
+   "desc": "Atrapa los números de la consigna.",
+   "icono": "🎁"
+  },
+  {
+   "id": "regalos-palabras",
+   "area": "navidad",
+   "titulo": "Atrapa regalos: palabras",
+   "grado": "1º a 4º",
+   "mecanica": "regalos",
+   "desc": "Atrapa las palabras de la consigna.",
+   "icono": "🎀"
+  },
+  {
+   "id": "regalos-empezar",
+   "area": "navidad",
+   "titulo": "Atrapa regalos: ¡a empezar!",
+   "grado": "Preescolar y 1º",
+   "mecanica": "regalos",
+   "desc": "Atrapa números sin prisa.",
+   "icono": "🧺"
+  },
+  {
+   "id": "puzzle-navidad",
+   "area": "navidad",
+   "titulo": "Puzzle de Navidad",
+   "grado": "Preescolar a 4º",
+   "mecanica": "puzzle",
+   "desc": "Desliza las fichas y arma la imagen.",
+   "icono": "🧩"
+  },
+  {
+   "id": "puzzle-numeros",
+   "area": "navidad",
+   "titulo": "Puzzle de números",
+   "grado": "1º a 5º",
+   "mecanica": "puzzle",
+   "desc": "Ordena series y tablas.",
+   "icono": "🔢"
+  },
+  {
+   "id": "laminas-polo-norte",
+   "area": "navidad",
+   "titulo": "Láminas de invierno",
+   "grado": "Preescolar a 5º",
+   "mecanica": "laminas",
+   "desc": "Rellena láminas con un toque.",
+   "icono": "🖍️"
   }
  ],
  "piezas": [

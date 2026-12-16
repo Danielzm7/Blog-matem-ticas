@@ -1,0 +1,136 @@
+{
+ "titulo": "Atrapa regalos: palabras",
+ "grado": "1º a 4º",
+ "mecanica": "regalos",
+ "grados": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "mundo": "regalos",
+ "aprendo": "reconocer letras y sonidos en palabras",
+ "minutos": 3,
+ "dificultad": 1,
+ "segundos": 60,
+ "sabias": "la «ll» y la «y» suenan parecido, pero se escriben distinto.",
+ "items": [
+  {
+   "consigna": "Atrapa las palabras con ll",
+   "explica": "La «ll» aparece en palabras como lluvia y calle.",
+   "correctas": [
+    {
+     "t": "lluvia"
+    },
+    {
+     "t": "calle"
+    },
+    {
+     "t": "llave"
+    },
+    {
+     "t": "silla"
+    },
+    {
+     "t": "pollo"
+    },
+    {
+     "t": "estrella"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "yema",
+     "nota": "«yema» se escribe con y."
+    },
+    {
+     "t": "rosa"
+    },
+    {
+     "t": "mesa"
+    },
+    {
+     "t": "casa"
+    }
+   ]
+  },
+  {
+   "consigna": "Atrapa las palabras con ch",
+   "explica": "La «ch» es una sola letra que suena fuerte.",
+   "correctas": [
+    {
+     "t": "chocolate"
+    },
+    {
+     "t": "noche"
+    },
+    {
+     "t": "leche"
+    },
+    {
+     "t": "chimenea"
+    },
+    {
+     "t": "cuchara"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "sopa"
+    },
+    {
+     "t": "nieve"
+    },
+    {
+     "t": "regalo"
+    },
+    {
+     "t": "estrella"
+    }
+   ]
+  },
+  {
+   "consigna": "Atrapa las palabras de Navidad",
+   "explica": "Estas palabras nos recuerdan la Navidad.",
+   "correctas": [
+    {
+     "t": "pesebre"
+    },
+    {
+     "t": "villancico"
+    },
+    {
+     "t": "estrella"
+    },
+    {
+     "t": "regalo"
+    },
+    {
+     "t": "buñuelo"
+    },
+    {
+     "t": "natilla"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "playa",
+     "nota": "La playa no es típica de esta fiesta."
+    },
+    {
+     "t": "bicicleta"
+    },
+    {
+     "t": "escuela"
+    },
+    {
+     "t": "zapato"
+    }
+   ]
+  }
+ ],
+ "id": "regalos-palabras",
+ "area": "navidad",
+ "tema": "regalos-palabras",
+ "tiempo": null
+}

@@ -1,0 +1,93 @@
+{
+ "titulo": "Atrapa regalos: ¡a empezar!",
+ "grado": "Preescolar y 1º",
+ "mecanica": "regalos",
+ "grados": [
+  0,
+  1
+ ],
+ "mundo": "regalos",
+ "aprendo": "reconocer números y colores",
+ "minutos": 3,
+ "dificultad": 0,
+ "sinTiempo": true,
+ "sabias": "los números nos ayudan a contar los regalos.",
+ "items": [
+  {
+   "consigna": "Atrapa el número 3",
+   "explica": "¡Ese es el tres!",
+   "correctas": [
+    {
+     "t": "3"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "1"
+    },
+    {
+     "t": "5"
+    },
+    {
+     "t": "7"
+    },
+    {
+     "t": "9"
+    }
+   ]
+  },
+  {
+   "consigna": "Atrapa los números 1, 2 y 3",
+   "explica": "El 1, el 2 y el 3 son los primeros números.",
+   "correctas": [
+    {
+     "t": "1"
+    },
+    {
+     "t": "2"
+    },
+    {
+     "t": "3"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "6"
+    },
+    {
+     "t": "8"
+    },
+    {
+     "t": "9"
+    }
+   ]
+  },
+  {
+   "consigna": "Atrapa el número 5",
+   "explica": "¡Ese es el cinco!",
+   "correctas": [
+    {
+     "t": "5"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "2"
+    },
+    {
+     "t": "4"
+    },
+    {
+     "t": "8"
+    },
+    {
+     "t": "9"
+    }
+   ]
+  }
+ ],
+ "id": "regalos-empezar",
+ "area": "navidad",
+ "tema": "regalos-empezar",
+ "tiempo": null
+}

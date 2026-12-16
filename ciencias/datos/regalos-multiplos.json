@@ -1,0 +1,160 @@
+{
+ "titulo": "Atrapa regalos: múltiplos",
+ "grado": "2º a 5º",
+ "mecanica": "regalos",
+ "grados": [
+  2,
+  3,
+  4,
+  5
+ ],
+ "mundo": "regalos",
+ "aprendo": "reconocer múltiplos",
+ "minutos": 3,
+ "dificultad": 1,
+ "segundos": 60,
+ "sabias": "los múltiplos de 5 siempre terminan en 0 o en 5.",
+ "items": [
+  {
+   "consigna": "Atrapa los múltiplos de 5",
+   "explica": "Los múltiplos de 5 terminan en 0 o en 5.",
+   "correctas": [
+    {
+     "t": "5"
+    },
+    {
+     "t": "10"
+    },
+    {
+     "t": "15"
+    },
+    {
+     "t": "20"
+    },
+    {
+     "t": "25"
+    },
+    {
+     "t": "30"
+    },
+    {
+     "t": "35"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "7",
+     "nota": "El 7 no es múltiplo de 5: no termina en 0 ni en 5."
+    },
+    {
+     "t": "12",
+     "nota": "El 12 no es múltiplo de 5."
+    },
+    {
+     "t": "18"
+    },
+    {
+     "t": "23"
+    },
+    {
+     "t": "31"
+    }
+   ]
+  },
+  {
+   "consigna": "Atrapa los números pares",
+   "explica": "Los pares terminan en 0, 2, 4, 6 u 8.",
+   "correctas": [
+    {
+     "t": "2"
+    },
+    {
+     "t": "8"
+    },
+    {
+     "t": "14"
+    },
+    {
+     "t": "20"
+    },
+    {
+     "t": "26"
+    },
+    {
+     "t": "32"
+    },
+    {
+     "t": "40"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "3",
+     "nota": "El 3 es impar."
+    },
+    {
+     "t": "9",
+     "nota": "El 9 es impar."
+    },
+    {
+     "t": "15"
+    },
+    {
+     "t": "27"
+    },
+    {
+     "t": "33"
+    }
+   ]
+  },
+  {
+   "consigna": "Atrapa los múltiplos de 3",
+   "explica": "Para saber si es múltiplo de 3, suma sus cifras: debe dar 3, 6, 9...",
+   "correctas": [
+    {
+     "t": "3"
+    },
+    {
+     "t": "6"
+    },
+    {
+     "t": "9"
+    },
+    {
+     "t": "12"
+    },
+    {
+     "t": "15"
+    },
+    {
+     "t": "18"
+    },
+    {
+     "t": "21"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "4",
+     "nota": "El 4 no está en la tabla del 3."
+    },
+    {
+     "t": "10"
+    },
+    {
+     "t": "14"
+    },
+    {
+     "t": "22"
+    },
+    {
+     "t": "25"
+    }
+   ]
+  }
+ ],
+ "id": "regalos-multiplos",
+ "area": "navidad",
+ "tema": "regalos-multiplos",
+ "tiempo": null
+}
