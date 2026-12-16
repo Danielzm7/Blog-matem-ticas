@@ -1,0 +1,42 @@
+{
+ "titulo": "Tarjetas: fiestas y tradiciones",
+ "grado": "3º a 5º",
+ "mecanica": "flash",
+ "fuente": "MinCultura (Colombia) y Patrimonio Cultural Inmaterial de la UNESCO (Carnaval de Barranquilla)",
+ "items": [
+  {
+   "img": "🎭",
+   "frente": "¿En qué ciudad se celebra el Carnaval más grande de la región Caribe?",
+   "atras": "En Barranquilla."
+  },
+  {
+   "img": "🌸",
+   "frente": "¿Qué ciudad celebra la Feria de las Flores?",
+   "atras": "Medellín, en Antioquia."
+  },
+  {
+   "img": "🪗",
+   "frente": "¿Con qué música se relaciona el Festival de la Leyenda Vallenata?",
+   "atras": "Con el vallenato, que se toca con acordeón. Se celebra en Valledupar."
+  },
+  {
+   "img": "🕯️",
+   "frente": "¿Qué son las novenas de aguinaldos?",
+   "atras": "Nueve días de oración y cantos que se hacen antes de la Navidad, del 16 al 24 de diciembre."
+  },
+  {
+   "img": "🎶",
+   "frente": "¿Qué es una tradición?",
+   "atras": "Algo que una comunidad hace desde hace mucho tiempo y se transmite de familia en familia."
+  },
+  {
+   "img": "🥁",
+   "frente": "¿Qué es una fiesta regional?",
+   "atras": "Una celebración propia de una región, con su música, baile, comida y trajes."
+  }
+ ],
+ "id": "flash-fiestas",
+ "area": "sociales",
+ "tema": "flash-fiestas",
+ "tiempo": null
+}

@@ -1,0 +1,76 @@
+{
+ "titulo": "Explotaglobos: la Tierra",
+ "grado": "3º a 5º",
+ "mecanica": "globos",
+ "fuente": "IGAC (Instituto Geográfico Agustín Codazzi) y MinEducación",
+ "items": [
+  {
+   "pista": "Es el continente donde está Colombia.",
+   "correcta": "América",
+   "incorrectas": [
+    "Europa",
+    "Oceanía"
+   ],
+   "explica": "Colombia está en América del Sur."
+  },
+  {
+   "pista": "Es el océano más grande del planeta.",
+   "correcta": "Pacífico",
+   "incorrectas": [
+    "Atlántico",
+    "Índico"
+   ],
+   "explica": "El océano Pacífico es el más grande y baña la costa occidental de Colombia."
+  },
+  {
+   "pista": "Es el mar que baña la costa norte de Colombia.",
+   "correcta": "Mar Caribe",
+   "incorrectas": [
+    "Mar Rojo",
+    "Mar Negro"
+   ],
+   "explica": "En el Caribe están Cartagena y Santa Marta."
+  },
+  {
+   "pista": "Es el movimiento de la Tierra alrededor del Sol.",
+   "correcta": "Traslación",
+   "incorrectas": [
+    "Rotación",
+    "Eclipse"
+   ],
+   "explica": "La traslación dura un año."
+  },
+  {
+   "pista": "Es el movimiento de la Tierra sobre su propio eje, que causa el día y la noche.",
+   "correcta": "Rotación",
+   "incorrectas": [
+    "Traslación",
+    "Marea"
+   ],
+   "explica": "La Tierra da una vuelta sobre sí misma cada día."
+  },
+  {
+   "pista": "Es la línea imaginaria que divide la Tierra en hemisferio norte y sur.",
+   "correcta": "Ecuador",
+   "incorrectas": [
+    "Meridiano",
+    "Polo"
+   ],
+   "explica": "Colombia es un país ecuatorial: el Ecuador pasa muy cerca."
+  },
+  {
+   "pista": "Es el continente más frío, cubierto de hielo.",
+   "correcta": "Antártida",
+   "incorrectas": [
+    "África",
+    "Asia"
+   ],
+   "explica": "La Antártida está en el polo sur."
+  }
+ ],
+ "sabias": "la Tierra tarda 365 días en dar una vuelta alrededor del Sol.",
+ "id": "globos-tierra",
+ "area": "sociales",
+ "tema": "globos-tierra",
+ "tiempo": null
+}

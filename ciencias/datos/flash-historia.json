@@ -1,0 +1,42 @@
+{
+ "titulo": "Tarjetas: historia de Colombia",
+ "grado": "4º a 5º",
+ "mecanica": "flash",
+ "fuente": "MinEducación (DBA de Ciencias Sociales) y Banco de la República (Biblioteca Luis Ángel Arango)",
+ "items": [
+  {
+   "img": "📜",
+   "frente": "¿Qué ocurrió el 20 de julio de 1810?",
+   "atras": "En Santafé de Bogotá se dio el Grito de Independencia."
+  },
+  {
+   "img": "⚔️",
+   "frente": "¿Qué recordamos el 7 de agosto de 1819?",
+   "atras": "La Batalla de Boyacá, un hecho clave de la independencia."
+  },
+  {
+   "img": "🏺",
+   "frente": "Nombra dos pueblos indígenas que vivían en lo que hoy es Colombia antes de 1492.",
+   "atras": "Por ejemplo los muiscas, los tayronas y la cultura de San Agustín."
+  },
+  {
+   "img": "📖",
+   "frente": "¿Qué es la Constitución?",
+   "atras": "La ley más importante del país. Dice qué derechos y deberes tenemos."
+  },
+  {
+   "img": "🗓️",
+   "frente": "¿En qué año se expidió la actual Constitución de Colombia?",
+   "atras": "En 1991."
+  },
+  {
+   "img": "⏳",
+   "frente": "¿Qué es una línea de tiempo?",
+   "atras": "Un dibujo que ordena hechos del pasado según el momento en que ocurrieron."
+  }
+ ],
+ "id": "flash-historia",
+ "area": "sociales",
+ "tema": "flash-historia",
+ "tiempo": null
+}

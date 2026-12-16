@@ -1,0 +1,100 @@
+{
+ "titulo": "Cartas de convivencia",
+ "grado": "Preescolar a 5º",
+ "mecanica": "azar",
+ "fuente": "Ley 1620 de 2013 (convivencia escolar), MinEducación (competencias ciudadanas)",
+ "items": [
+  {
+   "emoji": "😔",
+   "situacion": "En el recreo, un compañero se queda solo y nadie juega con él.",
+   "opciones": [
+    "Lo invito a jugar con nosotros",
+    "Hago como si no lo viera",
+    "Me río de él"
+   ],
+   "mejor": 0,
+   "explica": "Invitar a alguien hace que se sienta parte del grupo."
+  },
+  {
+   "emoji": "🗑️",
+   "situacion": "Encuentras un papel en el piso del patio, pero no es tuyo.",
+   "opciones": [
+    "Lo dejo ahí",
+    "Lo recojo y lo echo a la caneca",
+    "Se lo tiro a otro niño"
+   ],
+   "mejor": 1,
+   "explica": "Cuidar el colegio es tarea de todos, aunque la basura no sea nuestra."
+  },
+  {
+   "emoji": "🙋",
+   "situacion": "Quieres hablar en clase, pero otra persona está hablando.",
+   "opciones": [
+    "Espero mi turno y levanto la mano",
+    "Grito más fuerte",
+    "Me levanto y me voy"
+   ],
+   "mejor": 0,
+   "explica": "Esperar el turno permite que todos se escuchen."
+  },
+  {
+   "emoji": "💧",
+   "situacion": "Ves una llave del baño del colegio goteando.",
+   "opciones": [
+    "La cierro bien o aviso a un adulto",
+    "No me importa",
+    "La abro más"
+   ],
+   "mejor": 0,
+   "explica": "El agua es un recurso valioso y debemos cuidarla."
+  },
+  {
+   "emoji": "🧒",
+   "situacion": "Un compañero nuevo llegó de otra región y habla con un acento distinto.",
+   "opciones": [
+    "Le pregunto de dónde viene y lo escucho",
+    "Imito su forma de hablar para burlarme",
+    "Le digo que se vaya"
+   ],
+   "mejor": 0,
+   "explica": "En Colombia vivimos personas de muchas regiones y todas merecen respeto."
+  },
+  {
+   "emoji": "🗳️",
+   "situacion": "En tu curso van a elegir al personero o personera estudiantil.",
+   "opciones": [
+    "Escucho las propuestas y voto",
+    "Voto por quien me dé un dulce",
+    "No voto y me quejo después"
+   ],
+   "mejor": 0,
+   "explica": "Votar con información es una forma de participar en la democracia escolar."
+  },
+  {
+   "emoji": "🤝",
+   "situacion": "Dos amigos discutieron por un juguete.",
+   "opciones": [
+    "Les propongo turnos para usarlo",
+    "Me quedo con el juguete",
+    "Los dejo peleando"
+   ],
+   "mejor": 0,
+   "explica": "Hablar y ponerse de acuerdo ayuda a resolver los conflictos."
+  },
+  {
+   "emoji": "🚸",
+   "situacion": "Vas a cruzar la calle con un adulto y el semáforo está en rojo para los peatones.",
+   "opciones": [
+    "Esperamos a que cambie",
+    "Corro rápido",
+    "Cruzo sin mirar"
+   ],
+   "mejor": 0,
+   "explica": "Respetar las normas de tránsito nos cuida a todos."
+  }
+ ],
+ "id": "cartas-convivencia",
+ "area": "sociales",
+ "tema": "cartas-convivencia",
+ "tiempo": null
+}

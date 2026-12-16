@@ -395,6 +395,98 @@ window.SOC_PORTADA = {
    ]
   },
   {
+   "id": "ruleta-historia",
+   "t": "Ruleta de Colombia",
+   "m": "historia",
+   "h": "historia",
+   "ap": "repasar Colombia con una ruleta",
+   "d": "Gira y conversa con tu grupo.",
+   "tm": "5 min",
+   "tiles": [
+    "🎡",
+    "🇨🇴",
+    "💬"
+   ],
+   "ic": "rueda",
+   "v": [
+    [
+     "ruleta-colombia",
+     "Girar la ruleta"
+    ]
+   ]
+  },
+  {
+   "id": "tarjetas-estudio",
+   "t": "Tarjetas de estudio",
+   "m": "fiestas",
+   "h": "cultura",
+   "ap": "estudiar fiestas e historia con tarjetas",
+   "d": "Voltea, aprende y repasa.",
+   "tm": "6 min",
+   "tiles": [
+    "🃏",
+    "🎭",
+    "📜"
+   ],
+   "ic": "cartas",
+   "v": [
+    [
+     "flash-fiestas",
+     "Fiestas"
+    ],
+    [
+     "flash-historia",
+     "Historia"
+    ]
+   ]
+  },
+  {
+   "id": "globos-mundo",
+   "t": "Explotaglobos",
+   "m": "mundo",
+   "h": "territorio",
+   "ap": "repasar la Tierra y Colombia reventando globos",
+   "d": "Lee la pista y revienta el globo.",
+   "tm": "5 min",
+   "tiles": [
+    "🎈",
+    "🌎",
+    "🇨🇴"
+   ],
+   "ic": "lupa",
+   "v": [
+    [
+     "globos-tierra",
+     "La Tierra"
+    ],
+    [
+     "globos-colombia",
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "id": "cartas-convivencia",
+   "t": "Cartas de convivencia",
+   "m": "ciudadania",
+   "h": "ciudadania",
+   "ap": "pensar qué hacer en situaciones de convivencia",
+   "d": "Saca una carta y conversa.",
+   "tm": "6 min",
+   "tiles": [
+    "🃏",
+    "🤝",
+    "💧"
+   ],
+   "ic": "balanza",
+   "v": [
+    [
+     "cartas-convivencia",
+     "Sacar cartas"
+    ]
+   ]
+  },
+  {
    "id": "palabras-mundo",
    "t": "Palabras y ruleta",
    "m": "mundo",
@@ -542,6 +634,30 @@ window.SOC_PORTADA = {
   ],
   "fiestas": [
    "Relacionar fiestas con sus ciudades.",
+   "Conversen sobre lo que descubren y pidan que expliquen la respuesta con sus palabras. Relacionen el tema con su barrio, su familia o su región.",
+   "Si el niño o la niña explica la respuesta sin ayuda y la relaciona con un ejemplo de su entorno.",
+   "Un lápiz, papel y, si se puede, un mapa, fotos de la región o algo de la vida diaria."
+  ],
+  "ruleta-historia": [
+   "Repasar Colombia con una ruleta.",
+   "Conversen sobre lo que descubren y pidan que expliquen la respuesta con sus palabras. Relacionen el tema con su barrio, su familia o su región.",
+   "Si el niño o la niña explica la respuesta sin ayuda y la relaciona con un ejemplo de su entorno.",
+   "Un lápiz, papel y, si se puede, un mapa, fotos de la región o algo de la vida diaria."
+  ],
+  "tarjetas-estudio": [
+   "Estudiar fiestas e historia con tarjetas.",
+   "Conversen sobre lo que descubren y pidan que expliquen la respuesta con sus palabras. Relacionen el tema con su barrio, su familia o su región.",
+   "Si el niño o la niña explica la respuesta sin ayuda y la relaciona con un ejemplo de su entorno.",
+   "Un lápiz, papel y, si se puede, un mapa, fotos de la región o algo de la vida diaria."
+  ],
+  "globos-mundo": [
+   "Repasar la Tierra y Colombia reventando globos.",
+   "Conversen sobre lo que descubren y pidan que expliquen la respuesta con sus palabras. Relacionen el tema con su barrio, su familia o su región.",
+   "Si el niño o la niña explica la respuesta sin ayuda y la relaciona con un ejemplo de su entorno.",
+   "Un lápiz, papel y, si se puede, un mapa, fotos de la región o algo de la vida diaria."
+  ],
+  "cartas-convivencia": [
+   "Pensar qué hacer en situaciones de convivencia.",
    "Conversen sobre lo que descubren y pidan que expliquen la respuesta con sus palabras. Relacionen el tema con su barrio, su familia o su región.",
    "Si el niño o la niña explica la respuesta sin ayuda y la relaciona con un ejemplo de su entorno.",
    "Un lápiz, papel y, si se puede, un mapa, fotos de la región o algo de la vida diaria."

@@ -1,0 +1,21 @@
+/* Mecánicas de repaso de Sociales: ruleta, tarjetas flash, cartas al azar y explotaglobos */
+.nr,.nf,.nz,.ng2{max-width:640px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:12px}
+.nr-w{position:relative;width:min(78vw,340px);aspect-ratio:1}.nr-w svg{width:100%;height:100%;filter:drop-shadow(0 4px 0 rgba(32,45,74,.25))}
+.nr-p{position:absolute;top:-8px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:24px solid var(--ink);z-index:2}
+.nr-card{width:100%;min-height:78px;padding:14px 16px;border:2.5px solid var(--ink);border-radius:18px;background:#fff;text-align:center;font:700 clamp(17px,2.4vw,21px) var(--body);color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:8px;justify-content:center}
+.nr-r{display:block;padding:6px 12px;border-radius:12px;background:#E4F8E4;border:2px solid #35B86A;font-weight:800}
+.nf-t{width:100%;min-height:210px;padding:22px;border:2.5px solid var(--ink);border-radius:22px;background:#FFFBEA;box-shadow:0 5px 0 var(--ink);font:800 clamp(20px,3vw,26px) var(--body);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;background-image:repeating-linear-gradient(transparent 0 31px,#cfe3f5 31px 33px)}
+.nf-t.atras{background-color:#E8F6EC}.nf-i{display:flex;flex-direction:column;gap:8px;align-items:center}.nf-i small{font:700 12px var(--body);letter-spacing:.1em;text-transform:uppercase;opacity:.65}.nf-e{font-size:46px}
+.nf-ok{background:#E4F8E4}.nf-re{background:#FFF0D6}
+.nz-mesa{display:flex;gap:14px;width:100%;align-items:stretch}
+.nz-mazo{flex:0 0 70px;border:2.5px solid var(--ink);border-radius:16px;background:repeating-linear-gradient(135deg,#9AA3B2 0 8px,#B7BECB 8px 16px);display:flex;align-items:center;justify-content:center;font-size:34px;color:#fff;box-shadow:0 4px 0 var(--ink)}
+.nz-carta{flex:1;min-height:230px;padding:16px;border:2.5px solid var(--ink);border-radius:20px;background:#FFF4B8;text-align:center;box-shadow:0 5px 0 var(--ink);color:var(--ink);font:600 clamp(16px,2.2vw,19px) var(--body)}
+.nz-carta.gira{animation:nzg .5s ease}@keyframes nzg{from{transform:rotateY(90deg)}to{transform:none}}
+.nz-e{font-size:42px}.nz-s{font-weight:800;margin:6px 0}.nz-q{margin:4px 0;opacity:.75}.nz-op{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.nz-o{min-height:48px;text-align:left}.nz-o.ok{background:#E4F8E4;border-color:#35B86A}.nz-o.otro{background:#FFF0D6}.nz-x{margin:10px 0 0;padding:8px 12px;border-radius:12px;background:#fff;border:2px dashed var(--ink)}
+.ng2-cielo{position:relative;width:100%;height:clamp(300px,52vh,440px);overflow:hidden;border:2.5px solid var(--ink);border-radius:20px;background:linear-gradient(#9ED8F7,#E3F5FF)}
+.ng2-g{position:absolute;top:100%;transform:translate(-50%,0);width:clamp(84px,24vw,120px);aspect-ratio:.82;border:2.5px solid var(--ink);border-radius:50% 50% 48% 48%/58% 58% 42% 42%;background:var(--k);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:6px;font:800 clamp(13px,2.2vw,16px) var(--body);color:#202D4A;box-shadow:inset -8px -8px 0 rgba(0,0,0,.1);line-height:1.1}
+.ng2-g::after{content:"";position:absolute;bottom:-14px;left:50%;width:2px;height:14px;background:var(--ink)}
+.ng2-g.pop{animation:ngp .3s forwards;pointer-events:none}@keyframes ngp{to{transform:translate(-50%,0) scale(1.5);opacity:0}}
+@media(max-width:520px){.nz-mazo{display:none}}
+@media(prefers-reduced-motion:reduce){.nz-carta.gira,.ng2-g.pop{animation:none}.ng2-g.pop{opacity:0}.nr svg g{transition:none!important}}

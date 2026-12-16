@@ -720,6 +720,60 @@ window.CIENCIAS = {
    "mecanica": "diagrama",
    "desc": "Ubica cada región en el esquema del mapa.",
    "icono": "🗺️"
+  },
+  {
+   "id": "ruleta-colombia",
+   "area": "sociales",
+   "titulo": "Ruleta de Colombia",
+   "grado": "2º a 5º",
+   "mecanica": "ruleta",
+   "desc": "Gira y responde preguntas sobre Colombia.",
+   "icono": "🎡"
+  },
+  {
+   "id": "flash-fiestas",
+   "area": "sociales",
+   "titulo": "Tarjetas: fiestas y tradiciones",
+   "grado": "3º a 5º",
+   "mecanica": "flash",
+   "desc": "Estudia las fiestas de Colombia a tu ritmo.",
+   "icono": "🃏"
+  },
+  {
+   "id": "flash-historia",
+   "area": "sociales",
+   "titulo": "Tarjetas: historia de Colombia",
+   "grado": "4º a 5º",
+   "mecanica": "flash",
+   "desc": "Repasa hechos y fechas importantes.",
+   "icono": "🃏"
+  },
+  {
+   "id": "cartas-convivencia",
+   "area": "sociales",
+   "titulo": "Cartas de convivencia",
+   "grado": "Preescolar a 5º",
+   "mecanica": "azar",
+   "desc": "Saca una carta y conversa sobre convivencia.",
+   "icono": "🃏"
+  },
+  {
+   "id": "globos-tierra",
+   "area": "sociales",
+   "titulo": "Explotaglobos: la Tierra",
+   "grado": "3º a 5º",
+   "mecanica": "globos",
+   "desc": "Revienta el globo con la respuesta correcta.",
+   "icono": "🎈"
+  },
+  {
+   "id": "globos-colombia",
+   "area": "sociales",
+   "titulo": "Explotaglobos: Colombia",
+   "grado": "1º a 3º",
+   "mecanica": "globos",
+   "desc": "Globos para repasar lo que sabes de Colombia.",
+   "icono": "🎈"
   }
  ],
  "piezas": [

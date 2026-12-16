@@ -1,0 +1,51 @@
+{
+ "titulo": "Ruleta de Colombia",
+ "grado": "2º a 5º",
+ "mecanica": "ruleta",
+ "fuente": "MinEducación (Estándares básicos de Ciencias Sociales) y Constitución Política de Colombia",
+ "items": [
+  {
+   "emoji": "🇨🇴",
+   "texto": "Cuenta qué colores tiene la bandera de Colombia.",
+   "respuesta": "Amarillo, azul y rojo."
+  },
+  {
+   "emoji": "🗺️",
+   "texto": "Nombra una región natural de Colombia.",
+   "respuesta": "Andina, Caribe, Pacífica, Orinoquía, Amazonía o Insular."
+  },
+  {
+   "emoji": "🎭",
+   "texto": "Menciona una fiesta de la región Caribe.",
+   "respuesta": "El Carnaval de Barranquilla."
+  },
+  {
+   "emoji": "🏛️",
+   "texto": "¿Cuál es la capital de Colombia?",
+   "respuesta": "Bogotá."
+  },
+  {
+   "emoji": "📜",
+   "texto": "¿Qué recordamos el 20 de julio?",
+   "respuesta": "El Grito de Independencia de 1810."
+  },
+  {
+   "emoji": "🏔️",
+   "texto": "¿Cuántas cordilleras tiene la región Andina?",
+   "respuesta": "Tres: Occidental, Central y Oriental."
+  },
+  {
+   "emoji": "🌳",
+   "texto": "Cuenta cómo cuidas el agua en tu casa."
+  },
+  {
+   "emoji": "🏙️",
+   "texto": "¿Cuál es la capital de Antioquia?",
+   "respuesta": "Medellín."
+  }
+ ],
+ "id": "ruleta-colombia",
+ "area": "sociales",
+ "tema": "ruleta-colombia",
+ "tiempo": null
+}

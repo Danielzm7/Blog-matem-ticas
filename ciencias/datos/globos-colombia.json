@@ -1,0 +1,58 @@
+{
+ "titulo": "Explotaglobos: Colombia",
+ "grado": "1º a 3º",
+ "mecanica": "globos",
+ "fuente": "MinEducación (Estándares básicos de Ciencias Sociales) y Constitución Política de Colombia",
+ "items": [
+  {
+   "pista": "Es la capital de Colombia.",
+   "correcta": "Bogotá",
+   "incorrectas": [
+    "Cali",
+    "Medellín"
+   ],
+   "explica": "Bogotá es la capital y está en la región Andina."
+  },
+  {
+   "pista": "Es la ciudad del Carnaval, en el Caribe.",
+   "correcta": "Barranquilla",
+   "incorrectas": [
+    "Pasto",
+    "Leticia"
+   ],
+   "explica": "El Carnaval de Barranquilla se celebra cada año."
+  },
+  {
+   "pista": "Es un símbolo patrio de Colombia.",
+   "correcta": "La bandera",
+   "incorrectas": [
+    "El balón",
+    "El tren"
+   ],
+   "explica": "La bandera, el escudo y el himno son símbolos patrios."
+  },
+  {
+   "pista": "Es la región de la gran selva.",
+   "correcta": "Amazonía",
+   "incorrectas": [
+    "Caribe",
+    "Andina"
+   ],
+   "explica": "La Amazonía está en el sur de Colombia."
+  },
+  {
+   "pista": "Son las dos islas del Caribe que pertenecen a Colombia.",
+   "correcta": "San Andrés y Providencia",
+   "incorrectas": [
+    "Cuba y Haití",
+    "Chile y Perú"
+   ],
+   "explica": "Forman parte de la región Insular."
+  }
+ ],
+ "sabias": "Colombia tiene costas en dos océanos: el Atlántico (Caribe) y el Pacífico.",
+ "id": "globos-colombia",
+ "area": "sociales",
+ "tema": "globos-colombia",
+ "tiempo": null
+}
