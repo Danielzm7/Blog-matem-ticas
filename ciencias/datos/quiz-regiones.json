@@ -1,0 +1,100 @@
+{
+ "titulo": "Preguntas: regiones de Colombia",
+ "grado": "3º a 5º",
+ "mecanica": "quiz",
+ "fuente": "IGAC y Ministerio de Educación Nacional: regiones naturales de Colombia",
+ "items": [
+  {
+   "pregunta": "¿Cuántas cordilleras cruzan la región Andina?",
+   "img": "⛰️",
+   "opciones": [
+    "Tres",
+    "Una",
+    "Cinco"
+   ],
+   "correcta": 0,
+   "explica": "La región Andina tiene las cordilleras Occidental, Central y Oriental."
+  },
+  {
+   "pregunta": "¿En qué región están los Llanos Orientales?",
+   "img": "🐎",
+   "opciones": [
+    "Orinoquía",
+    "Amazonía",
+    "Insular"
+   ],
+   "correcta": 0,
+   "explica": "Los Llanos hacen parte de la región de la Orinoquía."
+  },
+  {
+   "pregunta": "¿Qué región es la de la selva amazónica?",
+   "img": "🌳",
+   "opciones": [
+    "Amazonía",
+    "Caribe",
+    "Andina"
+   ],
+   "correcta": 0,
+   "explica": "La Amazonía es una gran selva en el sur del país."
+  },
+  {
+   "pregunta": "San Andrés y Providencia hacen parte de la región…",
+   "img": "🏝️",
+   "opciones": [
+    "Insular",
+    "Pacífica",
+    "Andina"
+   ],
+   "correcta": 0,
+   "explica": "Las islas del Caribe colombiano forman la región Insular."
+  },
+  {
+   "pregunta": "Cartagena y Santa Marta están en la región…",
+   "img": "🏖️",
+   "opciones": [
+    "Caribe",
+    "Pacífica",
+    "Orinoquía"
+   ],
+   "correcta": 0,
+   "explica": "Ambas ciudades están junto al mar Caribe."
+  },
+  {
+   "pregunta": "Buenaventura está junto al océano…",
+   "img": "🌊",
+   "opciones": [
+    "Pacífico",
+    "Atlántico",
+    "Índico"
+   ],
+   "correcta": 0,
+   "explica": "Buenaventura es el puerto más importante de la costa Pacífica."
+  },
+  {
+   "pregunta": "¿En qué región queda Bogotá?",
+   "img": "🏙️",
+   "opciones": [
+    "Andina",
+    "Caribe",
+    "Amazonía"
+   ],
+   "correcta": 0,
+   "explica": "Bogotá, la capital, está en la región Andina."
+  },
+  {
+   "pregunta": "¿Cuántas regiones naturales tiene Colombia?",
+   "img": "🗺️",
+   "opciones": [
+    "Seis",
+    "Tres",
+    "Diez"
+   ],
+   "correcta": 0,
+   "explica": "Andina, Caribe, Pacífica, Orinoquía, Amazonía e Insular."
+  }
+ ],
+ "id": "quiz-regiones",
+ "area": "sociales",
+ "tema": "quiz-regiones",
+ "tiempo": null
+}

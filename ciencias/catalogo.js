@@ -594,6 +594,132 @@ window.CIENCIAS = {
    "mecanica": "laminas",
    "desc": "Rellena láminas con un toque.",
    "icono": "🖍️"
+  },
+  {
+   "id": "quiz-simbolos-patrios",
+   "area": "sociales",
+   "titulo": "Preguntas: símbolos patrios de Colombia",
+   "grado": "2º a 5º",
+   "mecanica": "quiz",
+   "desc": "Responde y aprende por qué.",
+   "icono": "🇨🇴"
+  },
+  {
+   "id": "quiz-derechos-ninos",
+   "area": "sociales",
+   "titulo": "Preguntas: derechos de los niños",
+   "grado": "1º a 4º",
+   "mecanica": "quiz",
+   "desc": "Responde y aprende por qué.",
+   "icono": "🏫"
+  },
+  {
+   "id": "quiz-regiones",
+   "area": "sociales",
+   "titulo": "Preguntas: regiones de Colombia",
+   "grado": "3º a 5º",
+   "mecanica": "quiz",
+   "desc": "Responde y aprende por qué.",
+   "icono": "⛰️"
+  },
+  {
+   "id": "memoria-capitales",
+   "area": "sociales",
+   "titulo": "Memoria: departamentos y capitales",
+   "grado": "4º y 5º",
+   "mecanica": "memoria",
+   "desc": "Une cada departamento con su capital.",
+   "icono": "🗺️"
+  },
+  {
+   "id": "pareja-oficios",
+   "area": "sociales",
+   "titulo": "¿Con qué trabaja? Oficios y herramientas",
+   "grado": "Preescolar a 2º",
+   "mecanica": "pareja",
+   "desc": "Une cada oficio con su herramienta.",
+   "icono": "🧑‍🔧"
+  },
+  {
+   "id": "pareja-fiestas",
+   "area": "sociales",
+   "titulo": "Fiestas y ciudades de Colombia",
+   "grado": "4º y 5º",
+   "mecanica": "pareja",
+   "desc": "Une cada fiesta con la ciudad donde se celebra.",
+   "icono": "🎉"
+  },
+  {
+   "id": "grupos-campo-ciudad",
+   "area": "sociales",
+   "titulo": "Campo o ciudad",
+   "grado": "1º a 3º",
+   "mecanica": "grupos",
+   "desc": "Clasifica lugares del campo y de la ciudad.",
+   "icono": "🏙️"
+  },
+  {
+   "id": "grupos-transporte",
+   "area": "sociales",
+   "titulo": "Transporte: aire, agua o tierra",
+   "grado": "Preescolar a 2º",
+   "mecanica": "grupos",
+   "desc": "Clasifica los medios de transporte.",
+   "icono": "🚌"
+  },
+  {
+   "id": "grupos-nomadas",
+   "area": "sociales",
+   "titulo": "Nómadas o sedentarios",
+   "grado": "3º a 5º",
+   "mecanica": "grupos",
+   "desc": "Compara cómo vivían los pueblos antiguos.",
+   "icono": "🏕️"
+  },
+  {
+   "id": "secuencia-independencia",
+   "area": "sociales",
+   "titulo": "Línea de tiempo: camino a la independencia",
+   "grado": "3º a 5º",
+   "mecanica": "secuencia",
+   "desc": "Ordena los hechos de la historia.",
+   "icono": "📜"
+  },
+  {
+   "id": "secuencia-mi-dia",
+   "area": "sociales",
+   "titulo": "Orden correcto: mi día",
+   "grado": "Preescolar y 1º",
+   "mecanica": "secuencia",
+   "desc": "Ordena las partes de tu día.",
+   "icono": "🌞"
+  },
+  {
+   "id": "atrapa-transporte",
+   "area": "sociales",
+   "titulo": "Atrapa: medios de transporte",
+   "grado": "Preescolar a 2º",
+   "mecanica": "atrapa",
+   "desc": "Toca solo los transportes de la consigna.",
+   "icono": "🚤"
+  },
+  {
+   "id": "atrapa-ropa-clima",
+   "area": "sociales",
+   "titulo": "Atrapa: ropa para cada clima",
+   "grado": "Preescolar a 2º",
+   "mecanica": "atrapa",
+   "desc": "Toca solo la ropa que corresponde.",
+   "icono": "🧥"
+  },
+  {
+   "id": "diagrama-regiones",
+   "area": "sociales",
+   "titulo": "Mapa: regiones de Colombia",
+   "grado": "3º a 5º",
+   "mecanica": "diagrama",
+   "desc": "Ubica cada región en el esquema del mapa.",
+   "icono": "🗺️"
   }
  ],
  "piezas": [

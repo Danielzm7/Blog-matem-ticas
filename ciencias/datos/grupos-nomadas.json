@@ -1,0 +1,65 @@
+{
+ "titulo": "Nómadas o sedentarios",
+ "grado": "3º a 5º",
+ "mecanica": "grupos",
+ "fuente": "Ministerio de Educación Nacional: poblamiento y primeros pueblos",
+ "grupos": [
+  {
+   "id": "nomada",
+   "nombre": "Nómadas",
+   "emoji": "🏕️"
+  },
+  {
+   "id": "sedentario",
+   "nombre": "Sedentarios",
+   "emoji": "🏘️"
+  }
+ ],
+ "resumen": "Los pueblos nómadas se desplazaban; los sedentarios se quedaron en un lugar para cultivar.",
+ "items": [
+  {
+   "texto": "Se mueven siguiendo a los animales",
+   "emoji": "🦌",
+   "grupo": "nomada"
+  },
+  {
+   "texto": "Viven en tiendas desarmables",
+   "emoji": "⛺",
+   "grupo": "nomada"
+  },
+  {
+   "texto": "Cazan y recolectan frutos",
+   "emoji": "🍓",
+   "grupo": "nomada"
+  },
+  {
+   "texto": "Construyen casas fijas",
+   "emoji": "🏠",
+   "grupo": "sedentario"
+  },
+  {
+   "texto": "Cultivan la tierra",
+   "emoji": "🌽",
+   "grupo": "sedentario"
+  },
+  {
+   "texto": "Forman pueblos",
+   "emoji": "🏘️",
+   "grupo": "sedentario"
+  },
+  {
+   "texto": "Guardan las cosechas",
+   "emoji": "🧺",
+   "grupo": "sedentario"
+  },
+  {
+   "texto": "Cambian de lugar según las estaciones",
+   "emoji": "🧭",
+   "grupo": "nomada"
+  }
+ ],
+ "id": "grupos-nomadas",
+ "area": "sociales",
+ "tema": "grupos-nomadas",
+ "tiempo": null
+}

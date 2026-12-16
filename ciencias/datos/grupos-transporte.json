@@ -1,0 +1,80 @@
+{
+ "titulo": "Transporte: aire, agua o tierra",
+ "grado": "Preescolar a 2º",
+ "mecanica": "grupos",
+ "fuente": "Contenido propio basado en los estándares de Ciencias Sociales (MEN)",
+ "grupos": [
+  {
+   "id": "aire",
+   "nombre": "Aire",
+   "emoji": "☁️"
+  },
+  {
+   "id": "agua",
+   "nombre": "Agua",
+   "emoji": "🌊"
+  },
+  {
+   "id": "tierra",
+   "nombre": "Tierra",
+   "emoji": "🛣️"
+  }
+ ],
+ "resumen": "Los medios de transporte van por el aire, por el agua o por la tierra.",
+ "items": [
+  {
+   "texto": "Avión",
+   "emoji": "✈️",
+   "grupo": "aire"
+  },
+  {
+   "texto": "Helicóptero",
+   "emoji": "🚁",
+   "grupo": "aire"
+  },
+  {
+   "texto": "Globo",
+   "emoji": "🎈",
+   "grupo": "aire"
+  },
+  {
+   "texto": "Barco",
+   "emoji": "🚢",
+   "grupo": "agua"
+  },
+  {
+   "texto": "Lancha",
+   "emoji": "🚤",
+   "grupo": "agua"
+  },
+  {
+   "texto": "Canoa",
+   "emoji": "🛶",
+   "grupo": "agua"
+  },
+  {
+   "texto": "Bus",
+   "emoji": "🚌",
+   "grupo": "tierra"
+  },
+  {
+   "texto": "Bicicleta",
+   "emoji": "🚲",
+   "grupo": "tierra"
+  },
+  {
+   "texto": "Tren",
+   "emoji": "🚆",
+   "grupo": "tierra"
+  },
+  {
+   "texto": "Moto",
+   "emoji": "🏍️",
+   "grupo": "tierra"
+  }
+ ],
+ "id": "grupos-transporte",
+ "area": "sociales",
+ "tema": "grupos-transporte",
+ "tiempo": null
+}

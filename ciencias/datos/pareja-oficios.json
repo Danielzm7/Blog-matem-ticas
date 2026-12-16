@@ -1,0 +1,84 @@
+{
+ "titulo": "¿Con qué trabaja? Oficios y herramientas",
+ "grado": "Preescolar a 2º",
+ "mecanica": "pareja",
+ "grados": [
+  0,
+  1,
+  2
+ ],
+ "sabias": "todos los oficios ayudan a que la comunidad viva mejor.",
+ "fuente": "Contenido propio para el currículo de Ciencias Sociales (MEN)",
+ "items": [
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "👩‍🍳",
+    "texto": "cocinera"
+   },
+   "respuesta": {
+    "texto": "Cuchara",
+    "img": "🥄"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "👨‍⚕️",
+    "texto": "médico"
+   },
+   "respuesta": {
+    "texto": "Estetoscopio",
+    "img": "🩺"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "👩‍🏫",
+    "texto": "maestra"
+   },
+   "respuesta": {
+    "texto": "Tablero",
+    "img": "🧑‍🏫"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "👨‍🌾",
+    "texto": "agricultor"
+   },
+   "respuesta": {
+    "texto": "Azadón",
+    "img": "⛏️"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "👩‍🚒",
+    "texto": "bombera"
+   },
+   "respuesta": {
+    "texto": "Manguera",
+    "img": "🧯"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "🧑‍🔧",
+    "texto": "mecánico"
+   },
+   "respuesta": {
+    "texto": "Llave inglesa",
+    "img": "🔧"
+   }
+  }
+ ],
+ "id": "pareja-oficios",
+ "area": "sociales",
+ "tema": "pareja-oficios",
+ "tiempo": null
+}

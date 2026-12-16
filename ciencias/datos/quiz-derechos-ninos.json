@@ -1,0 +1,100 @@
+{
+ "titulo": "Preguntas: derechos de los niños",
+ "grado": "1º a 4º",
+ "mecanica": "quiz",
+ "fuente": "UNICEF, Convención sobre los Derechos del Niño (1989); Código de Infancia y Adolescencia de Colombia",
+ "items": [
+  {
+   "pregunta": "¿Qué derecho tienes cuando vas al colegio?",
+   "img": "🏫",
+   "opciones": [
+    "Derecho a la educación",
+    "Derecho a no estudiar",
+    "Derecho a mandar"
+   ],
+   "correcta": 0,
+   "explica": "Todos los niños y niñas tienen derecho a estudiar."
+  },
+  {
+   "pregunta": "Si te enfermas, ¿qué derecho te protege?",
+   "img": "🩺",
+   "opciones": [
+    "Derecho a la salud",
+    "Derecho a la tarea",
+    "Derecho a ganar"
+   ],
+   "correcta": 0,
+   "explica": "Tienes derecho a que un médico te cuide."
+  },
+  {
+   "pregunta": "Todos tenemos un nombre que nos identifica. ¿Qué derecho es?",
+   "img": "🪪",
+   "opciones": [
+    "Derecho a un nombre",
+    "Derecho a un premio",
+    "Derecho a un apodo"
+   ],
+   "correcta": 0,
+   "explica": "Tener nombre y nacionalidad es un derecho."
+  },
+  {
+   "pregunta": "Jugar y descansar también es…",
+   "img": "⚽",
+   "opciones": [
+    "Un derecho del niño",
+    "Una pérdida de tiempo",
+    "Un castigo"
+   ],
+   "correcta": 0,
+   "explica": "Los niños y niñas tienen derecho al juego y al descanso."
+  },
+  {
+   "pregunta": "¿Quién debe cuidarte y quererte?",
+   "img": "👨‍👩‍👧",
+   "opciones": [
+    "Tu familia",
+    "Nadie",
+    "Solo tus amigos"
+   ],
+   "correcta": 0,
+   "explica": "Tienes derecho a una familia que te cuide con cariño."
+  },
+  {
+   "pregunta": "Si alguien te trata mal, ¿qué haces?",
+   "img": "🗣️",
+   "opciones": [
+    "Se lo cuento a un adulto de confianza",
+    "Me quedo callado para siempre",
+    "Hago lo mismo"
+   ],
+   "correcta": 0,
+   "explica": "Contar lo que pasa ayuda a protegernos."
+  },
+  {
+   "pregunta": "¿Qué es un deber?",
+   "img": "✅",
+   "opciones": [
+    "Algo que debo hacer para convivir bien",
+    "Un regalo",
+    "Un juego"
+   ],
+   "correcta": 0,
+   "explica": "Los deberes, como respetar y cuidar, equilibran los derechos."
+  },
+  {
+   "pregunta": "¿Cuándo se celebra el Día Universal del Niño?",
+   "img": "🎈",
+   "opciones": [
+    "El 20 de noviembre",
+    "El 1 de enero",
+    "El 31 de octubre"
+   ],
+   "correcta": 0,
+   "explica": "El 20 de noviembre se recuerda la Convención sobre los Derechos del Niño de 1989."
+  }
+ ],
+ "id": "quiz-derechos-ninos",
+ "area": "sociales",
+ "tema": "quiz-derechos-ninos",
+ "tiempo": null
+}

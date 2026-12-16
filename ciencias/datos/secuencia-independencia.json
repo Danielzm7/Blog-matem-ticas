@@ -1,0 +1,33 @@
+{
+ "titulo": "Línea de tiempo: camino a la independencia",
+ "grado": "3º a 5º",
+ "mecanica": "secuencia",
+ "fuente": "Ministerio de Educación Nacional y Archivo General de la Nación",
+ "resumen": "Colombia tiene una historia larga: de los primeros pueblos hasta la Constitución de 1991.",
+ "items": [
+  {
+   "texto": "Pueblos indígenas viven en el territorio (antes de 1492)",
+   "emoji": "🏺"
+  },
+  {
+   "texto": "Llegan los españoles (siglo XVI)",
+   "emoji": "⛵"
+  },
+  {
+   "texto": "Grito de Independencia (20 de julio de 1810)",
+   "emoji": "📣"
+  },
+  {
+   "texto": "Batalla de Boyacá (7 de agosto de 1819)",
+   "emoji": "⚔️"
+  },
+  {
+   "texto": "Nueva Constitución (1991)",
+   "emoji": "📜"
+  }
+ ],
+ "id": "secuencia-independencia",
+ "area": "sociales",
+ "tema": "secuencia-independencia",
+ "tiempo": null
+}

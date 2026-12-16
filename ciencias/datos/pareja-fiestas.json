@@ -1,0 +1,83 @@
+{
+ "titulo": "Fiestas y ciudades de Colombia",
+ "grado": "4º y 5º",
+ "mecanica": "pareja",
+ "grados": [
+  4,
+  5
+ ],
+ "sabias": "Colombia tiene fiestas en todas sus regiones: con música, baile y comida típica.",
+ "fuente": "Ministerio de Cultura de Colombia: fiestas y festivales",
+ "items": [
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "🎭",
+    "texto": "Carnaval de Barranquilla"
+   },
+   "respuesta": {
+    "texto": "Barranquilla",
+    "img": "🏖️"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "🌸",
+    "texto": "Feria de las Flores"
+   },
+   "respuesta": {
+    "texto": "Medellín",
+    "img": "🏔️"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "🪗",
+    "texto": "Festival de la Leyenda Vallenata"
+   },
+   "respuesta": {
+    "texto": "Valledupar",
+    "img": "🌵"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "🎭",
+    "texto": "Carnaval de Negros y Blancos"
+   },
+   "respuesta": {
+    "texto": "Pasto",
+    "img": "⛰️"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "🐎",
+    "texto": "Torneo Internacional del Joropo"
+   },
+   "respuesta": {
+    "texto": "Villavicencio",
+    "img": "🌾"
+   }
+  },
+  {
+   "prompt": {
+    "tipo": "texto",
+    "img": "🥁",
+    "texto": "Festival Petronio Álvarez"
+   },
+   "respuesta": {
+    "texto": "Cali",
+    "img": "🎶"
+   }
+  }
+ ],
+ "id": "pareja-fiestas",
+ "area": "sociales",
+ "tema": "pareja-fiestas",
+ "tiempo": null
+}

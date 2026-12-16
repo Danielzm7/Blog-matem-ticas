@@ -1,0 +1,131 @@
+{
+ "titulo": "Atrapa: medios de transporte",
+ "grado": "Preescolar a 2º",
+ "mecanica": "atrapa",
+ "grados": [
+  0,
+  1,
+  2
+ ],
+ "segundos": 54,
+ "sabias": "en Colombia hay muchos ríos donde se viaja en canoa y lancha.",
+ "items": [
+  {
+   "consigna": "Toca los transportes que van por el agua",
+   "explica": "Barcos, lanchas y canoas se mueven sobre el agua.",
+   "correctas": [
+    {
+     "t": "Barco",
+     "e": "🚢"
+    },
+    {
+     "t": "Lancha",
+     "e": "🚤"
+    },
+    {
+     "t": "Canoa",
+     "e": "🛶"
+    },
+    {
+     "t": "Velero",
+     "e": "⛵"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "Bus",
+     "e": "🚌",
+     "nota": "El bus va por la carretera."
+    },
+    {
+     "t": "Avión",
+     "e": "✈️",
+     "nota": "El avión va por el aire."
+    },
+    {
+     "t": "Bicicleta",
+     "e": "🚲",
+     "nota": "La bicicleta va por tierra."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca los transportes que van por el aire",
+   "explica": "Aviones, helicópteros y globos vuelan.",
+   "correctas": [
+    {
+     "t": "Avión",
+     "e": "✈️"
+    },
+    {
+     "t": "Helicóptero",
+     "e": "🚁"
+    },
+    {
+     "t": "Globo",
+     "e": "🎈"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "Barco",
+     "e": "🚢",
+     "nota": "El barco va por el agua."
+    },
+    {
+     "t": "Moto",
+     "e": "🏍️",
+     "nota": "La moto va por tierra."
+    },
+    {
+     "t": "Tren",
+     "e": "🚆",
+     "nota": "El tren va por rieles en tierra."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca los transportes que van por tierra",
+   "explica": "Los que ruedan sobre calles, caminos o rieles.",
+   "correctas": [
+    {
+     "t": "Bus",
+     "e": "🚌"
+    },
+    {
+     "t": "Bicicleta",
+     "e": "🚲"
+    },
+    {
+     "t": "Tren",
+     "e": "🚆"
+    },
+    {
+     "t": "Moto",
+     "e": "🏍️"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "Lancha",
+     "e": "🚤",
+     "nota": "La lancha va por el agua."
+    },
+    {
+     "t": "Avión",
+     "e": "✈️",
+     "nota": "El avión va por el aire."
+    },
+    {
+     "t": "Canoa",
+     "e": "🛶",
+     "nota": "La canoa va por el agua."
+    }
+   ]
+  }
+ ],
+ "id": "atrapa-transporte",
+ "area": "sociales",
+ "tema": "atrapa-transporte",
+ "tiempo": null
+}

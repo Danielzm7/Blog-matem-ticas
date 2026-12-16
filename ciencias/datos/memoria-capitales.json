@@ -1,0 +1,36 @@
+{
+ "titulo": "Memoria: departamentos y capitales",
+ "grado": "4º y 5º",
+ "mecanica": "memoria",
+ "fuente": "IGAC: división político-administrativa de Colombia",
+ "items": [
+  {
+   "a": "Antioquia",
+   "b": "Medellín"
+  },
+  {
+   "a": "Atlántico",
+   "b": "Barranquilla"
+  },
+  {
+   "a": "Valle del Cauca",
+   "b": "Cali"
+  },
+  {
+   "a": "Bolívar",
+   "b": "Cartagena"
+  },
+  {
+   "a": "Santander",
+   "b": "Bucaramanga"
+  },
+  {
+   "a": "Boyacá",
+   "b": "Tunja"
+  }
+ ],
+ "id": "memoria-capitales",
+ "area": "sociales",
+ "tema": "memoria-capitales",
+ "tiempo": null
+}

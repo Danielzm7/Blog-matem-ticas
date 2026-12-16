@@ -1,0 +1,75 @@
+{
+ "titulo": "Campo o ciudad",
+ "grado": "1º a 3º",
+ "mecanica": "grupos",
+ "fuente": "Contenido propio basado en los estándares de Ciencias Sociales (MEN)",
+ "grupos": [
+  {
+   "id": "campo",
+   "nombre": "Campo",
+   "emoji": "🌾"
+  },
+  {
+   "id": "ciudad",
+   "nombre": "Ciudad",
+   "emoji": "🏙️"
+  }
+ ],
+ "resumen": "En el campo se cultivan alimentos y se crían animales; en la ciudad hay edificios, servicios y mucho movimiento.",
+ "items": [
+  {
+   "texto": "Cultivo de café",
+   "emoji": "☕",
+   "grupo": "campo"
+  },
+  {
+   "texto": "Vaca en el potrero",
+   "emoji": "🐄",
+   "grupo": "campo"
+  },
+  {
+   "texto": "Finca",
+   "emoji": "🏡",
+   "grupo": "campo"
+  },
+  {
+   "texto": "Gallinero",
+   "emoji": "🐔",
+   "grupo": "campo"
+  },
+  {
+   "texto": "Río cristalino",
+   "emoji": "🏞️",
+   "grupo": "campo"
+  },
+  {
+   "texto": "Semáforo",
+   "emoji": "🚦",
+   "grupo": "ciudad"
+  },
+  {
+   "texto": "Edificio alto",
+   "emoji": "🏢",
+   "grupo": "ciudad"
+  },
+  {
+   "texto": "Metro",
+   "emoji": "🚇",
+   "grupo": "ciudad"
+  },
+  {
+   "texto": "Centro comercial",
+   "emoji": "🏬",
+   "grupo": "ciudad"
+  },
+  {
+   "texto": "Hospital grande",
+   "emoji": "🏥",
+   "grupo": "ciudad"
+  }
+ ],
+ "id": "grupos-campo-ciudad",
+ "area": "sociales",
+ "tema": "grupos-campo-ciudad",
+ "tiempo": null
+}

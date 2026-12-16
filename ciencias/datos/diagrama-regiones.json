@@ -1,0 +1,63 @@
+{
+ "titulo": "Mapa: regiones de Colombia",
+ "grado": "3º a 5º",
+ "mecanica": "diagrama",
+ "alt": "Esquema del mapa de Colombia dividido en seis regiones naturales",
+ "svg": "<rect width=\"400\" height=\"280\" fill=\"#DDF1FC\"/><path d=\"M120 40L190 22L250 34L290 60L340 74L352 110L330 140L360 176L338 218L300 246L262 262L228 238L190 244L150 214L116 170L96 124L108 78Z\" fill=\"#FFF1C9\" stroke=\"#202D4A\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M120 40L190 22L250 34L290 60L340 74L330 94L240 80L170 78L110 84Z\" fill=\"#B6E4C6\" stroke=\"#202D4A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M108 78L170 78L176 140L150 214L116 170L96 124Z\" fill=\"#CFE6FF\" stroke=\"#202D4A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M176 140L240 80L330 94L352 110L330 140L290 150L240 158Z\" fill=\"#F7D9A8\" stroke=\"#202D4A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M150 214L176 140L240 158L290 150L360 176L338 218L300 246L262 262L228 238L190 244Z\" fill=\"#9ED8A8\" stroke=\"#202D4A\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"46\" r=\"6\" fill=\"#FFF1C9\" stroke=\"#202D4A\" stroke-width=\"2\"/><circle cx=\"64\" cy=\"62\" r=\"4\" fill=\"#FFF1C9\" stroke=\"#202D4A\" stroke-width=\"2\"/>",
+ "fuente": "Esquema propio basado en las regiones naturales de Colombia (IGAC); no está a escala",
+ "sabias": "Colombia es uno de los países con más variedad de paisajes del mundo.",
+ "items": [
+  {
+   "id": "caribe",
+   "x": 0.45,
+   "y": 0.16,
+   "etiqueta": "Caribe",
+   "pista": "está al norte, junto al mar.",
+   "dato": "En el Caribe hay playas, ciénagas y la Sierra Nevada de Santa Marta."
+  },
+  {
+   "id": "pacifica",
+   "x": 0.3,
+   "y": 0.42,
+   "etiqueta": "Pacífica",
+   "pista": "está al occidente, junto al océano Pacífico.",
+   "dato": "En la región Pacífica llueve mucho y hay selvas y ballenas jorobadas."
+  },
+  {
+   "id": "andina",
+   "x": 0.46,
+   "y": 0.44,
+   "etiqueta": "Andina",
+   "pista": "tiene tres cordilleras.",
+   "dato": "La mayoría de las ciudades grandes están en la región Andina."
+  },
+  {
+   "id": "orinoquia",
+   "x": 0.68,
+   "y": 0.42,
+   "etiqueta": "Orinoquía",
+   "pista": "es la región de los Llanos.",
+   "dato": "En los Llanos hay grandes sabanas y se cría ganado."
+  },
+  {
+   "id": "amazonia",
+   "x": 0.6,
+   "y": 0.74,
+   "etiqueta": "Amazonía",
+   "pista": "es una gran selva al sur.",
+   "dato": "La selva amazónica guarda una enorme variedad de plantas y animales."
+  },
+  {
+   "id": "insular",
+   "x": 0.14,
+   "y": 0.18,
+   "etiqueta": "Insular",
+   "pista": "son islas en el mar.",
+   "dato": "San Andrés y Providencia son islas del Caribe colombiano."
+  }
+ ],
+ "id": "diagrama-regiones",
+ "area": "sociales",
+ "tema": "diagrama-regiones",
+ "tiempo": null
+}

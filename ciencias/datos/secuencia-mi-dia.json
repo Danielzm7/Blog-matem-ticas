@@ -1,0 +1,37 @@
+{
+ "titulo": "Orden correcto: mi día",
+ "grado": "Preescolar y 1º",
+ "mecanica": "secuencia",
+ "fuente": "Contenido propio sobre nociones de tiempo (MEN)",
+ "resumen": "Todos los días siguen un orden: mañana, tarde y noche.",
+ "items": [
+  {
+   "texto": "Me levanto",
+   "emoji": "🌅"
+  },
+  {
+   "texto": "Desayuno",
+   "emoji": "🥣"
+  },
+  {
+   "texto": "Voy al colegio",
+   "emoji": "🎒"
+  },
+  {
+   "texto": "Juego en el recreo",
+   "emoji": "⚽"
+  },
+  {
+   "texto": "Hago mis tareas",
+   "emoji": "✏️"
+  },
+  {
+   "texto": "Me voy a dormir",
+   "emoji": "🌙"
+  }
+ ],
+ "id": "secuencia-mi-dia",
+ "area": "sociales",
+ "tema": "secuencia-mi-dia",
+ "tiempo": null
+}

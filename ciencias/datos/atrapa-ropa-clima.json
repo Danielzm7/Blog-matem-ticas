@@ -1,0 +1,131 @@
+{
+ "titulo": "Atrapa: ropa para cada clima",
+ "grado": "Preescolar a 2º",
+ "mecanica": "atrapa",
+ "grados": [
+  0,
+  1,
+  2
+ ],
+ "segundos": 54,
+ "sabias": "en Colombia hay climas muy distintos: de la playa caliente al páramo frío.",
+ "items": [
+  {
+   "consigna": "Toca la ropa para el frío",
+   "explica": "En lugares fríos, como el páramo, nos abrigamos.",
+   "correctas": [
+    {
+     "t": "Ruana",
+     "e": "🧥"
+    },
+    {
+     "t": "Bufanda",
+     "e": "🧣"
+    },
+    {
+     "t": "Gorro",
+     "e": "🧢"
+    },
+    {
+     "t": "Guantes",
+     "e": "🧤"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "Pantaloneta",
+     "e": "🩳",
+     "nota": "La pantaloneta es para el calor."
+    },
+    {
+     "t": "Sandalias",
+     "e": "🩴",
+     "nota": "Las sandalias son para el calor."
+    },
+    {
+     "t": "Gafas de sol",
+     "e": "🕶️",
+     "nota": "Las gafas de sol son para el sol fuerte."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca la ropa para el calor",
+   "explica": "Ropa liviana y fresca cuando hace calor.",
+   "correctas": [
+    {
+     "t": "Camiseta",
+     "e": "👕"
+    },
+    {
+     "t": "Pantaloneta",
+     "e": "🩳"
+    },
+    {
+     "t": "Sandalias",
+     "e": "🩴"
+    },
+    {
+     "t": "Gafas de sol",
+     "e": "🕶️"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "Bufanda",
+     "e": "🧣",
+     "nota": "La bufanda es para el frío."
+    },
+    {
+     "t": "Guantes",
+     "e": "🧤",
+     "nota": "Los guantes son para el frío."
+    },
+    {
+     "t": "Ruana",
+     "e": "🧥",
+     "nota": "La ruana abriga en el frío."
+    }
+   ]
+  },
+  {
+   "consigna": "Toca lo que usamos cuando llueve",
+   "explica": "Para mojarnos menos usamos ropa que protege del agua.",
+   "correctas": [
+    {
+     "t": "Paraguas",
+     "e": "☂️"
+    },
+    {
+     "t": "Impermeable",
+     "e": "🧥"
+    },
+    {
+     "t": "Botas de caucho",
+     "e": "🥾"
+    }
+   ],
+   "incorrectas": [
+    {
+     "t": "Gafas de sol",
+     "e": "🕶️",
+     "nota": "Las gafas de sol son para el sol."
+    },
+    {
+     "t": "Sandalias",
+     "e": "🩴",
+     "nota": "Las sandalias se mojan."
+    },
+    {
+     "t": "Camiseta",
+     "e": "👕",
+     "nota": "La camiseta no protege de la lluvia."
+    }
+   ]
+  }
+ ],
+ "id": "atrapa-ropa-clima",
+ "area": "sociales",
+ "tema": "atrapa-ropa-clima",
+ "tiempo": null
+}

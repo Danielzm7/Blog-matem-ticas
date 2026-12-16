@@ -1,0 +1,100 @@
+{
+ "titulo": "Preguntas: símbolos patrios de Colombia",
+ "grado": "2º a 5º",
+ "mecanica": "quiz",
+ "fuente": "Símbolos patrios: Ministerio de Educación Nacional y Presidencia de la República de Colombia",
+ "items": [
+  {
+   "pregunta": "¿Qué colores tiene la bandera de Colombia?",
+   "img": "🇨🇴",
+   "opciones": [
+    "Amarillo, azul y rojo",
+    "Verde, blanco y rojo",
+    "Azul, blanco y negro"
+   ],
+   "correcta": 0,
+   "explica": "El amarillo, el azul y el rojo son los colores de la bandera de Colombia."
+  },
+  {
+   "pregunta": "¿Qué ave aparece en el escudo de Colombia?",
+   "img": "🦅",
+   "opciones": [
+    "El cóndor",
+    "El águila real",
+    "La guacamaya"
+   ],
+   "correcta": 0,
+   "explica": "El cóndor de los Andes sostiene una corona de laurel en el escudo."
+  },
+  {
+   "pregunta": "¿Cuál es el árbol nacional de Colombia?",
+   "img": "🌴",
+   "opciones": [
+    "La palma de cera del Quindío",
+    "El roble",
+    "El pino"
+   ],
+   "correcta": 0,
+   "explica": "La palma de cera del Quindío es la más alta del mundo y es árbol nacional."
+  },
+  {
+   "pregunta": "¿Cuál es la flor nacional de Colombia?",
+   "img": "🌺",
+   "opciones": [
+    "La orquídea",
+    "La rosa",
+    "El girasol"
+   ],
+   "correcta": 0,
+   "explica": "La orquídea Cattleya trianae, llamada flor de mayo, es la flor nacional."
+  },
+  {
+   "pregunta": "¿Cuál es el ave nacional de Colombia?",
+   "img": "🦅",
+   "opciones": [
+    "El cóndor de los Andes",
+    "El colibrí",
+    "El loro"
+   ],
+   "correcta": 0,
+   "explica": "El cóndor de los Andes es el ave nacional."
+  },
+  {
+   "pregunta": "¿Cómo se llama la canción que representa a Colombia?",
+   "img": "🎶",
+   "opciones": [
+    "Himno Nacional",
+    "Himno de la Alegría",
+    "Himno del colegio"
+   ],
+   "correcta": 0,
+   "explica": "El Himno Nacional lo cantamos en actos importantes. La letra es de Rafael Núñez y la música de Oreste Sindici."
+  },
+  {
+   "pregunta": "¿Cuántos colores tiene la bandera de Colombia?",
+   "img": "🎨",
+   "opciones": [
+    "Tres",
+    "Dos",
+    "Cuatro"
+   ],
+   "correcta": 0,
+   "explica": "Son tres franjas: amarilla, azul y roja."
+  },
+  {
+   "pregunta": "¿Para qué sirven los símbolos patrios?",
+   "img": "🤝",
+   "opciones": [
+    "Para representar a nuestro país",
+    "Para decorar la casa",
+    "Para jugar en el recreo"
+   ],
+   "correcta": 0,
+   "explica": "Los símbolos patrios nos identifican como colombianos y colombianas."
+  }
+ ],
+ "id": "quiz-simbolos-patrios",
+ "area": "sociales",
+ "tema": "quiz-simbolos-patrios",
+ "tiempo": null
+}
