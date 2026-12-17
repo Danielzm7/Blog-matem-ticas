@@ -423,7 +423,11 @@ document.addEventListener('visibilitychange', function(){ if (!document.hidden) 
 /* ---------- materiales para imprimir (PDF) ---------- */
 /* Para agregar una ficha: crear su función en sociales/pdf/generar-pdfs.js, generar los PDF y añadirla aquí. */
 var IMPRIMIR = [
- {id:'sopa', n:'Sopa de letras', d:'Encuentra las palabras escondidas en la cuadrícula.', ap:'reconocer palabras de la comunidad y de Colombia', tm:'12 min', ed:[6,7,8,9,10], juego:'sopa-sociales', art:['S','O','P','A'], c:'lilac'}
+ {id:'une', n:'Une el oficio con su herramienta', d:'Une a cada persona con la herramienta que usa en su trabajo.', ap:'reconocer los oficios de la comunidad', tm:'8 min', ed:[5,6,7,8], juego:'une-oficios', art:['👩‍🍳','🔨'], c:'sun'},
+ {id:'derechos', n:'Derechos y deberes', d:'Decide si cada frase es un derecho o un deber.', ap:'distinguir mis derechos de mis deberes', tm:'10 min', ed:[6,7,8,9], juego:'quiz-derechos-ninos', art:['D','V'], c:'rose'},
+ {id:'sopa', n:'Sopa de letras', d:'Encuentra las palabras escondidas en la cuadrícula.', ap:'reconocer palabras de la comunidad y de Colombia', tm:'12 min', ed:[6,7,8,9,10], juego:'sopa-sociales', art:['S','O','P','A'], c:'lilac'},
+ {id:'mapa', n:'Mapa mudo de Colombia', d:'Escribe el nombre de las regiones o píntalas.', ap:'ubicar las regiones de Colombia', tm:'12 min', ed:[7,8,9,10], juego:'diagrama-regiones', art:['🗺️','🇨🇴'], c:'mint'},
+ {id:'tiempo', n:'Línea del tiempo para armar', d:'Recorta los hechos y pégalos en orden en la línea.', ap:'ordenar hechos de la historia de Colombia', tm:'15 min', ed:[8,9,10], juego:'secuencia-independencia', art:['1','2','3'], c:'sky'}
 ];
 function imprimirCard(m, e){
   var ok = m.ed.indexOf(e) >= 0, ed = ok ? e : m.ed[0], k = col(m.c);

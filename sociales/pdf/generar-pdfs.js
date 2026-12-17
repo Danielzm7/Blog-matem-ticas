@@ -93,7 +93,57 @@ function sopa(e, v){
 }
 
 
-const FICHAS = {sopa:[sopa,[6,7,8,9,10]]};
+/* ---------- 2. une oficio con su herramienta ---------- */
+const OFI = {
+  1:[['La médica','El estetoscopio'],['La cocinera','La olla'],['El carpintero','El martillo'],['La maestra','El tablero'],['El bombero','La manguera'],['La pintora','El pincel'],['El agricultor','El azadón'],['La conductora','El volante']],
+  2:[['El panadero','El horno'],['La enfermera','El termómetro'],['El pescador','La red'],['La peluquera','Las tijeras'],['El policía','El silbato'],['La veterinaria','La jeringa'],['El zapatero','El cuero'],['La bibliotecaria','Los libros']]
+};
+function une2(e, v){
+  const n = e <= 5 ? 4 : e <= 6 ? 5 : e === 7 ? 6 : 8, par = OFI[v].slice(0, n), r = rng(e * 17 + v), der = shuf(par.map(p => p[1]), r);
+  const h = '<div class="box">Une con una línea a cada persona con la herramienta que usa en su trabajo.</div><div class="two"><div>' + par.map((p, i) => `<div class="pic" style="height:54px"><span class="num">${i + 1}.</span><span class="big" style="font-size:22px">${esc(p[0])}</span></div>`).join('') + '</div><div>' + der.map(w => `<div class="pic" style="height:54px"><span class="big" style="font-size:22px">${esc(w)}</span></div>`).join('') + '</div></div><div class="box" style="margin-top:18px">Piensa: ¿qué oficio te gustaría tener cuando seas grande? Dibújalo aquí abajo.<div style="height:120px"></div></div>';
+  return page('Une el oficio con su herramienta', 'Los oficios de mi comunidad', h, '<ol>' + par.map(p => `<li>${esc(p[0])} → ${esc(p[1])}</li>`).join('') + '</ol>');
+}
+
+/* ---------- 3. mapa mudo de Colombia ---------- */
+const MAPA = require('fs').existsSync(path.join(__dirname, '../../ciencias/datos/diagrama-regiones.json')) ? JSON.parse(require('fs').readFileSync(path.join(__dirname, '../../ciencias/datos/diagrama-regiones.json'), 'utf8')) : null;
+function mapa(e, v){
+  const svgIn = MAPA.svg.replace(/<rect width="400" height="280"[^>]*\/>/, '').replace(/fill="#[0-9A-Fa-f]{3,6}"/g, 'fill="#fff"'),
+    pts = MAPA.items, bank = shuf(pts.map(p => p.etiqueta), rng(e + v * 31));
+  const marks = pts.map((p, i) => `<circle cx="${p.x * 400}" cy="${p.y * 280}" r="11" fill="#fff" stroke="#000" stroke-width="2.5"/><text x="${p.x * 400}" y="${p.y * 280 + 5}" text-anchor="middle" font-family="Arial" font-weight="700" font-size="14">${i + 1}</text>`).join('');
+  const map = `<svg viewBox="0 0 400 280" width="100%" style="border:2px solid #000;border-radius:10px">${svgIn}${marks}</svg>`;
+  const h = v === 1
+    ? `<div class="box">Este es un mapa de Colombia dividido en regiones (es un dibujo sencillo, no está a escala). Escribe el nombre de cada región junto a su número. Ayúdate con el banco de nombres.</div>${map}<div class="bank" style="margin-top:12px">${bank.map(b => `<b style="font-size:16px">${esc(b)}</b>`).join('')}</div>` + pts.map((p, i) => `<div class="row" style="margin:6px 0"><span class="num">${i + 1}.</span><span class="line" style="height:26px"></span></div>`).join('')
+    : `<div class="box">Pinta cada región con un color distinto y escribe el color que usaste. Después, colorea de azul el mar.</div>${map}` + pts.map((p, i) => `<div class="row" style="margin:6px 0"><span class="num">${i + 1}.</span><span style="font-size:15px">Región: ____________________  Color: ____________________</span></div>`).join('');
+  return page('Mapa mudo de Colombia', v === 1 ? 'Escribo el nombre de las regiones' : 'Pinto el mapa por regiones', h, '<ol>' + pts.map(p => `<li>${esc(p.etiqueta)}</li>`).join('') + '</ol><p style="font-size:13px">Fuente: esquema propio basado en las regiones naturales de Colombia (IGAC). No está a escala.</p>');
+}
+
+/* ---------- 4. línea del tiempo para armar ---------- */
+const TIEMPO = {
+  1:[['Los pueblos indígenas viven en el territorio', 'Antes de 1492'],['Llegan los españoles a América', '1492'],['Grito de Independencia en Santafé de Bogotá', '20 de julio de 1810'],['Batalla de Boyacá', '7 de agosto de 1819'],['Se expide la Constitución de Colombia', '1991']],
+  2:[['Los muiscas y los tayronas cultivan y comercian', 'Antes de 1492'],['Se funda Bogotá', '1538'],['Grito de Independencia', '1810'],['Batalla de Boyacá', '1819'],['Constitución Política de Colombia', '1991']]
+};
+function tiempo(e, v){
+  const l = TIEMPO[v], r = rng(e * 19 + v), mez = shuf(l.map((x, i) => i), r);
+  const card = i => `<div style="border:2px dashed #000;border-radius:10px;padding:10px 12px;margin:8px 0"><div style="font-size:12px;color:#444">✂ Recorta</div><b>${esc(l[i][1])}</b><br>${esc(l[i][0])}</div>`;
+  const h = '<div class="box">Recorta las tarjetas, ordénalas de la más antigua a la más reciente y pégalas en la línea del tiempo de la página siguiente.</div>' + mez.map(card).join('');
+  const linea = '<div class="box">Pega aquí las tarjetas en orden.</div><svg width="100%" height="170"><line x1="10" y1="90" x2="98%" y2="90" stroke="#000" stroke-width="3"/>' + l.map((x, i) => `<circle cx="${8 + i * 19}%" cy="90" r="9" fill="#fff" stroke="#000" stroke-width="3"/><text x="${8 + i * 19}%" y="70" text-anchor="middle" font-family="Arial" font-weight="700" font-size="18">${i + 1}</text>`).join('') + '</svg><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px">' + l.map(() => '<div style="border:1.5px solid #000;min-height:120px;border-radius:8px"></div>').join('') + '</div>';
+  const pg1 = page('Línea del tiempo', 'Camino de la historia de Colombia · recorta y ordena', h, null);
+  const pg2 = page('Mi línea del tiempo', 'Pego mis tarjetas en orden', linea, '<ol>' + l.map(x => `<li>${esc(x[1])}: ${esc(x[0])}</li>`).join('') + '</ol><p style="font-size:13px">Fuente: MinEducación (DBA de Ciencias Sociales) y Banco de la República.</p>');
+  return pg1.replace('</body></html>', '') + pg2.slice(pg2.indexOf('<div class="pg">'));
+}
+
+/* ---------- 5. derechos y deberes ---------- */
+const DER = {
+  1:[['Tengo derecho a ir a la escuela.','D'],['Debo respetar a mis compañeros.','V'],['Tengo derecho a jugar y descansar.','D'],['Debo cuidar los útiles y el salón.','V'],['Tengo derecho a tener una familia que me cuide.','D'],['Debo hacer mis tareas.','V'],['Tengo derecho a recibir atención médica.','D'],['Debo cuidar el agua.','V']],
+  2:[['Tengo derecho a un nombre y a una nacionalidad.','D'],['Debo escuchar a los demás.','V'],['Tengo derecho a expresar lo que pienso con respeto.','D'],['Debo llegar puntual al colegio.','V'],['Tengo derecho a ser protegido de todo maltrato.','D'],['Debo cuidar la naturaleza.','V'],['Tengo derecho a tener una buena alimentación.','D'],['Debo obedecer las normas de convivencia.','V']]
+};
+function derechos(e, v){
+  const n = e <= 7 ? 6 : 8, l = shuf(DER[v], rng(e * 23 + v)).slice(0, n);
+  const h = '<div class="box">Lee cada frase y escribe <b>D</b> si es un <b>derecho</b> (algo que me corresponde) o <b>V</b> si es un <b>deber</b> (algo que me toca hacer).</div>' + l.map((x, i) => `<div class="row"><span class="num">${i + 1}.</span><span style="flex:1;font-size:18px">${esc(x[0])}</span><span style="width:44px;height:44px;border:2px solid #000;border-radius:8px"></span></div>`).join('') + '<div class="box" style="margin-top:16px">Escribe un derecho y un deber que tú tengas en tu casa o en tu colegio.<div style="height:90px"></div></div>';
+  return page('Derechos y deberes', 'Mis derechos y mis deberes', h, '<ol>' + l.map(x => `<li>${esc(x[0])} → ${x[1] === 'D' ? 'Derecho' : 'Deber'}</li>`).join('') + '</ol><p style="font-size:13px">Fuente: Convención sobre los Derechos del Niño y Código de la Infancia y la Adolescencia (Colombia).</p>');
+}
+
+const FICHAS = {sopa:[sopa,[6,7,8,9,10]], une:[une2,[5,6,7,8]], mapa:[mapa,[7,8,9,10]], tiempo:[tiempo,[8,9,10]], derechos:[derechos,[6,7,8,9]]};
 (async () => {
   const solo = process.argv[2], b = await chromium.launch(), p = await b.newPage(); let n = 0;
   for (const [id, [fn, eds]] of Object.entries(FICHAS)){
