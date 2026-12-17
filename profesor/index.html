@@ -123,6 +123,24 @@
     </div>
   </section>
 
+  <section id="v-grupos" hidden>
+    <header class="bar"><button class="btn peq" type="button" id="s-salir">← Panel</button><h2 class="e-tit">Estudiantes, grupos e informes</h2>
+      <div class="bar-d"><button class="btn peq pub" type="button" id="s-nuevo">Nuevo grupo</button></div></header>
+    <div class="wrapp t-w">
+      <div class="b-filtros"><label class="e-filtro">Grupo<select id="s-filtro"></select></label>
+        <button class="link peq" type="button" id="s-ren" hidden>Renombrar grupo</button><button class="link peq" type="button" id="s-del" hidden>Eliminar grupo</button></div>
+      <p class="msg" id="s-msg" role="status" hidden></p>
+      <div class="resumen" id="s-resumen"></div>
+      <h3>Estudiantes y evaluación</h3>
+      <p class="sub peq">Cada estudiante es el apodo con el que entró usando un código. La nota y el comentario los ve él mismo al volver a entrar con su código y apodo.</p>
+      <div id="s-est"></div>
+      <div class="b-filtros" id="s-acc" hidden style="margin-top:12px"><button class="btn peq" type="button" id="s-imp">Imprimir informe (PDF)</button><button class="btn peq" type="button" id="s-csv">Descargar Excel (CSV)</button></div>
+      <h3 style="margin-top:28px">Códigos y grupos</h3>
+      <p class="sub peq">Asigna cada código a un grupo; los estudiantes que entren con ese código quedan en ese grupo.</p>
+      <div id="s-cods"></div>
+    </div>
+  </section>
+
   <section class="card" id="v-nodoc" hidden>
     <h1>Sin permiso</h1>
     <p class="sub">Esta cuenta no tiene permisos de docente. Se cerró la sesión.</p>
@@ -136,6 +154,7 @@
 <script src="/js/biblioteca.js"></script>
 <script src="/js/talleres.js"></script>
 <script src="/js/progreso.js"></script>
+<script src="/js/grupos.js"></script>
 <script src="/js/profesor.js"></script>
 </body>
 </html>

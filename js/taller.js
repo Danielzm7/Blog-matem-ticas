@@ -11,7 +11,7 @@
       if (ventana) ventana.location.href = r.data.signedUrl; else location.href = r.data.signedUrl;
     });
   }
-  var CODIGO = '', APODO = '', HECHOS = {};
+  var CODIGO = '', APODO = '', HECHOS = {}, RETRO = null;
   function marcar(id, hecho, btn, d){
     btn.disabled = true;
     sb.rpc('marcar_avance', {p_codigo: CODIGO, p_apodo: APODO, p_item: id, p_hecho: hecho}).then(function(r){
@@ -24,6 +24,8 @@
     $('entrada').hidden = true; $('taller').hidden = false; msg('');
     $('t-who').textContent = APODO ? 'Hola, ' + APODO + '. Lo que marques queda guardado.' : 'Entraste sin apodo: lo que marques aquí no se guardará para la próxima vez.'; 
     $('t-tit').textContent = t.titulo; $('t-des').textContent = t.descripcion || ''; $('t-des').hidden = !t.descripcion;
+    var rb = $('t-retro'); rb.textContent = ''; rb.hidden = !RETRO;
+    if (RETRO) { rb.appendChild(el('b', '', 'Mensaje de tu docente' + (RETRO.nota ? ' · Nota: ' + RETRO.nota : ''))); if (RETRO.comentario) rb.appendChild(el('p', '', RETRO.comentario)); }
     var cont = $('t-items'); cont.textContent = '';
     (t.items || []).forEach(function(i){
       var d = el('article', 'it');
@@ -60,7 +62,7 @@
       if (d.error === 'espera') { msg('Hay muchos intentos. Espera un minuto y vuelve a probar.'); return; }
       try { sessionStorage.setItem('sc_taller_codigo', c); sessionStorage.setItem('sc_taller_apodo', APODO); } catch (_) {}
       CODIGO = c; HECHOS = {};
-      sb.rpc('avances_de', {p_codigo: c, p_apodo: APODO}).then(function(q){ (q.data || []).forEach(function(x){ HECHOS[x] = true; }); mostrar(d); }, function(){ mostrar(d); });
+      sb.rpc('avances_de', {p_codigo: c, p_apodo: APODO}).then(function(q){ (q.data || []).forEach(function(x){ HECHOS[x] = true; }); return sb.rpc('retro_de', {p_codigo: c, p_apodo: APODO}); }).then(function(q){ RETRO = q && q.data; mostrar(d); }, function(){ mostrar(d); });
     }, function(){ $('go').disabled = false; msg('No pudimos conectar. Revisa tu internet.'); });
   }
   if (!window.supabase || !cfg) { msg('No se pudo cargar. Revisa tu conexión.'); return; }

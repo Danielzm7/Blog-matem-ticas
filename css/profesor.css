@@ -92,3 +92,5 @@ input[hidden]{display:none}
 .tabla-w{overflow:auto;background:#fff;border:2.5px solid var(--ink);border-radius:16px}
 .tabla{border-collapse:collapse;width:100%;font-size:15px}.tabla th,.tabla td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
 .tabla th{background:#FFF1C9;position:sticky;top:0}.tabla td.c{text-align:center;color:#1E6B1A;font-weight:800}
+#v-grupos[hidden]{display:none}
+.tabla input.nt{width:70px;min-height:38px;margin:0}.tabla input.cm{min-width:240px;min-height:38px;margin:0}.tabla select{min-height:38px;border:2px solid var(--ink);border-radius:10px;font:inherit;background:#fff}
