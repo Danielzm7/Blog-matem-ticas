@@ -409,7 +409,7 @@ document.addEventListener('click', function(e){
   if ((el = t.closest('[data-rage]'))){ RP.age = +el.dataset.rage; store.set('sc_nat_reto', RP); renderReto(); return; }
   if ((el = t.closest('[data-rlvl]'))){ RP.lvl = +el.dataset.rlvl; store.set('sc_nat_reto', RP); renderReto(); return; }
   if ((el = t.closest('[data-reto]'))){ if (!el.classList.contains('good')) answerReto(el); return; }
-  if ((el = t.closest('[data-medad]'))){ store.set('sc_nat_edad', +el.dataset.medad); renderMateriales(); return; }
+  if ((el = t.closest('[data-medad]'))){ store.set('sc_nat_edad', +el.dataset.medad); renderMateriales(); renderImprimir(); return; }
   if ((el = t.closest('[data-mtipo]'))){ MB.g = el.dataset.mtipo; renderMateriales(); return; }
   if (t.closest('#reset-prog')){ if (confirm('¿Borrar tus semillas, favoritos y mejores resultados de Ciencias naturales en este dispositivo?')){ H = {favs:[], reto:{}, retoK:{}}; saveH(); var mj = store.get('sc_cie_mejor', {}); CAT.forEach(function(j){ delete mj[j.id]; }); store.set('sc_cie_mejor', mj); renderAll(); } return; }
 });
@@ -419,8 +419,36 @@ document.addEventListener('change', function(e){
 document.addEventListener('input', function(e){ if (e.target.id === 'fam-q'){ FAM.q = e.target.value; $('#fam-sel').innerHTML = famOpts(); } });
 addEventListener('storage', function(e){ if (e.key === 'sc_cie_mejor') renderAll(); });
 document.addEventListener('visibilitychange', function(){ if (!document.hidden) renderAll(); });
+/* ---------- materiales para imprimir (PDF) ---------- */
+/* Para agregar una ficha: crear su función en sociales/pdf/generar-pdfs.js, generar los PDF y añadirla aquí. */
+var IMPRIMIR = [
+ {id:'une', n:'Une el animal con su hábitat', d:'Une a cada animal con el lugar donde vive.', ap:'relacionar animales con su hábitat', tm:'8 min', ed:[5,6,7,8], juego:'atrapa-donde-viven', art:['🐟','🌊'], c:'sky'},
+ {id:'planta', n:'Partes de la planta', d:'Escribe el nombre de cada parte de la planta.', ap:'reconocer las partes de la planta', tm:'10 min', ed:[5,6,7,8], juego:'diagrama-planta', art:['🌱','🌸'], c:'mint'},
+ {id:'sopa', n:'Sopa de letras', d:'Encuentra las palabras escondidas en la cuadrícula.', ap:'reconocer palabras de la naturaleza', tm:'12 min', ed:[6,7,8,9,10], juego:'sopa-naturales', art:['S','O','P','A'], c:'lilac'},
+ {id:'ciclo', n:'El ciclo del agua', d:'Ordena los pasos del ciclo del agua y colorea.', ap:'ordenar los pasos del ciclo del agua', tm:'10 min', ed:[7,8,9,10], juego:'secuencia-agua', art:['💧','☁️'], c:'sun'},
+ {id:'observa', n:'Hoja de observación y experimento', d:'Observa, dibuja y escribe lo que descubres.', ap:'observar, anotar y preguntarse', tm:'15 min', ed:[5,6,7,8,9,10], juego:'', art:['🔍','🌿'], c:'rose'}
+];
+function imprimirCard(m, e){
+  var ok = m.ed.indexOf(e) >= 0, ed = ok ? e : m.ed[0], k = col(m.c);
+  var rango = m.ed.length > 1 ? m.ed[0] + ' a ' + m.ed[m.ed.length - 1] + ' años' : m.ed[0] + ' años';
+  var acc = ok
+    ? (m.juego ? '<a class="btn dark" href="/ciencias/jugar/?j=' + m.juego + '">▶ Realizar aquí</a>' : '')
+      + '<div class="pdfs" role="group" aria-label="Descargar PDF para ' + e + ' años"><a class="btn pdfb" href="/naturales/pdf/' + m.id + '-' + e + '-1.pdf" download>⬇ Descargar PDF</a><label class="pdfv">Versión <select data-pdfsel2="' + m.id + '-' + e + '" aria-label="Versión del PDF"><option value="1">1</option><option value="2">2</option></select></label></div>'
+    : '<button class="btn dark" type="button" data-medad="' + ed + '">Ver para ' + ed + ' años</button>';
+  return '<article class="ac' + (ok ? '' : ' otra') + '" style="--t:' + k[0] + ';--c:' + k[1] + '"><div class="art">' + artSvg(m.art, m.c, null, 1).replace('class="sc"', 'class="sc" style="position:absolute;inset:0;width:100%;height:100%"') + '<span class="edtag">' + (ok ? e + ' años' : rango) + '</span></div>'
+    + '<div class="bd"><h3>' + esc(m.n) + '</h3><p>' + esc(m.d) + '</p><p class="aprende"><b>Aprende:</b> ' + esc(m.ap) + '</p><div class="mchips"><span>' + esc(m.tm) + '</span>' + (ok ? '' : '<span>' + rango + '</span>') + '</div><div class="row">' + acc + '</div></div></article>';
+}
+function renderImprimir(){
+  if (!$('#iCards')) return;
+  var e = +store.get('sc_nat_edad', 0); if (!(e >= 5 && e <= 10)) e = 7;
+  var si = IMPRIMIR.filter(function(m){ return m.ed.indexOf(e) >= 0; }), no = IMPRIMIR.filter(function(m){ return m.ed.indexOf(e) < 0; });
+  $('#iRec').innerHTML = 'Para <b>' + e + ' años</b> hay <b>' + si.length + (si.length === 1 ? ' ficha' : ' fichas') + '</b> para imprimir en blanco y negro.';
+  $('#iCards').innerHTML = si.map(function(m){ return imprimirCard(m, e); }).join('') || '<div class="empty">Todavía no hay fichas para esta edad.</div>';
+  $('#iOtras').innerHTML = no.length ? '<div class="mot"><h3>También hay para otras edades</h3><div class="ml2">' + no.map(function(m){ return imprimirCard(m, e); }).join('') + '</div></div>' : '';
+}
+document.addEventListener('change', function(ev){ var s = ev.target.closest && ev.target.closest('[data-pdfsel2]'); if (s){ var a = s.closest('.pdfs').querySelector('.pdfb'); if (a) a.href = '/naturales/pdf/' + s.dataset.pdfsel2 + '-' + s.value + '.pdf'; } });
 
-function renderAll(){ renderCats(); renderFilters(); renderGames(); renderLogros(); renderMateriales(); renderFam(); updateStars(); }
+function renderAll(){ renderCats(); renderFilters(); renderGames(); renderLogros(); renderMateriales(); renderImprimir(); renderFam(); updateStars(); }
 renderHero(); buildWheel(); renderReto(); renderSoon(); renderAll(); initMenu();
 /* totales de cada juego (para calcular las estrellas); no modifica nada */
 (function(){
