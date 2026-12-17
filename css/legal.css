@@ -1,0 +1,27 @@
+/* Páginas informativas: política de privacidad, contacto y sobre nosotros */
+:root{--ink:#202D4A;--ink-2:#4B5878;--cream:#FFFCF8;--line:#EADFD2;--sun:#FFD166;--mint:#6FD36B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,sans-serif}
+.lg-h{background:#fff;border-bottom:2px solid var(--ink)}
+.lg-h .in{max-width:880px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}
+.lg-b{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 18px 'Bricolage Grotesque',Figtree,sans-serif}
+.lg-b img{width:44px;height:44px}
+.lg-n{display:flex;gap:6px;flex-wrap:wrap}
+.lg-n a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.lg-n a:hover,.lg-n a:focus-visible{background:#FFF1C9}
+.lg-n a[aria-current="page"]{background:var(--sun)}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+h1{font:800 clamp(30px,5vw,46px)/1.1 'Bricolage Grotesque',Figtree,sans-serif;margin:0 0 8px;letter-spacing:-.02em}
+h1 mark{background:linear-gradient(transparent 62%,var(--sun) 62%);color:inherit}
+h2{font:800 22px/1.25 'Bricolage Grotesque',Figtree,sans-serif;margin:34px 0 8px}
+p,li{color:#2C3956}
+.fecha{font:500 13px/1 'DM Mono',ui-monospace,monospace;color:var(--ink-2);letter-spacing:.06em;text-transform:uppercase;margin:0 0 24px}
+ul{padding-left:22px}li{margin:6px 0}
+a{color:#1B5FA8}
+.caja{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:20px 22px;box-shadow:0 4px 0 rgba(32,45,74,.14);margin:20px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;font-weight:800;text-decoration:none;border:2px solid var(--ink)}
+.btn.wa{background:#25D366;border-color:var(--ink);color:#0B2A14}
+.pen{background:#FFF1C9;border-radius:6px;padding:1px 6px;font-weight:700}
+.lg-f{border-top:2px solid var(--line);padding:24px 20px;text-align:center;color:var(--ink-2);font-size:14px}
+.lg-f a{margin:0 8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
