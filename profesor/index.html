@@ -82,6 +82,36 @@
     </div>
   </section>
 
+  <section id="v-talleres" hidden>
+    <header class="bar"><button class="btn peq" type="button" id="t-salir">← Panel</button><h2 class="e-tit">Talleres personalizados</h2>
+      <div class="bar-d"><button class="btn peq" type="button" id="t-pap"></button><button class="btn peq pub" type="button" id="t-nuevo">Nuevo taller</button></div></header>
+    <div class="wrapp t-w">
+      <p class="msg" id="t-msg" role="status" hidden></p>
+      <div id="t-lista-w"><div class="b-lista" id="t-lista"></div></div>
+      <div id="t-detalle" hidden>
+        <button class="link" type="button" id="t-volver">← Todos los talleres</button>
+        <div class="t-cols">
+          <div class="campo"><label>Nombre del taller<input id="t-d-tit" type="text" maxlength="120"></label>
+            <label>Descripción para los estudiantes<textarea id="t-d-des" rows="3" maxlength="1000"></textarea></label>
+            <label>Estado<select id="t-d-est"></select></label>
+            <p class="sub peq">Solo los talleres «Publicado» se abren con un código.</p>
+            <button class="btn" type="button" id="t-guardar">Guardar cambios</button></div>
+          <div class="campo"><h3>Actividades</h3><div id="t-items"></div>
+            <h4>Agregar actividad</h4>
+            <label>Título (opcional)<input id="t-i-tit" type="text" maxlength="160"></label>
+            <label>Texto<textarea id="t-i-txt" rows="3" maxlength="4000"></textarea></label><button class="btn peq" type="button" id="t-add-texto">Agregar texto</button>
+            <label>Archivo de la biblioteca<select id="t-arch"></select></label><button class="btn peq" type="button" id="t-add-arch">Agregar archivo</button>
+            <label>Enlace (por ejemplo /matematicas/ o https://…)<input id="t-i-enl" type="text"></label><button class="btn peq" type="button" id="t-add-enl">Agregar enlace</button></div>
+          <div class="campo"><h3>Códigos de acceso</h3><div id="t-cods"></div>
+            <h4>Crear código</h4>
+            <label>Vence el (opcional)<input id="t-c-vence" type="date"></label>
+            <label>Nota (ej. «Grupo 3°A»)<input id="t-c-nota" type="text" maxlength="80"></label>
+            <button class="btn peq pub" type="button" id="t-nuevo-cod">Crear código</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="card" id="v-nodoc" hidden>
     <h1>Sin permiso</h1>
     <p class="sub">Esta cuenta no tiene permisos de docente. Se cerró la sesión.</p>
@@ -93,6 +123,7 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script src="/js/supabase-config.js"></script>
 <script src="/js/biblioteca.js"></script>
+<script src="/js/talleres.js"></script>
 <script src="/js/profesor.js"></script>
 </body>
 </html>

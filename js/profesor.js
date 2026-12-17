@@ -5,12 +5,12 @@
   'use strict';
   var $ = function(id){ return document.getElementById(id); };
   var cfg = window.SEMILLAS_SUPABASE, sb;
-  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-biblio', 'v-nodoc', 'v-carga'];
+  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-biblio', 'v-talleres', 'v-nodoc', 'v-carga'];
   function ver(id){ VISTAS.forEach(function(v){ $(v).hidden = v !== id; }); }
   function msg(el, t){ el.textContent = t || ''; el.hidden = !t; }
   // [icono, nombre, etapa, acción (si ya funciona)]
   var ETAPAS = [
-    ['✏️', 'Gestión de contenidos', 2, 'todo'], ['💲', 'Precios y servicios', 2, 'Servicios y precios'], ['🧩', 'Talleres personalizados', 4], ['🔑', 'Códigos de acceso', 4],
+    ['✏️', 'Gestión de contenidos', 2, 'todo'], ['💲', 'Precios y servicios', 2, 'Servicios y precios'], ['🧩', 'Talleres y códigos', 4, '@talleres'], ['🔑', 'Códigos de acceso', 4, '@talleres'],
     ['👥', 'Estudiantes y grupos', 7], ['📈', 'Seguimiento del progreso', 6], ['📁', 'Biblioteca de archivos', 3, '@biblioteca'], ['🎬', 'Videos y clases', 3, '@video'],
     ['📣', 'Publicaciones y novedades', 9], ['🕘', 'Borradores y versiones', 8], ['📊', 'Informes y estadísticas', 7], ['⚙️', 'Configuración del sitio', 9]
   ];
@@ -23,7 +23,8 @@
     }).join('');
     ver('v-panel'); resumen();
   }
-  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (!b) return; var a = ETAPAS[+b.getAttribute('data-i')][3]; if (a.charAt(0) === '@') { ver('v-biblio'); window.Biblioteca.abrir(sb, a === '@video' ? 'video' : ''); } else abrirEditor(a); });
+  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (!b) return; var a = ETAPAS[+b.getAttribute('data-i')][3]; if (a === '@talleres') { ver('v-talleres'); window.Talleres.abrir(sb); } else if (a.charAt(0) === '@') { ver('v-biblio'); window.Biblioteca.abrir(sb, a === '@video' ? 'video' : ''); } else abrirEditor(a); });
+  $('t-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   $('b-volver2').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   function resumen(){
     Promise.all([sb.from('contenido_pub').select('clave'), sb.from('contenido_bor').select('clave')]).then(function(r){
