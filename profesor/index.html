@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Acceso docente · Semillas de Conocimiento</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Mono:wght@500&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/profesor.css">
+</head>
+<body>
+<main id="app" aria-live="polite">
+  <section class="card login" id="v-login" hidden>
+    <a class="marca" href="/"><img src="/img/icono-blog.png" width="52" height="52" alt=""><span>Semillas de Conocimiento</span></a>
+    <h1>Acceso <mark>docente</mark></h1>
+    <p class="sub">Espacio privado para la profesora. Los estudiantes entran con su código desde la página principal.</p>
+    <form id="f-login" novalidate>
+      <label>Correo<input id="l-mail" type="email" autocomplete="username" required></label>
+      <label>Contraseña<input id="l-pass" type="password" autocomplete="current-password" required></label>
+      <p class="msg" id="l-msg" role="alert" hidden></p>
+      <button class="btn" type="submit" id="l-btn">Entrar</button>
+    </form>
+    <button class="link" type="button" id="b-olvide">Olvidé mi contraseña</button>
+  </section>
+
+  <section class="card login" id="v-nueva" hidden>
+    <h1>Nueva <mark>contraseña</mark></h1>
+    <p class="sub">Escribe una contraseña nueva de al menos 12 caracteres.</p>
+    <form id="f-nueva" novalidate>
+      <label>Contraseña nueva<input id="n-pass" type="password" autocomplete="new-password" minlength="12" required></label>
+      <p class="msg" id="n-msg" role="alert" hidden></p>
+      <button class="btn" type="submit">Guardar contraseña</button>
+    </form>
+  </section>
+
+  <section id="v-panel" hidden>
+    <header class="bar"><a class="marca" href="/"><img src="/img/icono-blog.png" width="40" height="40" alt=""><span>Panel docente</span></a>
+      <div class="bar-d"><span id="p-mail" class="mono"></span><button class="btn peq" type="button" id="b-salir">Cerrar sesión</button></div></header>
+    <div class="wrapp">
+      <h1>¡Hola, <mark>profe</mark>!</h1>
+      <p class="sub">Has entrado correctamente. Esta es la primera etapa: el acceso privado. Las herramientas se activan etapa por etapa.</p>
+      <div class="grid" id="p-grid"></div>
+    </div>
+  </section>
+
+  <section class="card" id="v-nodoc" hidden>
+    <h1>Sin permiso</h1>
+    <p class="sub">Esta cuenta no tiene permisos de docente. Se cerró la sesión.</p>
+    <button class="btn" type="button" id="b-volver">Volver</button>
+  </section>
+
+  <p class="cargando" id="v-carga">Comprobando acceso…</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="/js/supabase-config.js"></script>
+<script src="/js/profesor.js"></script>
+</body>
+</html>
