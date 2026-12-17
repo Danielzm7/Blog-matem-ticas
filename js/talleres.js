@@ -9,9 +9,9 @@
   function aviso(t, ok){ var e = $('t-msg'); e.textContent = t || ''; e.hidden = !t; e.className = 'msg' + (ok ? ' ok' : ''); if (t && ok) setTimeout(function(){ if (e.textContent === t) e.hidden = true; }, 3000); }
   function codigoNuevo(){ var b = new Uint8Array(8), s = '', i; crypto.getRandomValues(b); for (i = 0; i < 8; i++) s += AL[b[i] % AL.length]; return s; }
   function cargar(){
-    return Promise.all([sb.from('talleres').select('*').order('creado_en', {ascending: false}), sb.from('taller_items').select('*').order('orden'), sb.from('codigos').select('*').order('creado_en', {ascending: false}), sb.from('archivos').select('id,nombre,tipo,eliminado_en').order('nombre')]).then(function(r){
+    return Promise.all([sb.from('talleres').select('*').order('creado_en', {ascending: false}), sb.from('taller_items').select('*').order('orden'), sb.from('codigos').select('*').order('creado_en', {ascending: false}), sb.from('archivos').select('id,nombre,tipo,estado,eliminado_en').order('nombre')]).then(function(r){
       var er = r[0].error || r[1].error || r[2].error; if (er) { aviso('No se pudo leer (' + (er.message || '') + '). ¿Ya ejecutaste supabase/04_talleres.sql?'); return; }
-      T = r[0].data; I = r[1].data; C = r[2].data; A = (r[3].data || []).filter(function(a){ return !a.eliminado_en; }); N = {}; A.forEach(function(a){ N[a.id] = a.nombre; });
+      T = r[0].data; I = r[1].data; C = r[2].data; A = (r[3].data || []).filter(function(a){ return !a.eliminado_en; }); N = {}; A.forEach(function(a){ N[a.id] = a.nombre + (a.estado === 'publicado' ? '' : ' — ⚠ el archivo no está «Publicado»: los estudiantes no lo verán'); });
       dibujar();
     });
   }

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi taller · Semillas de Conocimiento</title>
+<meta name="description" content="Escribe tu código para abrir el taller que te preparó tu docente.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://semillasdeconocimiento.com/taller/">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Mono:wght@500&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/css/taller.css">
+</head>
+<body>
+<header class="lg-h"><div class="in">
+  <a class="lg-b" href="/"><img src="/img/icono-blog.png" width="44" height="44" alt="" decoding="async"><span>Semillas de Conocimiento</span></a>
+  <nav class="lg-n" aria-label="Principal"><a href="/">Inicio</a><a href="/taller/" aria-current="page">Mi taller</a></nav>
+</div></header>
+<main>
+  <section id="entrada">
+    <h1>Mi <mark>taller</mark></h1>
+    <p class="sub">Escribe el código que te dio tu docente. No necesitas cuenta ni dar tu nombre.</p>
+    <form id="f" novalidate>
+      <label for="cod">Tu código</label>
+      <input id="cod" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="Por ejemplo: K7M2QX9A" aria-describedby="msg">
+      <p class="msg" id="msg" role="alert" hidden></p>
+      <button class="btn" type="submit" id="go">Abrir mi taller</button>
+    </form>
+  </section>
+  <section id="taller" hidden>
+    <button class="link" type="button" id="otro">← Usar otro código</button>
+    <h1 id="t-tit"></h1>
+    <p class="sub" id="t-des"></p>
+    <div id="t-items"></div>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="/js/supabase-config.js"></script>
+<script src="/js/taller.js"></script>
+</body>
+</html>
