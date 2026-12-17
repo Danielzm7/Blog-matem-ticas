@@ -1112,3 +1112,7 @@ a.fb.fbp{text-decoration:none;color:inherit}
 
 body{background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cg fill-opacity='.32' stroke='none'%3E%3Cpath d='M40 60c18-4 30 8 26 26-18 4-30-8-26-26z' fill='%2383D7BC'/%3E%3Cpath d='M250 110c-10 14-10 24 0 30 10-6 10-16 0-30z' fill='%2359B9E9'/%3E%3Ccircle cx='130' cy='250' r='11' fill='%23FFD66B'/%3E%3Cpath d='M340 250c14-4 24 6 20 20-14 4-24-6-20-20z' fill='%23B7E86B'/%3E%3Cpath d='M70 370c-10 14-10 24 0 30 10-6 10-16 0-30z' fill='%2359B9E9'/%3E%3Ccircle cx='300' cy='380' r='9' fill='%23FF827C'/%3E%3C/g%3E%3C/svg%3E")!important}
 .hdr{background:var(--cream)!important;background-image:none!important}
+
+/* Qué esperar en columna */
+.gg .gi2{display:block}
+.gg .gi2 b,.gg .gi2 p{display:block;width:auto}

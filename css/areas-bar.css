@@ -27,3 +27,4 @@
 @media(max-width:1039px){.hdr .areas .wrap{padding:0 12px;gap:8px}}
 @media(max-width:480px){.hdr .areas .areas-t{display:none}}
 @media(prefers-reduced-motion:reduce){.hdr .areas .areas-n{scroll-behavior:auto}.hdr .areas .areas-n a,.hdr .areas .areas-n a::after{transition:none}.hdr .areas .areas-n a:hover,.hdr .areas .areas-n a:focus-visible{transform:none}}
+.hdr .areas .areas-n a[hidden]{display:none}
