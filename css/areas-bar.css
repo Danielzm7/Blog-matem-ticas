@@ -1,0 +1,29 @@
+/* Barra de áreas (Matemáticas · Español · Naturales · Sociales …).
+   Los colores de cada área se cambian solo aquí, en estas variables. */
+:root{
+  --area-mate:#FF7A59;   /* Matemáticas: coral */
+  --area-esp:#B79CFF;    /* Español: violeta claro */
+  --area-nat:#6FD36B;    /* Naturales: verde hoja */
+  --area-soc:#FFD166;    /* Sociales: amarillo */
+  --area-otra:#C9D3EA;   /* Recreo, Navidad y otras */
+}
+.hdr .areas{position:relative;background:var(--ink,#202D4A);color:#fff}
+.hdr .areas .wrap{display:flex;flex-wrap:nowrap;align-items:center;gap:12px;min-height:54px;padding-top:0;padding-bottom:0}
+.hdr .areas .areas-t{flex:none;font:500 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.18em;text-transform:uppercase;color:#9FB0CC;opacity:1;align-self:center}
+.hdr .areas .areas-n{display:flex;flex:1 1 auto;min-width:0;gap:8px;align-items:center;overflow-x:auto;overflow-y:hidden;padding:4px 2px;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
+.hdr .areas .areas-n::-webkit-scrollbar{display:none}
+.hdr .areas .areas-n a{--c:var(--area-otra);position:relative;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border-radius:999px;background:rgba(255,255,255,.07);color:#fff;font:700 14px/1 var(--body,system-ui,sans-serif);text-decoration:none;white-space:nowrap;overflow:hidden;transition:background-color .18s ease,transform .18s ease,color .18s ease}
+.hdr .areas .areas-n a::after{content:"";position:absolute;left:16px;right:16px;bottom:5px;height:3px;border-radius:3px;background:var(--c);transition:opacity .18s ease}
+.hdr .areas .areas-n a svg{flex:none;width:20px;height:20px;color:var(--c);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hdr .areas .areas-n a.mate{--c:var(--area-mate)}
+.hdr .areas .areas-n a.esp{--c:var(--area-esp)}
+.hdr .areas .areas-n a.nat{--c:var(--area-nat)}
+.hdr .areas .areas-n a.soc{--c:var(--area-soc)}
+.hdr .areas .areas-n a:hover,.hdr .areas .areas-n a:focus-visible{background:rgba(255,255,255,.14);background:color-mix(in srgb,var(--c) 20%,var(--ink,#202D4A));transform:translateY(-2px)}
+.hdr .areas .areas-n a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hdr .areas .areas-n a.on,.hdr .areas .areas-n a[aria-current="page"]{background:var(--c);color:var(--ink,#202D4A);transform:none}
+.hdr .areas .areas-n a.on svg,.hdr .areas .areas-n a[aria-current="page"] svg{color:var(--ink,#202D4A)}
+.hdr .areas .areas-n a.on::after,.hdr .areas .areas-n a[aria-current="page"]::after{opacity:0}
+@media(max-width:1039px){.hdr .areas .wrap{padding:0 12px;gap:8px}}
+@media(max-width:480px){.hdr .areas .areas-t{display:none}}
+@media(prefers-reduced-motion:reduce){.hdr .areas .areas-n{scroll-behavior:auto}.hdr .areas .areas-n a,.hdr .areas .areas-n a::after{transition:none}.hdr .areas .areas-n a:hover,.hdr .areas .areas-n a:focus-visible{transform:none}}
