@@ -5,13 +5,13 @@
   'use strict';
   var $ = function(id){ return document.getElementById(id); };
   var cfg = window.SEMILLAS_SUPABASE, sb;
-  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-nodoc', 'v-carga'];
+  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-biblio', 'v-nodoc', 'v-carga'];
   function ver(id){ VISTAS.forEach(function(v){ $(v).hidden = v !== id; }); }
   function msg(el, t){ el.textContent = t || ''; el.hidden = !t; }
   // [icono, nombre, etapa, acción (si ya funciona)]
   var ETAPAS = [
     ['✏️', 'Gestión de contenidos', 2, 'todo'], ['💲', 'Precios y servicios', 2, 'Servicios y precios'], ['🧩', 'Talleres personalizados', 4], ['🔑', 'Códigos de acceso', 4],
-    ['👥', 'Estudiantes y grupos', 7], ['📈', 'Seguimiento del progreso', 6], ['📁', 'Biblioteca de archivos', 3], ['🎬', 'Videos y clases', 3],
+    ['👥', 'Estudiantes y grupos', 7], ['📈', 'Seguimiento del progreso', 6], ['📁', 'Biblioteca de archivos', 3, '@biblioteca'], ['🎬', 'Videos y clases', 3, '@video'],
     ['📣', 'Publicaciones y novedades', 9], ['🕘', 'Borradores y versiones', 8], ['📊', 'Informes y estadísticas', 7], ['⚙️', 'Configuración del sitio', 9]
   ];
   var user = null;
@@ -23,7 +23,8 @@
     }).join('');
     ver('v-panel'); resumen();
   }
-  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (b) abrirEditor(ETAPAS[+b.getAttribute('data-i')][3]); });
+  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (!b) return; var a = ETAPAS[+b.getAttribute('data-i')][3]; if (a.charAt(0) === '@') { ver('v-biblio'); window.Biblioteca.abrir(sb, a === '@video' ? 'video' : ''); } else abrirEditor(a); });
+  $('b-volver2').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   function resumen(){
     Promise.all([sb.from('contenido_pub').select('clave'), sb.from('contenido_bor').select('clave')]).then(function(r){
       if (r[0].error || r[1].error) { var er = r[0].error || r[1].error; $('p-res').innerHTML = '<p class="msg">No se pudo leer la base de datos (' + (r[0].status || r[1].status || '') + ' ' + (er.code || '') + ' ' + (er.message || '').replace(/</g, '') + '). Si acabas de ejecutar el SQL, espera un minuto y recarga con Ctrl+Shift+R.</p>'; return; }
