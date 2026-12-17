@@ -137,6 +137,10 @@ var MATERIALES = [
  {id:'sopa', n:'Sopa de letras', g:'Palabras', d:'Encuentra las palabras escondidas en la cuadrícula.', ap:'reconocer palabras escritas', tm:'12 min', ed:[6,7,8,9,10]},
  {id:'lectura', n:'Lectura corta con preguntas', g:'Lectura', d:'Un texto corto y preguntas para responder por escrito.', ap:'comprender y responder por escrito', tm:'12 min', ed:[6,7,8,9,10]},
  {id:'oracion', n:'Ordena la oración', g:'Ortografía', d:'Ordena las palabras para formar oraciones.', ap:'escribir oraciones con sentido', tm:'10 min', ed:[6,7,8,9,10]},
+ {id:'rimas', n:'Rimas', g:'Palabras', d:'Une las palabras que suenan igual al final.', ap:'reconocer rimas', tm:'8 min', ed:[5,6,7,8]},
+ {id:'bingo', n:'Bingo de palabras', g:'Palabras', d:'Dos tablas para jugar en familia: escucha, lee y tacha.', ap:'leer palabras con atención', tm:'15 min', ed:[5,6,7,8]},
+ {id:'memoria', n:'Memoria de sílabas', g:'Letras y sonidos', d:'Tarjetas para recortar y encontrar parejas de sílabas.', ap:'reconocer y leer sílabas', tm:'12 min', ed:[5,6,7]},
+ {id:'cuento', n:'Escribo mi cuento', g:'Lectura', d:'Dibuja y escribe un cuento con inicio, nudo y final.', ap:'escribir un texto con sentido', tm:'20 min', ed:[6,7,8,9,10]},
  {id:'vocales', n:'Vocales', g:'Letras y sonidos', d:'Completa palabras con la vocal que falta.', ap:'reconocer las vocales', tm:'8 min', ed:[5,6,7]}
 ];
 var GRUPOS_MAT = ['Letras y sonidos','Palabras','Lectura','Gramática','Ortografía'];

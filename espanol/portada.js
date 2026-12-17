@@ -326,8 +326,8 @@ function renderSoon(){
 var MATGAME = {une:'une-palabra-imagen', silabas:'silaba-faltante-1', sopa:'sopa-animales', lectura:'comprension-animales', oracion:'anagrama-primero', vocales:'une-vocales'};
 var MB = {g:'todas'};
 function mbEdad(){ var e = +store.get('sc_esp_edad', 0); return e >= 5 && e <= 10 ? e : 7; }
-var MAT_ART = {punteadas:['a','b','c'], une:['sol','sol'], silabas:['ma','__'], sopa:['S','O','P','A'], lectura:['Lee','y','di'], oracion:['El','gato','corre'], vocales:['a','e','i']};
-var MAT_COL = {punteadas:'sky', une:'sun', silabas:'mint', sopa:'lilac', lectura:'rose', oracion:'pink', vocales:'sky'};
+var MAT_ART = {punteadas:['a','b','c'], une:['sol','sol'], silabas:['ma','__'], sopa:['S','O','P','A'], lectura:['Lee','y','di'], oracion:['El','gato','corre'], vocales:['a','e','i'], rimas:['sol','col'], bingo:['B','I','N','G','O'], memoria:['ma','me'], cuento:['Había','una','vez']};
+var MAT_COL = {punteadas:'sky', une:'sun', silabas:'mint', sopa:'lilac', lectura:'rose', oracion:'pink', vocales:'sky', rimas:'rose', bingo:'sun', memoria:'mint', cuento:'lilac'};
 function matCard(m, e, otra){
   var ok = m.ed.indexOf(e) >= 0, ed = ok ? e : m.ed[0], k = col(MAT_COL[m.id]);
   var rango = m.ed.length > 1 ? m.ed[0] + ' a ' + m.ed[m.ed.length - 1] + ' años' : m.ed[0] + ' años';

@@ -178,10 +178,51 @@ function vocales(e, v){
   return page('Las vocales', 'Escribo la vocal que falta', h, '<ol>' + items.map(it => `<li>${esc(it.w)}</li>`).join('') + '</ol>');
 }
 
-const FICHAS = {punteadas:[punteadas,[5,6,7]], une:[une,[5,6,7,8]], silabas:[silabas,[5,6,7,8,9]], sopa:[sopa,[6,7,8,9,10]], lectura:[lectura,[6,7,8,9,10]], oracion:[oracion,[6,7,8,9,10]], vocales:[vocales,[5,6,7]]};
+/* ---------- 8. rimas ---------- */
+const RIM = {
+  1:[['sol','farol'],['gato','pato'],['casa','masa'],['luna','cuna'],['pez','vez'],['mar','azar']],
+  2:[['rana','manzana'],['nube','sube'],['flor','dolor'],['pelo','cielo'],['rey','ley'],['botón','corazón']]
+};
+function rimas(e, v){
+  const n = e <= 6 ? 4 : 6, l = RIM[v].slice(0, n), r = rng(e * 31 + v), der = shuf(l.map(p => p[1]), r);
+  const h = '<div class="box">Dos palabras riman cuando suenan igual al final. Une cada palabra con la que rima.</div><div class="two"><div>' + l.map((p, i) => `<div class="pic" style="height:54px"><span class="num">${i + 1}.</span><span class="big">${esc(p[0])}</span></div>`).join('') + '</div><div>' + der.map(w => `<div class="pic" style="height:54px"><span class="big">${esc(w)}</span></div>`).join('') + '</div></div><div class="box" style="margin-top:16px">Escribe tu propia rima:<div class="line" style="margin-top:12px"></div><div class="line" style="margin-top:12px"></div></div>';
+  return page('Rimas', 'Une las palabras que suenan igual al final', h, '<ol>' + l.map(p => `<li>${esc(p[0])} — ${esc(p[1])}</li>`).join('') + '</ol>');
+}
+
+/* ---------- 9. bingo de palabras ---------- */
+const BIN = {
+  1:['sol','luna','casa','gato','pato','mesa','flor','pan','mar','luz','nube','pelota'],
+  2:['perro','libro','silla','taza','dedo','rana','vaca','mano','tren','lápiz','cama','sapo']
+};
+function bingo(e, v){
+  const pool = BIN[v], r = rng(e * 37 + v), tablas = [0, 1].map(k => shuf(pool, rng(e * 37 + v + k * 5)).slice(0, 9));
+  const tab = t => '<table style="border-collapse:collapse;margin:8px auto">' + [0, 1, 2].map(y => '<tr>' + [0, 1, 2].map(x => `<td style="border:2.5px solid #000;width:120px;height:80px;text-align:center;font:700 24px Arial">${esc(t[y * 3 + x])}</td>`).join('') + '</tr>').join('') + '</table>';
+  const h = '<div class="box">Juega con un adulto o con un amigo. Cuando escuchen una palabra de su tabla, la tapan con una ficha o la tachan. ¡Gana quien llene toda la tabla!</div><p><b>Tabla A</b></p>' + tab(tablas[0]) + '<p><b>Tabla B</b></p>' + tab(tablas[1]) + '<div class="box">Para quien dice las palabras: recorta o lee en voz alta estas palabras, una por una.<br><b>' + pool.map(esc).join(' · ') + '</b></div>';
+  return page('Bingo de palabras', 'Escucho, leo y tacho', h, '<p>Palabras para cantar: ' + pool.map(esc).join(', ') + '.</p>');
+}
+
+/* ---------- 10. memoria de sílabas (para recortar) ---------- */
+const MEM = {1:['ma','me','mi','mo','mu','pa','pe','pi'], 2:['sa','se','si','so','su','la','le','li']};
+function memoria(e, v){
+  const l = MEM[v].slice(0, e <= 6 ? 6 : 8), c = shuf(l.concat(l), rng(e * 41 + v));
+  const card = s => `<div style="border:2px dashed #000;border-radius:12px;height:105px;display:grid;place-items:center;font:700 38px Arial">${esc(s)}</div>`;
+  const h = '<div class="box">Recorta las tarjetas por las líneas punteadas. Ponlas boca abajo y busca las parejas que tienen la misma sílaba. Lee en voz alta cada sílaba que encuentres.</div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px">' + c.map(card).join('') + '</div>';
+  return page('Memoria de sílabas', 'Busco las parejas iguales', h, '<p>Sílabas del juego: ' + l.map(esc).join(', ') + '. Cada una aparece dos veces.</p>');
+}
+
+/* ---------- 11. escribo mi cuento ---------- */
+const CUE = {1:['Un gato encuentra una caja misteriosa','El gato, la caja, el patio'], 2:['Una niña descubre una puerta en el árbol','La niña, la puerta, el árbol']};
+function cuento(e, v){
+  const [t, p] = CUE[v], n = e <= 7 ? 3 : 5;
+  const h = `<div class="box">Mira el dibujo que haces y escribe un cuento. Empieza así: <b>${esc(t)}.</b><br>Personajes y lugares: ${esc(p)}.</div><div class="box">Dibujo mi cuento:<div style="height:190px"></div></div><p><b>Inicio · Nudo · Final</b></p>` + Array.from({length:n}, () => '<div class="line" style="margin:14px 0"></div>').join('') + '<div class="row"><b>Título:</b><span class="line"></span></div>';
+  return page('Escribo mi cuento', 'Imagino, dibujo y escribo', h, '<p>No hay una respuesta única. Fíjate en que el cuento tenga inicio, nudo y final, que use mayúscula al comenzar cada oración y punto al terminarla.</p>');
+}
+
+const FICHAS = {punteadas:[punteadas,[5,6,7]], une:[une,[5,6,7,8]], silabas:[silabas,[5,6,7,8,9]], sopa:[sopa,[6,7,8,9,10]], lectura:[lectura,[6,7,8,9,10]], oracion:[oracion,[6,7,8,9,10]], vocales:[vocales,[5,6,7]], rimas:[rimas,[5,6,7,8]], bingo:[bingo,[5,6,7,8]], memoria:[memoria,[5,6,7]], cuento:[cuento,[6,7,8,9,10]]};
 (async () => {
-  const b = await chromium.launch(), p = await b.newPage(); let n = 0;
+  const solo = process.argv[2], b = await chromium.launch(), p = await b.newPage(); let n = 0;
   for (const [id, [fn, eds]] of Object.entries(FICHAS)){
+    if (solo && solo !== id) continue;
     for (const e of eds) for (const v of [1, 2]){
       await p.setContent(fn(e, v), {waitUntil:'load'});
       await p.pdf({path: path.join(OUT, `${id}-${e}-${v}.pdf`), format:'A4', printBackground:true, margin:{top:'14mm', bottom:'14mm', left:'14mm', right:'14mm'}}); n++;
