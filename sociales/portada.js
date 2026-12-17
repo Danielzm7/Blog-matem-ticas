@@ -429,3 +429,16 @@ renderHero(); buildWheel(); renderReto(); renderSoon(); renderAll(); initMenu();
 })();
 window.SocialesPortada = {estado: function(){ return {filtros: JSON.parse(JSON.stringify(F)), tarjetas: filtered().length, semillas: totalSemillas()}; }};
 })();
+
+/* Videos y exploración libre: se muestran solo cuando hay contenido real.
+   Mientras todas las tarjetas sean «Próximamente», se ocultan las secciones y sus enlaces. Para volver a mostrarlas: OCULTAR_PROXIMAMENTE = false. */
+(function(){
+  var OCULTAR_PROXIMAMENTE = true;
+  if (!OCULTAR_PROXIMAMENTE) return;
+  [['videos', 'vl'], ['libre', 'free']].forEach(function(p){
+    var cont = document.getElementById(p[1]); if (!cont) return;
+    var hay = cont.querySelector('.vc:not(.soon), .fr:not(.soon)'); if (hay) return;
+    var sec = document.getElementById(p[0]); if (sec) sec.hidden = true;
+    document.querySelectorAll('a[href="#' + p[0] + '"]').forEach(function(a){ a.hidden = true; a.style.display = 'none'; });
+  });
+})();
