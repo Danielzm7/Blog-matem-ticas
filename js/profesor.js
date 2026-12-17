@@ -5,14 +5,14 @@
   'use strict';
   var $ = function(id){ return document.getElementById(id); };
   var cfg = window.SEMILLAS_SUPABASE, sb;
-  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-biblio', 'v-talleres', 'v-progreso', 'v-grupos', 'v-nodoc', 'v-carga'];
+  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-biblio', 'v-talleres', 'v-progreso', 'v-grupos', 'v-versiones', 'v-nodoc', 'v-carga'];
   function ver(id){ VISTAS.forEach(function(v){ $(v).hidden = v !== id; }); }
   function msg(el, t){ el.textContent = t || ''; el.hidden = !t; }
   // [icono, nombre, etapa, acción (si ya funciona)]
   var ETAPAS = [
     ['✏️', 'Gestión de contenidos', 2, 'todo'], ['💲', 'Precios y servicios', 2, 'Servicios y precios'], ['🧩', 'Talleres y códigos', 4, '@talleres'], ['🔑', 'Códigos de acceso', 4, '@talleres'],
     ['👥', 'Estudiantes y grupos', 7, '@grupos'], ['📈', 'Seguimiento del progreso', 6, '@progreso'], ['📁', 'Biblioteca de archivos', 3, '@biblioteca'], ['🎬', 'Videos y clases', 3, '@video'],
-    ['📣', 'Publicaciones y novedades', 9], ['🕘', 'Borradores y versiones', 8], ['📊', 'Informes y estadísticas', 7, '@grupos'], ['⚙️', 'Configuración del sitio', 9]
+    ['📣', 'Publicaciones y novedades', 9], ['🕘', 'Borradores y versiones', 8, '@versiones'], ['📊', 'Informes y estadísticas', 7, '@grupos'], ['⚙️', 'Configuración del sitio', 9]
   ];
   var user = null;
   function panel(u){
@@ -22,11 +22,13 @@
       return '<div class="tile off" aria-disabled="true"><span class="ic" aria-hidden="true">' + e[0] + '</span><b>' + e[1] + '</b><small>Se activa en la etapa ' + e[2] + '</small></div>';
     }).join('');
     ver('v-panel'); resumen();
+    sb.from('ajustes').select('valor').eq('clave', 'dias_papelera').then(function(r){ var n = r.data && r.data[0] ? parseInt(r.data[0].valor, 10) : 30; window.SC_DIAS = n > 0 ? n : 30; });
   }
-  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (!b) return; var a = ETAPAS[+b.getAttribute('data-i')][3]; if (a === '@grupos') { ver('v-grupos'); window.Grupos.abrir(sb); } else if (a === '@progreso') { ver('v-progreso'); window.Progreso.abrir(sb); } else if (a === '@talleres') { ver('v-talleres'); window.Talleres.abrir(sb); } else if (a.charAt(0) === '@') { ver('v-biblio'); window.Biblioteca.abrir(sb, a === '@video' ? 'video' : ''); } else abrirEditor(a); });
+  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (!b) return; var a = ETAPAS[+b.getAttribute('data-i')][3]; if (a === '@versiones') { ver('v-versiones'); window.Versiones.abrir(sb, abrirEditor); } else if (a === '@grupos') { ver('v-grupos'); window.Grupos.abrir(sb); } else if (a === '@progreso') { ver('v-progreso'); window.Progreso.abrir(sb); } else if (a === '@talleres') { ver('v-talleres'); window.Talleres.abrir(sb); } else if (a.charAt(0) === '@') { ver('v-biblio'); window.Biblioteca.abrir(sb, a === '@video' ? 'video' : ''); } else abrirEditor(a); });
   $('t-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   $('g-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   $('s-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
+  $('v-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   $('b-volver2').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   function resumen(){
     Promise.all([sb.from('contenido_pub').select('clave'), sb.from('contenido_bor').select('clave')]).then(function(r){
@@ -119,6 +121,7 @@
     var p = Promise.resolve({});
     if (subir.length) p = p.then(function(){ return sb.from('contenido_pub').upsert(subir); });
     p = p.then(function(r){ if (r.error) return r; return quitar.length ? sb.from('contenido_pub').delete().in('clave', quitar) : {}; });
+    p = p.then(function(r){ if (r.error) return r; var hist = ks.map(function(k){ var b = E.bor[k], c = ef(k); return {tipo: 'contenido', ref: k, datos: {valor: b.valor, visible: b.visible !== false, etiqueta: c ? c.etiqueta : k}, nota: 'Publicado'}; }); return sb.from('versiones').insert(hist).then(function(){ return {}; }, function(){ return {}; }); });
     p.then(function(r){ if (r.error) return r; return sb.from('contenido_bor').delete().in('clave', ks); }).then(function(r){
       if (r && r.error) { emsg('No se pudo publicar: ' + r.error.message); guardadoTxt('Error al publicar'); contar(); return; }
       cargarDb(); guardadoTxt('Publicado ✓');

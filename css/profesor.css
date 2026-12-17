@@ -94,3 +94,4 @@ input[hidden]{display:none}
 .tabla th{background:#FFF1C9;position:sticky;top:0}.tabla td.c{text-align:center;color:#1E6B1A;font-weight:800}
 #v-grupos[hidden]{display:none}
 .tabla input.nt{width:70px;min-height:38px;margin:0}.tabla input.cm{min-width:240px;min-height:38px;margin:0}.tabla select{min-height:38px;border:2px solid var(--ink);border-radius:10px;font:inherit;background:#fff}
+#v-versiones[hidden]{display:none}

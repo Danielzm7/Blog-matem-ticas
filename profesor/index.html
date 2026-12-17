@@ -76,7 +76,7 @@
         <div class="b-filtros"><label class="vh">Buscar<input id="b-buscar" type="search" placeholder="Buscar por nombre…"></label>
           <label class="vh">Tipo<select id="b-tipo"><option value="">Todos los tipos</option><option value="pdf">PDF</option><option value="imagen">Imágenes</option><option value="video">Videos</option><option value="documento">Documentos Word</option><option value="presentacion">Presentaciones</option><option value="otro">Otros</option></select></label></div>
         <p class="msg" id="b-msg" role="status" hidden></p>
-        <p class="sub" id="b-sub" hidden>Los archivos de la papelera se borran para siempre a los 30 días.</p>
+        <p class="sub" id="b-sub" hidden>Los archivos de la papelera se borran para siempre pasado el tiempo configurado en «Borradores y versiones».</p>
         <div class="b-lista" id="b-lista"></div>
       </div>
     </div>
@@ -141,6 +141,19 @@
     </div>
   </section>
 
+  <section id="v-versiones" hidden>
+    <header class="bar"><button class="btn peq" type="button" id="v-salir">← Panel</button><h2 class="e-tit">Borradores y versiones</h2><div></div></header>
+    <div class="wrapp t-w">
+      <p class="msg" id="v-msg" role="status" hidden></p>
+      <div class="t-cols">
+        <div class="campo"><h3>Borradores pendientes</h3><p class="sub peq">Cambios de texto guardados que aún no se ven en el sitio.</p><div id="v-bor"></div></div>
+        <div class="campo"><h3>Historial de textos publicados</h3><label>Texto<select id="v-clave"></select></label><div id="v-hc"></div></div>
+        <div class="campo"><h3>Versiones de talleres</h3><label>Taller<select id="v-tsel"></select></label><div id="v-ht"></div></div>
+        <div class="campo"><h3>Papelera</h3><label>Guardar lo eliminado durante<select id="v-dias"><option value="7">7 días</option><option value="15">15 días</option><option value="30">30 días</option><option value="60">60 días</option><option value="90">90 días</option></select></label><div id="v-pap"></div></div>
+      </div>
+    </div>
+  </section>
+
   <section class="card" id="v-nodoc" hidden>
     <h1>Sin permiso</h1>
     <p class="sub">Esta cuenta no tiene permisos de docente. Se cerró la sesión.</p>
@@ -155,6 +168,7 @@
 <script src="/js/talleres.js"></script>
 <script src="/js/progreso.js"></script>
 <script src="/js/grupos.js"></script>
+<script src="/js/versiones.js"></script>
 <script src="/js/profesor.js"></script>
 </body>
 </html>

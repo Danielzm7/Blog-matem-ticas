@@ -70,7 +70,9 @@
     });
     $('t-guardar').addEventListener('click', function(){
       var t = porT(sel), n = $('t-d-tit').value.trim(); if (!n) { aviso('El taller necesita un nombre.'); return; }
-      sb.from('talleres').update({titulo: n.slice(0, 120), descripcion: $('t-d-des').value.slice(0, 1000), estado: $('t-d-est').value}).eq('id', sel).then(function(r){ if (ok(r, 'Cambios guardados.')) cargar(); });
+      var dat = {titulo: n.slice(0, 120), descripcion: $('t-d-des').value.slice(0, 1000), estado: $('t-d-est').value};
+      var its = I.filter(function(i){ return i.taller_id === sel; }).sort(function(x, y){ return x.orden - y.orden; }).map(function(i){ return {tipo: i.tipo, titulo: i.titulo, contenido: i.contenido, archivo_id: i.archivo_id, orden: i.orden}; });
+      sb.from('talleres').update(dat).eq('id', sel).then(function(r){ if (!ok(r)) return; return sb.from('versiones').insert({tipo: 'taller', ref: sel, datos: Object.assign({items: its}, dat), nota: 'Guardado'}).then(function(){ aviso('Cambios guardados (queda una versión para recuperar).', true); cargar(); }); });
     });
     $('t-add-texto').addEventListener('click', function(){ agregar('texto'); });
     $('t-add-arch').addEventListener('click', function(){ agregar('archivo'); });
