@@ -95,6 +95,7 @@ function artSvg(tiles, colKey, ic, seed){
   return s + '</svg>';
 }
 function mascotE(mood, size){
+  if (window.mascotaHero) return mascotaHero('espanol', size, mood || 'happy');
   mood = mood || 'happy';
   var eyes = {
     happy:'<circle cx="47" cy="52" r="5.5" fill="' + INK + '"/><circle cx="73" cy="52" r="5.5" fill="' + INK + '"/><circle cx="49" cy="50" r="1.8" fill="#fff"/><circle cx="75" cy="50" r="1.8" fill="#fff"/>',

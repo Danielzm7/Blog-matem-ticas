@@ -95,6 +95,7 @@ function artSvg(tiles, colKey, ic, seed){
   return s + '</svg>';
 }
 function mascotE(mood, size){
+  if (window.mascotaHero) return mascotaHero('sociales', size, mood || 'happy');
   mood = mood || 'happy';
   var eyes = {
     happy:'<circle cx="47" cy="52" r="5.5" fill="' + INK + '"/><circle cx="73" cy="52" r="5.5" fill="' + INK + '"/><circle cx="49" cy="50" r="1.8" fill="#fff"/><circle cx="75" cy="50" r="1.8" fill="#fff"/>',
@@ -242,7 +243,7 @@ function genReto(day, age, lvl){
   var dn = dayNum(), tipo = TIPOS[dn % 4], idx = Math.floor(dn / 4) % 4, base = age <= 6 ? 0 : age <= 8 ? 1 : 2, el = Math.max(0, Math.min(2, base + lvl - 1)), r = rng(dn * 31 + age * 7 + lvl), R = D.RET;
   if (tipo === 'pregunta'){
     var p = R.pregunta[el][idx], o = shuffled([p[1], p[2], p[3]], r);
-    return {tipo:'pregunta', et:'Pregunta del día', q:p[0], opts:o, ok:p[1], vis:'<div class="evis"><b>🔬</b></div>', pista:'Piensa en lo que has visto en la naturaleza o en tu casa.', bien:'¡Muy bien! ' + p[4]};
+    return {tipo:'pregunta', et:'Pregunta del día', q:p[0], opts:o, ok:p[1], vis:'<div class="evis"><b>🗺️</b></div>', pista:'Piensa en lo que sabes de Colombia, de tu barrio o de tu casa.', bien:'¡Muy bien! ' + p[4]};
   }
   if (tipo === 'adivinanza'){
     var a = R.adivinanza[el][idx], cor = a[1][a[2]], oo = shuffled(a[1], r);
