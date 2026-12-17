@@ -39,8 +39,26 @@
       <div class="bar-d"><span id="p-mail" class="mono"></span><button class="btn peq" type="button" id="b-salir">Cerrar sesión</button></div></header>
     <div class="wrapp">
       <h1>¡Hola, <mark>profe</mark>!</h1>
-      <p class="sub">Has entrado correctamente. Esta es la primera etapa: el acceso privado. Las herramientas se activan etapa por etapa.</p>
+      <p class="sub">Elige qué quieres hacer. Las herramientas en gris se activan en las próximas etapas.</p>
+      <div class="resumen" id="p-res" aria-live="polite"></div>
       <div class="grid" id="p-grid"></div>
+    </div>
+  </section>
+
+  <section id="v-editor" hidden>
+    <header class="bar"><button class="btn peq" type="button" id="e-volver">← Panel</button>
+      <h2 class="e-tit">Gestión de contenidos</h2>
+      <div class="bar-d"><span class="guardado mono" id="e-estado" role="status"></span>
+        <button class="btn peq" type="button" id="e-descartar">Descartar borradores</button>
+        <button class="btn peq pub" type="button" id="e-publicar">Publicar cambios</button></div></header>
+    <div class="e-tabs" role="tablist"><button type="button" role="tab" id="t-ed" aria-selected="true">Editar</button><button type="button" role="tab" id="t-vp" aria-selected="false">Vista previa</button></div>
+    <div class="e-cols">
+      <div class="e-lista" id="e-lista" aria-label="Textos editables">
+        <label class="e-filtro">Sección<select id="e-grupo"></select></label>
+        <p class="msg" id="e-msg" role="alert" hidden></p>
+        <div id="e-campos"></div>
+      </div>
+      <div class="e-prev"><iframe id="e-iframe" title="Vista previa de la página de inicio"></iframe></div>
     </div>
   </section>
 
