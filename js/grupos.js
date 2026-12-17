@@ -32,13 +32,18 @@
     var f = filas(), prom = f.length ? Math.round(f.reduce(function(s, x){ return s + x.pct; }, 0) / f.length) : 0;
     $('s-resumen').innerHTML = '<div class="num"><b>' + f.length + '</b><span>estudiantes</span></div><div class="num"><b>' + prom + '%</b><span>avance promedio</span></div><div class="num"><b>' + f.filter(function(x){ return x.pct === 100; }).length + '</b><span>terminaron su taller</span></div>';
     $('s-est').innerHTML = f.length ? '<div class="tabla-w"><table class="tabla"><thead><tr><th>Estudiante</th><th>Grupo</th><th>Taller</th><th>Avance</th><th>Nota</th><th>Comentario para el estudiante</th><th></th></tr></thead><tbody>' + f.map(function(x){
-      return '<tr data-c="' + x.codigo_id + '" data-a="' + esc(x.apodo) + '"><td>' + (esc(x.apodo) || '<i>(sin apodo)</i>') + '</td><td>' + esc(x.grupo) + '</td><td>' + esc(x.taller) + '</td><td><b>' + x.pct + '%</b></td><td><input class="nt" type="text" maxlength="10" value="' + esc(x.nota) + '" aria-label="Nota"></td><td><input class="cm" type="text" maxlength="500" value="' + esc(x.com) + '" aria-label="Comentario"></td><td><button type="button" class="link peq">Guardar</button></td></tr>'; }).join('') + '</tbody></table></div>' : '<p class="sub vacio">Aún no hay estudiantes con avance en este grupo.</p>';
+      return '<tr data-c="' + x.codigo_id + '" data-a="' + esc(x.apodo) + '"><td>' + (esc(x.apodo) || '<i>(sin apodo)</i>') + '</td><td>' + esc(x.grupo) + '</td><td>' + esc(x.taller) + '</td><td><b>' + x.pct + '%</b></td><td><input class="nt" type="text" maxlength="10" value="' + esc(x.nota) + '" aria-label="Nota"></td><td><input class="cm" type="text" maxlength="500" value="' + esc(x.com) + '" aria-label="Comentario"></td><td><button type="button" class="link peq" data-a="g">Guardar</button> <button type="button" class="link peq" data-a="c"' + (x.pct === 100 ? '' : ' disabled title="Disponible cuando el estudiante completa el 100%"') + '>Certificado</button></td></tr>'; }).join('') + '</tbody></table></div>' : '<p class="sub vacio">Aún no hay estudiantes con avance en este grupo.</p>';
     $('s-acc').hidden = !f.length;
   }
   function informe(){
     var f = filas(), g = filtro === 'todos' ? 'Todos los grupos' : gnom(filtro === 'sin' ? null : filtro), w = window.open('', '_blank'); if (!w) { msg('Permite las ventanas emergentes para imprimir el informe.'); return; }
     var prom = f.length ? Math.round(f.reduce(function(s, x){ return s + x.pct; }, 0) / f.length) : 0;
     w.document.write('<!doctype html><meta charset="utf-8"><title>Informe de progreso</title><style>body{font:15px/1.5 Arial,sans-serif;color:#202D4A;margin:28px}h1{font-size:22px;margin:0}table{border-collapse:collapse;width:100%;margin-top:14px}th,td{border:1px solid #999;padding:6px 8px;text-align:left;font-size:13px;vertical-align:top}th{background:#FFF1C9}@media print{button{display:none}}</style><h1>Semillas de Conocimiento · Informe de progreso</h1><p>' + esc(g) + ' · ' + new Date().toLocaleDateString('es-CO') + ' · ' + f.length + ' estudiantes · avance promedio ' + prom + '%</p><button onclick="print()">Imprimir o guardar como PDF</button><table><tr><th>Estudiante</th><th>Grupo</th><th>Taller</th><th>Avance</th><th>Nota</th><th>Comentario</th></tr>' + f.map(function(x){ return '<tr><td>' + (esc(x.apodo) || '(sin apodo)') + '</td><td>' + esc(x.grupo) + '</td><td>' + esc(x.taller) + '</td><td>' + x.pct + '%</td><td>' + esc(x.nota) + '</td><td>' + esc(x.com) + '</td></tr>'; }).join('') + '</table>');
+    w.document.close();
+  }
+  function certificado(cid, apodo){
+    var f = filas().filter(function(x){ return x.codigo_id === cid && x.apodo === apodo; })[0]; if (!f) return; var w = window.open('', '_blank'); if (!w) { msg('Permite las ventanas emergentes para ver el certificado.'); return; }
+    w.document.write('<!doctype html><meta charset="utf-8"><title>Certificado</title><style>@page{size:landscape;margin:12mm}body{margin:0;font-family:Georgia,serif;color:#202D4A;text-align:center}.m{border:10px double #202D4A;margin:14px;padding:40px 30px;min-height:560px;display:flex;flex-direction:column;justify-content:center;gap:14px}h1{font-size:44px;margin:0}h2{font-size:38px;margin:0;color:#B3261E}p{font-size:20px;margin:0}button{margin:10px}@media print{button{display:none}}</style><button onclick="print()">Imprimir o guardar como PDF</button><div class="m"><p>🌱 Semillas de Conocimiento</p><h1>Certificado de logro</h1><p>Se reconoce a</p><h2>' + (esc(f.apodo) || 'Estudiante') + '</h2><p>por completar con éxito el taller</p><p><b>' + esc(f.taller) + '</b></p><p>' + new Date().toLocaleDateString('es-CO', {dateStyle: 'long'}) + '</p><p>Sharon Sánchez, docente</p></div>');
     w.document.close();
   }
   function csv(){
@@ -67,6 +72,7 @@
     });
     $('s-est').addEventListener('click', function(e){
       var b = e.target.closest('button'); if (!b) return; var tr = b.closest('tr');
+      if (b.getAttribute('data-a') === 'c') { certificado(tr.getAttribute('data-c'), tr.getAttribute('data-a')); return; }
       sb.from('evaluaciones').upsert({codigo_id: tr.getAttribute('data-c'), apodo: tr.getAttribute('data-a'), nota: tr.querySelector('.nt').value.trim().slice(0, 10), comentario: tr.querySelector('.cm').value.trim().slice(0, 500), actualizado_en: new Date().toISOString()}, {onConflict: 'codigo_id,apodo'}).then(function(r){
         if (r.error) { msg('No se pudo guardar: ' + r.error.message); return; } cargar().then(function(){ msg('Evaluación guardada. El estudiante la verá al entrar con su código y apodo.', true); });
       });

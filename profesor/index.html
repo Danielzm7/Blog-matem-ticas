@@ -154,6 +154,28 @@
     </div>
   </section>
 
+  <section id="v-extras" hidden>
+    <header class="bar"><button class="btn peq" type="button" id="x-salir">← Panel</button><h2 class="e-tit">Anuncios y planeador</h2><div></div></header>
+    <div class="wrapp t-w">
+      <p class="msg" id="x-msg" role="status" hidden></p>
+      <div class="t-cols">
+        <div class="campo"><h3>Anuncios para estudiantes</h3><p class="sub peq">Se muestran en «Mi taller» (/taller/) cuando están publicados.</p><div id="x-an"></div>
+          <h4>Nuevo anuncio</h4>
+          <label>Título<input id="x-an-t" type="text" maxlength="100"></label>
+          <label>Mensaje<textarea id="x-an-x" rows="3" maxlength="600"></textarea></label>
+          <label>Mostrar desde (opcional)<input id="x-an-pr" type="date"></label>
+          <label>Dejar de mostrar el (opcional)<input id="x-an-ve" type="date"></label>
+          <button class="btn peq pub" type="button" id="x-an-add">Crear anuncio</button></div>
+        <div class="campo"><h3>Planeador de clases</h3><div id="x-pl"></div>
+          <h4>Nueva tarea</h4>
+          <label>Fecha<input id="x-pl-f" type="date"></label>
+          <label>Qué vas a hacer<input id="x-pl-t" type="text" maxlength="120"></label>
+          <label>Notas (opcional)<textarea id="x-pl-n" rows="2" maxlength="600"></textarea></label>
+          <button class="btn peq pub" type="button" id="x-pl-add">Agregar al planeador</button></div>
+      </div>
+    </div>
+  </section>
+
   <section class="card" id="v-nodoc" hidden>
     <h1>Sin permiso</h1>
     <p class="sub">Esta cuenta no tiene permisos de docente. Se cerró la sesión.</p>
@@ -169,6 +191,7 @@
 <script src="/js/progreso.js"></script>
 <script src="/js/grupos.js"></script>
 <script src="/js/versiones.js"></script>
+<script src="/js/extras.js"></script>
 <script src="/js/profesor.js"></script>
 </body>
 </html>

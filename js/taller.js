@@ -67,6 +67,10 @@
   }
   if (!window.supabase || !cfg) { msg('No se pudo cargar. Revisa tu conexión.'); return; }
   sb = window.supabase.createClient(cfg.url, cfg.clave, {auth: {persistSession: false, autoRefreshToken: false, detectSessionInUrl: false}});
+  sb.rpc('anuncios_publicos').then(function(r){
+    var l = r && r.data; if (!l || !l.length) return; var box = $('avisos'); box.hidden = false; box.textContent = '';
+    l.slice(0, 5).forEach(function(a){ var d = el('div', 'aviso'); d.appendChild(el('b', '', a.titulo)); if (a.texto) d.appendChild(el('p', '', a.texto)); box.appendChild(d); });
+  }, function(){});
   $('f').addEventListener('submit', function(e){ e.preventDefault(); entrar($('cod').value); });
   $('otro').addEventListener('click', function(){ try { sessionStorage.removeItem('sc_taller_codigo'); } catch (_) {} $('taller').hidden = true; $('entrada').hidden = false; $('cod').value = ''; $('cod').focus(); });
   try { $('apo').value = sessionStorage.getItem('sc_taller_apodo') || ''; } catch (_) {}
