@@ -3,6 +3,7 @@
 const {chromium} = require('playwright');
 const path = require('path');
 const OUT = __dirname;
+const C = require('../../tools/pdf-comun.js');
 
 /* ---------- utilidades ---------- */
 function rng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -32,13 +33,13 @@ h1{font-size:26px;margin:0 0 4px}
 .grid td.m{background:#ccc}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .pic{display:flex;align-items:center;gap:10px;margin:10px 0}
-.pic svg{width:58px;height:58px}
+.pic svg{width:70px;height:70px}
 .dot{margin:6px 0}
 `;
 function page(titulo, sub, cuerpo, resp){
   const foot = '<div class="ft"><span>Semillas de Conocimiento · Español</span><span>semillasdeconocimiento.com/espanol/</span></div>';
-  return `<html><head><meta charset="utf-8"><style>${CSS}</style></head><body>
-<div class="pg"><h1>${esc(titulo)}</h1><p class="sub">${esc(sub)}</p><div class="dat"><span>Nombre:</span><span style="flex:.5">Fecha:</span></div>${cuerpo}${foot}</div>
+  return `<html><head><meta charset="utf-8"><style>${CSS}${C.CSS_EXTRA}</style></head><body>
+<div class="pg"><div class="hd"><div><h1>${esc(titulo)}</h1><p class="sub">${esc(sub)}</p></div><div class="art">${C.ilustra(titulo)}</div></div><div class="dat"><span>Nombre:</span><span style="flex:.5">Fecha:</span></div>${cuerpo}${foot}</div>
 ${resp ? `<div class="pg ans"><h1>Para quien acompaña: respuestas</h1><p class="sub">${esc(titulo)}</p>${resp}${foot}</div>` : ''}</body></html>`;
 }
 
@@ -58,6 +59,7 @@ const ICON = {
   libro:`<svg viewBox="0 0 64 64" ${S}><path d="M8 12h20a4 4 0 0 1 4 4v38a4 4 0 0 0-4-4H8zM56 12H36a4 4 0 0 0-4 4v38a4 4 0 0 1 4-4h20z"/></svg>`,
   pelota:`<svg viewBox="0 0 64 64" ${S}><circle cx="32" cy="32" r="24"/><path d="M8 32h48M32 8c-12 12-12 36 0 48M32 8c12 12 12 36 0 48"/></svg>`
 };
+Object.assign(ICON, {sol:C.DIB.sol, casa:C.DIB.casa, árbol:C.DIB.arbol, flor:C.DIB.flor, pez:C.DIB.pez, estrella:C.DIB.estrella, corazón:C.DIB.corazon, libro:C.DIB.libro});
 const ICON_NAMES = Object.keys(ICON);
 
 /* ---------- 1. letras punteadas ---------- */
@@ -218,7 +220,40 @@ function cuento(e, v){
   return page('Escribo mi cuento', 'Imagino, dibujo y escribo', h, '<p>No hay una respuesta única. Fíjate en que el cuento tenga inicio, nudo y final, que use mayúscula al comenzar cada oración y punto al terminarla.</p>');
 }
 
-const FICHAS = {punteadas:[punteadas,[5,6,7]], une:[une,[5,6,7,8]], silabas:[silabas,[5,6,7,8,9]], sopa:[sopa,[6,7,8,9,10]], lectura:[lectura,[6,7,8,9,10]], oracion:[oracion,[6,7,8,9,10]], vocales:[vocales,[5,6,7]], rimas:[rimas,[5,6,7,8]], bingo:[bingo,[5,6,7,8]], memoria:[memoria,[5,6,7]], cuento:[cuento,[6,7,8,9,10]]};
+/* ---------- 12. crucigrama ---------- */
+const CRU = {
+  1:[['sol','Brilla en el cielo durante el día'],['luna','Sale de noche'],['escuela','Lugar donde estudias'],['libro','Tiene páginas para leer'],['amigo','Persona con quien juegas'],['mariposa','Insecto con alas de colores'],['palabra','Se forma con letras']],
+  2:[['arbol','Tiene tronco y hojas'],['familia','Papá, mamá, hermanos y abuelos'],['jardin','Lugar lleno de flores'],['perro','Animal que ladra'],['cuaderno','Escribes en él'],['lapiz','Con él dibujas y escribes'],['nube','Está en el cielo y puede traer lluvia']]
+};
+function crucigrama(e, v){
+  const n = e <= 7 ? 5 : e === 8 ? 6 : 7;
+  let r = null; for (let sd = 1; sd < 40; sd++){ const t = C.crucigrama(CRU[v].slice(0, n).map(x => ({w: x[0], clue: x[1]})), sd * 7 + e); if (!r || (t.completo && (!r.completo || t.W * t.H < r.W * r.H))) r = t; }
+  const h = '<div class="box">Lee las pistas y escribe cada palabra en su lugar, una letra en cada casilla. Las palabras se escriben sin tilde.</div>' + r.tabla(false) + `<div class="two"><div><b>Horizontales →</b><ul style="list-style:none;padding:0">${r.pistas('h')}</ul></div><div><b>Verticales ↓</b><ul style="list-style:none;padding:0">${r.pistas('v')}</ul></div></div>`;
+  return page('Crucigrama', v === 1 ? 'Palabras de mi día' : 'Palabras de mi casa y mi escuela', h, r.tabla(true));
+}
+
+/* ---------- 13. laberinto de letras ---------- */
+function laberinto(e, v){
+  const N = {5:6, 6:7, 7:8, 8:9}[e], letras = v === 1 ? 'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ'.split('') : ['A','E','I','O','U'];
+  const m = C.laberinto(N, e * 11 + v, letras);
+  const h = `<div class="box">Ayuda a llegar a la salida. Sigue las letras en este orden: <b>${v === 1 ? 'A, B, C, D… (el abecedario)' : 'A, E, I, O, U (las vocales), una y otra vez'}</b>. Pasa solo por las casillas que van en orden y no atravieses las paredes.</div>` + m.mk(false);
+  return page('Laberinto de letras', 'Sigo el camino de las letras', h, '<p>El camino correcto pasa por: ' + m.letrasCamino + '.</p>' + m.mk(true));
+}
+
+/* ---------- 14. pinta por letras ---------- */
+const PIX = {
+  1:{n:'una casa', g:['..........','....aa....','...aaaa...','..aaaaaa..','.aaaaaaaa.','.eeeeeeee.','.eooeeooe.','.eooeeooe.','.eeeiieee.','uuuuiiuuuu'], k:{a:'rojo', e:'amarillo', o:'azul', i:'café', u:'verde'}},
+  2:{n:'una flor', g:['...oooo...','..oooooo..','.oooeeooo.','.oooeeooo.','..oooooo..','...oooo...','....ii....','..uu.ii.uu','...uuiiuu.','....ii....'], k:{o:'rosado', e:'amarillo', i:'verde oscuro', u:'verde claro'}}
+};
+function pinta(e, v){
+  const P = PIX[v], cons = e >= 7, map = cons ? {a:'m', e:'s', i:'l', o:'p', u:'t'} : {a:'a', e:'e', i:'i', o:'o', u:'u'}, tam = 46;
+  const tabla = '<table style="border-collapse:collapse">' + P.g.map(r => '<tr>' + r.split('').map(c => `<td style="width:${tam}px;height:${tam}px;border:1.5px solid #000;text-align:center;font:700 22px Arial">${c === '.' ? '' : map[c]}</td>`).join('') + '</tr>').join('') + '</table>';
+  const clave = '<div style="min-width:200px"><b>Clave de colores</b>' + Object.entries(P.k).map(([c, col]) => `<div class="row" style="margin:8px 0"><span style="font:700 26px Arial;width:32px">${map[c]}</span><span style="width:34px;height:34px;border:2px solid #000;border-radius:6px"></span><span style="font-size:16px">${esc(col)}</span></div>`).join('') + '</div>';
+  const h = `<div class="box">Pinta cada casilla con el color que le corresponde a su letra, según la clave. Las casillas vacías se dejan en blanco. ¡Descubre el dibujo escondido!</div><div style="display:flex;gap:22px;align-items:flex-start">${tabla}${clave}</div><div class="row" style="margin-top:14px"><b>Dibujé…</b><span class="line"></span></div>`;
+  return page('Pinta por letras', 'Descubro un dibujo escondido', h, `<p>El dibujo escondido es ${esc(P.n)}. Colores: ` + Object.entries(P.k).map(([c, col]) => `${map[c]} = ${esc(col)}`).join(', ') + '.</p>');
+}
+
+const FICHAS = {punteadas:[punteadas,[5,6,7]], une:[une,[5,6,7,8]], silabas:[silabas,[5,6,7,8,9]], sopa:[sopa,[6,7,8,9,10]], lectura:[lectura,[6,7,8,9,10]], oracion:[oracion,[6,7,8,9,10]], vocales:[vocales,[5,6,7]], rimas:[rimas,[5,6,7,8]], bingo:[bingo,[5,6,7,8]], memoria:[memoria,[5,6,7]], cuento:[cuento,[6,7,8,9,10]], crucigrama:[crucigrama,[7,8,9,10]], laberinto:[laberinto,[5,6,7,8]], pinta:[pinta,[5,6,7,8]]};
 (async () => {
   const solo = process.argv[2], b = await chromium.launch(), p = await b.newPage(); let n = 0;
   for (const [id, [fn, eds]] of Object.entries(FICHAS)){

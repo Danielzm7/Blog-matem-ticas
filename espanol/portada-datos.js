@@ -141,6 +141,9 @@ var MATERIALES = [
  {id:'bingo', n:'Bingo de palabras', g:'Palabras', d:'Dos tablas para jugar en familia: escucha, lee y tacha.', ap:'leer palabras con atención', tm:'15 min', ed:[5,6,7,8]},
  {id:'memoria', n:'Memoria de sílabas', g:'Letras y sonidos', d:'Tarjetas para recortar y encontrar parejas de sílabas.', ap:'reconocer y leer sílabas', tm:'12 min', ed:[5,6,7]},
  {id:'cuento', n:'Escribo mi cuento', g:'Lectura', d:'Dibuja y escribe un cuento con inicio, nudo y final.', ap:'escribir un texto con sentido', tm:'20 min', ed:[6,7,8,9,10]},
+ {id:'crucigrama', n:'Crucigrama', g:'Palabras', d:'Lee las pistas y completa el crucigrama.', ap:'leer pistas y escribir palabras', tm:'15 min', ed:[7,8,9,10]},
+ {id:'laberinto', n:'Laberinto de letras', g:'Letras y sonidos', d:'Sigue las letras en orden para salir del laberinto.', ap:'reconocer el orden del abecedario y las vocales', tm:'10 min', ed:[5,6,7,8]},
+ {id:'pinta', n:'Pinta por letras', g:'Letras y sonidos', d:'Pinta cada casilla según su letra y descubre un dibujo.', ap:'reconocer letras y seguir una clave', tm:'12 min', ed:[5,6,7,8]},
  {id:'vocales', n:'Vocales', g:'Letras y sonidos', d:'Completa palabras con la vocal que falta.', ap:'reconocer las vocales', tm:'8 min', ed:[5,6,7]}
 ];
 var GRUPOS_MAT = ['Letras y sonidos','Palabras','Lectura','Gramática','Ortografía'];

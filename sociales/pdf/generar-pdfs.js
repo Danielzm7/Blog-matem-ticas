@@ -3,6 +3,7 @@
 const {chromium} = require('playwright');
 const path = require('path');
 const OUT = __dirname;
+const C = require('../../tools/pdf-comun.js');
 
 /* ---------- utilidades ---------- */
 function rng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -37,8 +38,8 @@ h1{font-size:26px;margin:0 0 4px}
 `;
 function page(titulo, sub, cuerpo, resp){
   const foot = '<div class="ft"><span>Semillas de Conocimiento · Ciencias sociales</span><span>semillasdeconocimiento.com/sociales/</span></div>';
-  return `<html><head><meta charset="utf-8"><style>${CSS}</style></head><body>
-<div class="pg"><h1>${esc(titulo)}</h1><p class="sub">${esc(sub)}</p><div class="dat"><span>Nombre:</span><span style="flex:.5">Fecha:</span></div>${cuerpo}${foot}</div>
+  return `<html><head><meta charset="utf-8"><style>${CSS}${C.CSS_EXTRA}</style></head><body>
+<div class="pg"><div class="hd"><div><h1>${esc(titulo)}</h1><p class="sub">${esc(sub)}</p></div><div class="art">${C.ilustra(titulo)}</div></div><div class="dat"><span>Nombre:</span><span style="flex:.5">Fecha:</span></div>${cuerpo}${foot}</div>
 ${resp ? `<div class="pg ans"><h1>Para quien acompaña: respuestas</h1><p class="sub">${esc(titulo)}</p>${resp}${foot}</div>` : ''}</body></html>`;
 }
 
@@ -143,7 +144,28 @@ function derechos(e, v){
   return page('Derechos y deberes', 'Mis derechos y mis deberes', h, '<ol>' + l.map(x => `<li>${esc(x[0])} → ${x[1] === 'D' ? 'Derecho' : 'Deber'}</li>`).join('') + '</ol><p style="font-size:13px">Fuente: Convención sobre los Derechos del Niño y Código de la Infancia y la Adolescencia (Colombia).</p>');
 }
 
-const FICHAS = {sopa:[sopa,[6,7,8,9,10]], une:[une2,[5,6,7,8]], mapa:[mapa,[7,8,9,10]], tiempo:[tiempo,[8,9,10]], derechos:[derechos,[6,7,8,9]]};
+/* ---------- 6. bingo de oficios ---------- */
+const BO = [['La médica','estetoscopio'],['El cocinero','chef'],['El bombero','casco'],['El carpintero','martillo'],['La maestra','pizarra'],['El pescador','red'],['El panadero','pan'],['La conductora','volante'],['El agricultor','azadon'],['La jardinera','regadera'],['La peluquera','tijeras'],['El juez','balanza']];
+function bingoOf(e, v){
+  const pool = BO.slice(v === 1 ? 0 : 3).concat(BO.slice(0, v === 1 ? 0 : 3)).slice(0, 9 + (e <= 6 ? 0 : 3)), tabs = [0, 1].map(k => shuf(pool, rng(e * 43 + v * 7 + k * 5)).slice(0, 9)), mostrar = e <= 6;
+  const tab = t => '<table style="border-collapse:collapse;margin:6px auto">' + [0, 1, 2].map(y => '<tr>' + [0, 1, 2].map(x => { const c = t[y * 3 + x]; return `<td style="border:2.5px solid #000;width:128px;height:88px;text-align:center;vertical-align:middle;padding:4px"><div style="width:50px;height:50px;margin:0 auto">${C.DIB[c[1]]}</div>${mostrar ? '' : `<div style="font:700 15px Arial;margin-top:4px">${esc(c[0])}</div>`}</td>`; }).join('') + '</tr>').join('') + '</table>';
+  const h = '<div class="box">Juega con un adulto o con amigos. Quien dirige dice el nombre de un oficio y los jugadores tapan o tachan la herramienta que usa esa persona. ¡Gana quien llene su tabla!</div><p style="margin:4px 0"><b>Tabla A</b></p>' + tab(tabs[0]) + '<p style="margin:4px 0"><b>Tabla B</b></p>' + tab(tabs[1]);
+  return page('Bingo de oficios', e <= 6 ? 'Miro la herramienta y busco el oficio' : 'Leo, miro y tacho', h, '<p>Para quien dirige, estos son los oficios y su herramienta:</p><ul>' + pool.map(p => `<li>${esc(p[0])} → ${esc(p[1] === 'chef' ? 'gorro de cocinero' : p[1] === 'pizarra' ? 'tablero' : p[1] === 'azadon' ? 'azadón' : p[1])}</li>`).join('') + '</ul>');
+}
+
+/* ---------- 7. crucigrama de símbolos y lugares de Colombia ---------- */
+const CRUS = {
+  1:[['bandera','Tiene tres franjas: amarilla, azul y roja'],['escudo','Símbolo patrio con un cóndor y un gorro frigio'],['himno','Canción oficial del país'],['condor','Ave de los Andes que aparece en el escudo'],['orquidea','Flor nacional de Colombia'],['bogota','Capital de Colombia'],['palma','Árbol nacional: palma de cera del Quindío']],
+  2:[['andina','Región de las tres cordilleras'],['caribe','Región con costa al mar del norte'],['amazonia','Región de la gran selva'],['pacifica','Región con costa al océano Pacífico'],['llanos','Región de grandes planicies: la Orinoquía'],['insular','Región de islas como San Andrés'],['colombia','Nuestro país']]
+};
+function crucigramaS(e, v){
+  const n = e <= 8 ? 5 : e === 9 ? 6 : 7;
+  let r = null; for (let sd = 1; sd < 40; sd++){ const t = C.crucigrama(CRUS[v].slice(0, n).map(x => ({w: x[0], clue: x[1]})), sd * 9 + e); if (!r || (t.completo && (!r.completo || t.W * t.H < r.W * r.H))) r = t; }
+  const h = '<div class="box">Lee las pistas y escribe cada palabra en su lugar, una letra en cada casilla. Las palabras se escriben sin tilde.</div>' + r.tabla(false) + `<div class="two"><div><b>Horizontales →</b><ul style="list-style:none;padding:0">${r.pistas('h')}</ul></div><div><b>Verticales ↓</b><ul style="list-style:none;padding:0">${r.pistas('v')}</ul></div></div>`;
+  return page('Crucigrama de Colombia', v === 1 ? 'Símbolos patrios y capital' : 'Las regiones de Colombia', h, r.tabla(true) + '<p style="font-size:13px">Fuente: MinEducación (Estándares de Ciencias Sociales) e IGAC.</p>');
+}
+
+const FICHAS = {sopa:[sopa,[6,7,8,9,10]], une:[une2,[5,6,7,8]], mapa:[mapa,[7,8,9,10]], tiempo:[tiempo,[8,9,10]], derechos:[derechos,[6,7,8,9]], bingo:[bingoOf,[5,6,7,8]], crucigrama:[crucigramaS,[8,9,10]]};
 (async () => {
   const solo = process.argv[2], b = await chromium.launch(), p = await b.newPage(); let n = 0;
   for (const [id, [fn, eds]] of Object.entries(FICHAS)){

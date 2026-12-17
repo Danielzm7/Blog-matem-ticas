@@ -427,6 +427,8 @@ var IMPRIMIR = [
  {id:'derechos', n:'Derechos y deberes', d:'Decide si cada frase es un derecho o un deber.', ap:'distinguir mis derechos de mis deberes', tm:'10 min', ed:[6,7,8,9], juego:'quiz-derechos-ninos', art:['D','V'], c:'rose'},
  {id:'sopa', n:'Sopa de letras', d:'Encuentra las palabras escondidas en la cuadrícula.', ap:'reconocer palabras de la comunidad y de Colombia', tm:'12 min', ed:[6,7,8,9,10], juego:'sopa-sociales', art:['S','O','P','A'], c:'lilac'},
  {id:'mapa', n:'Mapa mudo de Colombia', d:'Escribe el nombre de las regiones o píntalas.', ap:'ubicar las regiones de Colombia', tm:'12 min', ed:[7,8,9,10], juego:'diagrama-regiones', art:['🗺️','🇨🇴'], c:'mint'},
+ {id:'bingo', n:'Bingo de oficios', d:'Dos tablas con herramientas para jugar en familia.', ap:'relacionar oficios con sus herramientas', tm:'15 min', ed:[5,6,7,8], juego:'pareja-oficios', art:['🔧','👩‍🍳'], c:'sun'},
+ {id:'crucigrama', n:'Crucigrama de Colombia', d:'Resuelve las pistas sobre símbolos patrios y regiones.', ap:'recordar símbolos y regiones de Colombia', tm:'15 min', ed:[8,9,10], juego:'quiz-simbolos-patrios', art:['🇨🇴','✏️'], c:'mint'},
  {id:'tiempo', n:'Línea del tiempo para armar', d:'Recorta los hechos y pégalos en orden en la línea.', ap:'ordenar hechos de la historia de Colombia', tm:'15 min', ed:[8,9,10], juego:'secuencia-independencia', art:['1','2','3'], c:'sky'}
 ];
 function imprimirCard(m, e){

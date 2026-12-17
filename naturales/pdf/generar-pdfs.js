@@ -3,6 +3,7 @@
 const {chromium} = require('playwright');
 const path = require('path');
 const OUT = __dirname;
+const C = require('../../tools/pdf-comun.js');
 
 /* ---------- utilidades ---------- */
 function rng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -37,8 +38,8 @@ h1{font-size:26px;margin:0 0 4px}
 `;
 function page(titulo, sub, cuerpo, resp){
   const foot = '<div class="ft"><span>Semillas de Conocimiento · Ciencias naturales</span><span>semillasdeconocimiento.com/naturales/</span></div>';
-  return `<html><head><meta charset="utf-8"><style>${CSS}</style></head><body>
-<div class="pg"><h1>${esc(titulo)}</h1><p class="sub">${esc(sub)}</p><div class="dat"><span>Nombre:</span><span style="flex:.5">Fecha:</span></div>${cuerpo}${foot}</div>
+  return `<html><head><meta charset="utf-8"><style>${CSS}${C.CSS_EXTRA}</style></head><body>
+<div class="pg"><div class="hd"><div><h1>${esc(titulo)}</h1><p class="sub">${esc(sub)}</p></div><div class="art">${C.ilustra(titulo)}</div></div><div class="dat"><span>Nombre:</span><span style="flex:.5">Fecha:</span></div>${cuerpo}${foot}</div>
 ${resp ? `<div class="pg ans"><h1>Para quien acompaña: respuestas</h1><p class="sub">${esc(titulo)}</p>${resp}${foot}</div>` : ''}</body></html>`;
 }
 
