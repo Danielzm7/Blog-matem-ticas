@@ -25,9 +25,9 @@
   }
   $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (b) abrirEditor(ETAPAS[+b.getAttribute('data-i')][3]); });
   function resumen(){
-    Promise.all([sb.from('contenido_pub').select('clave', {count: 'exact', head: true}), sb.from('contenido_bor').select('clave', {count: 'exact', head: true})]).then(function(r){
-      if (r[0].error || r[1].error) { var er = r[0].error || r[1].error; $('p-res').innerHTML = '<p class="msg">No se pudo leer la base de datos (' + (er.code || '') + ' ' + (er.message || '').replace(/</g, '') + '). Si acabas de ejecutar el SQL, espera un minuto y recarga con Ctrl+Shift+R.</p>'; return; }
-      $('p-res').innerHTML = '<div class="num"><b>' + (r[0].count || 0) + '</b><span>textos y precios editados y publicados</span></div><div class="num"><b>' + (r[1].count || 0) + '</b><span>borradores sin publicar</span></div>';
+    Promise.all([sb.from('contenido_pub').select('clave'), sb.from('contenido_bor').select('clave')]).then(function(r){
+      if (r[0].error || r[1].error) { var er = r[0].error || r[1].error; $('p-res').innerHTML = '<p class="msg">No se pudo leer la base de datos (' + (r[0].status || r[1].status || '') + ' ' + (er.code || '') + ' ' + (er.message || '').replace(/</g, '') + '). Si acabas de ejecutar el SQL, espera un minuto y recarga con Ctrl+Shift+R.</p>'; return; }
+      $('p-res').innerHTML = '<div class="num"><b>' + r[0].data.length + '</b><span>textos y precios editados y publicados</span></div><div class="num"><b>' + r[1].data.length + '</b><span>borradores sin publicar</span></div>';
     });
   }
 
