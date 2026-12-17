@@ -88,3 +88,7 @@ input[hidden]{display:none}
 .cod{font-size:20px;letter-spacing:.12em;color:var(--ink)}
 .link.peq:disabled{opacity:.35;cursor:default}
 .tcard{cursor:pointer}
+#v-progreso[hidden]{display:none}
+.tabla-w{overflow:auto;background:#fff;border:2.5px solid var(--ink);border-radius:16px}
+.tabla{border-collapse:collapse;width:100%;font-size:15px}.tabla th,.tabla td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.tabla th{background:#FFF1C9;position:sticky;top:0}.tabla td.c{text-align:center;color:#1E6B1A;font-weight:800}

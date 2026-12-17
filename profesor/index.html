@@ -112,6 +112,17 @@
     </div>
   </section>
 
+  <section id="v-progreso" hidden>
+    <header class="bar"><button class="btn peq" type="button" id="g-salir">← Panel</button><h2 class="e-tit">Seguimiento del progreso</h2>
+      <div class="bar-d"><button class="btn peq" type="button" id="g-act">Actualizar</button><button class="btn peq pub" type="button" id="g-csv" hidden>Descargar Excel (CSV)</button></div></header>
+    <div class="wrapp t-w">
+      <label class="e-filtro">Taller<select id="g-taller"></select></label>
+      <p class="msg" id="g-msg" role="alert" hidden></p>
+      <div class="resumen" id="g-resumen"></div>
+      <div id="g-tabla"></div>
+    </div>
+  </section>
+
   <section class="card" id="v-nodoc" hidden>
     <h1>Sin permiso</h1>
     <p class="sub">Esta cuenta no tiene permisos de docente. Se cerró la sesión.</p>
@@ -124,6 +135,7 @@
 <script src="/js/supabase-config.js"></script>
 <script src="/js/biblioteca.js"></script>
 <script src="/js/talleres.js"></script>
+<script src="/js/progreso.js"></script>
 <script src="/js/profesor.js"></script>
 </body>
 </html>
