@@ -137,7 +137,7 @@ var tone = function(seq){ try { var A = window.AudioContext || window.webkitAudi
 function renderHero(){
   var letters = [['🗺️','left:2%;top:6%;--r:-9deg','#DDF5EC'],['🇨🇴','right:3%;top:8%;--r:8deg','#DDF1FC'],['🏛️','left:0;top:50%;--r:-6deg','#ECE6FC'],['🎭','right:2%;top:48%;--r:10deg','#FFF1C9'],['🧭','left:30%;top:-2%;--r:-3deg','#fff'],['🌎','right:22%;bottom:3%;--r:6deg','#FCE3EC']];
   $('#hero-scene').innerHTML = '<svg viewBox="0 0 480 480" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true"><circle cx="240" cy="250" r="190" fill="#DDF1FC" stroke="' + INK + '" stroke-width="4"/><circle cx="240" cy="250" r="150" fill="#FFF1C9" opacity=".9"/><path d="M60 360Q140 320 240 350T420 340L420 420Q240 470 60 420Z" fill="#83D7BC" stroke="' + INK + '" stroke-width="4"/></svg>'
-    + '<div class="hm">' + mascotE('cheer', 240) + '</div><div class="hb">¡Hola! ¿Conocemos Colombia?</div>'
+    + '<div class="hm">' + (window.mascotaHero ? mascotaHero('sociales', 240) : mascotE('cheer', 240)) + '</div><div class="hb">¡Hola! Soy Oso. ¡Descubramos nuestro mundo!</div>'
     + letters.map(function(l, i){ return '<div class="hnum" style="' + l[1] + ';animation-delay:-' + i + 's"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="5" y="9" width="54" height="54" rx="12" fill="' + INK + '" opacity=".2"/><rect x="5" y="5" width="54" height="54" rx="12" fill="' + l[2] + '" stroke="' + INK + '" stroke-width="3.5"/><text x="32" y="43" text-anchor="middle" font-family="Bricolage Grotesque,Figtree,sans-serif" font-weight="800" font-size="30" fill="' + INK + '">' + l[0] + '</text></svg></div>'; }).join('');
   $('#q-cats').textContent = D.MUNDOS.length; $('#q-games').textContent = D.TARJETAS.length;
 }

@@ -1,0 +1,15 @@
+/* Mascotas de Español (Lora), Naturales (Ranita) y Sociales (Oso). Los colores se ajustan aquí. */
+:root{
+  --lora-cuerpo:#B79CFF; --lora-alas:#9B7FEA; --lora-crema:#FFF3D6; --lora-pico:#FF9F43;
+  --rana-cuerpo:#6FD36B; --rana-panza:#C8F2A8; --rana-amarillo:#FFD166; --rana-lupa:#E4F6FF;
+  --oso-pelaje:#B98A62; --oso-oscuro:#9A6F4B; --oso-crema:#FBEBD0; --oso-brujula:#FFD166; --oso-sombrero:#E4C98F;
+  --mascota-linea:#202D4A; --mascota-mejilla:#FF9DB0; --mascota-blanco:#fff;
+}
+.mm .ln{stroke:var(--mascota-linea);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+.mm .ln2{stroke:var(--mascota-linea);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.mm .sin{fill:none}
+.mm .sh{fill:var(--mascota-linea);opacity:.14;stroke:none}
+.mm .ojo{fill:var(--mascota-blanco)}.mm .pup{fill:var(--mascota-linea);stroke:none}.mm .brillo{fill:var(--mascota-blanco);stroke:none}.mm .mej{fill:var(--mascota-mejilla);stroke:none;opacity:.8}
+.mm .lo-c{fill:var(--lora-cuerpo)}.mm .lo-a{fill:var(--lora-alas)}.mm .lo-m{fill:var(--lora-crema)}.mm .lo-p{fill:var(--lora-pico)}
+.mm .ra-c{fill:var(--rana-cuerpo)}.mm .ra-p{fill:var(--rana-panza)}.mm .ra-y{fill:var(--rana-amarillo)}.mm .ra-l{fill:var(--rana-lupa)}
+.mm .os-p{fill:var(--oso-pelaje)}.mm .os-o{fill:var(--oso-oscuro)}.mm .os-c{fill:var(--oso-crema)}.mm .os-b{fill:var(--oso-brujula)}.mm .os-s{fill:var(--oso-sombrero)}
