@@ -1,0 +1,6 @@
+.grupo{margin:0 0 26px}.grupo h2{font:800 22px 'Bricolage Grotesque',Figtree,sans-serif;margin:0 0 10px}
+.mat{display:flex;align-items:center;gap:14px;background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:12px 16px;margin:0 0 10px;box-shadow:0 4px 0 rgba(32,45,74,.12)}
+.mat .ic{font-size:30px;flex:none}.mat .tx{min-width:0;flex:1}.mat b{display:block;overflow-wrap:anywhere}.mat small{color:var(--ink-2)}
+.mat button{flex:none;min-height:46px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--sun);color:var(--ink);font:800 15px Figtree,sans-serif;cursor:pointer}
+.mat button:focus-visible{outline:3px solid #1B5FA8;outline-offset:2px}
+@media(max-width:520px){.mat{flex-wrap:wrap}.mat button{width:100%}}

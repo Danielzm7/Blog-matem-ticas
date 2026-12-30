@@ -6,7 +6,9 @@
   var CUOTA = 1024 * 1024 * 1024;      // 1 GB (plan gratuito de Supabase)
   var MAX = 50 * 1024 * 1024;          // 50 MB por archivo
   function DIAS(){ return window.SC_DIAS || 30; }
-  var ESTADOS = [['borrador', 'Borrador'], ['publicado', 'Publicado'], ['privado', 'Privado'], ['oculto', 'Oculto']];
+  // «Dónde se ve»: una sola elección clara por archivo.
+  var DONDE = [['nadie', '🔒 Solo yo (nadie más lo ve)'], ['talleres', '🧩 Solo en mis talleres (con código)'], ['todos', '🌎 Todos: página de materiales y talleres']];
+  function dondeDe(a){ return a.estado === 'publicado' ? (a.publico ? 'todos' : 'talleres') : 'nadie'; }
   var TIPOS = {pdf: ['📕', 'PDF'], imagen: ['🖼️', 'Imagen'], video: ['🎬', 'Video'], documento: ['📝', 'Documento'], presentacion: ['📊', 'Presentación'], otro: ['📎', 'Archivo']};
   var sb, $ = function(id){ return document.getElementById(id); };
   var S = {archivos: [], carpetas: [], carpeta: 'todas', vista: 'archivos', tipo: '', q: '', urls: {}};
@@ -64,7 +66,7 @@
       var car = a.carpeta_id ? (S.carpetas.filter(function(c){ return c.id === a.carpeta_id; })[0] || {}).nombre : '';
       return '<article class="arch" data-id="' + a.id + '"><div class="mini">' + mini + '</div><div class="arch-i"><b title="' + esc(a.nombre) + '">' + esc(a.nombre) + '</b><small>' + t[1] + ' · ' + tam(a.tamano) + (car ? ' · ' + esc(car) : '') + '</small>' +
         (pap ? '<small>Se borra definitivamente el ' + new Date(new Date(a.eliminado_en).getTime() + DIAS() * 864e5).toLocaleDateString('es-CO') + '</small><div class="acc"><button type="button" class="link peq" data-a="restaurar">Restaurar</button><button type="button" class="link peq" data-a="borrar">Borrar para siempre</button></div>' :
-        '<label class="est">Estado <select data-a="estado" aria-label="Estado de ' + esc(a.nombre) + '">' + ESTADOS.map(function(e){ return '<option value="' + e[0] + '"' + (e[0] === a.estado ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
+        '<label class="est">¿Quién lo ve? <select data-a="donde" aria-label="¿Quién ve ' + esc(a.nombre) + '?">' + DONDE.map(function(e){ return '<option value="' + e[0] + '"' + (e[0] === dondeDe(a) ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
         '<div class="acc"><button type="button" class="link peq" data-a="abrir">Abrir</button><button type="button" class="link peq" data-a="renombrar">Renombrar</button><button type="button" class="link peq" data-a="mover">Mover</button><button type="button" class="link peq" data-a="eliminar">Eliminar</button></div>') +
         '</div></article>';
     }).join('') : '<p class="sub vacio">' + (pap ? 'La papelera está vacía.' : (S.archivos.some(function(a){ return !a.eliminado_en; }) ? 'No hay archivos con ese filtro.' : 'Aún no hay archivos. Sube el primero con «Subir archivos» o arrástralo aquí.')) + '</p>';
@@ -91,7 +93,7 @@
         var ruta = uid() + '-' + nombreSeguro(f.name);
         return sb.storage.from('biblioteca').upload(ruta, f, {contentType: f.type || 'application/octet-stream', upsert: false}).then(function(r){
           if (r.error) { mal.push(f.name + ' (' + r.error.message + ')'); return; }
-          var fila = {nombre: f.name, ruta: ruta, tipo: tipoDe(f), mime: f.type || null, tamano: f.size, carpeta_id: (S.carpeta !== 'todas' && S.carpeta !== 'sin' && S.vista === 'archivos') ? S.carpeta : null, estado: 'borrador'};
+          var fila = {nombre: f.name, ruta: ruta, tipo: tipoDe(f), mime: f.type || null, tamano: f.size, carpeta_id: (S.carpeta !== 'todas' && S.carpeta !== 'sin' && S.vista === 'archivos') ? S.carpeta : null, estado: 'borrador', publico: false};
           return sb.from('archivos').insert(fila).then(function(q){
             if (q.error) { mal.push(f.name + ' (' + q.error.message + ')'); sb.storage.from('biblioteca').remove([ruta]); return; }
             ok++; usado += f.size;
@@ -100,7 +102,7 @@
       });
     });
     return p.then(function(){ return cargar(); }).then(function(){
-      aviso(mal.length ? 'No se subió: ' + mal.join('; ') + (ok ? '. Se subieron ' + ok + '.' : '') : 'Se subieron ' + ok + ' archivo(s) como borrador.', !mal.length);
+      aviso(mal.length ? 'No se subió: ' + mal.join('; ') + (ok ? '. Se subieron ' + ok + '.' : '') : 'Se subieron ' + ok + ' archivo(s) como «Solo yo». Elige abajo quién puede verlos.', !mal.length);
     });
   }
   function act(id, campos, ok){ return sb.from('archivos').update(campos).eq('id', id).then(function(r){ if (r.error) { aviso('No se pudo guardar: ' + r.error.message); return; } var a = S.archivos.filter(function(x){ return x.id === id; })[0]; Object.keys(campos).forEach(function(k){ a[k] = campos[k]; }); if (ok) aviso(ok, true); dibujar(); }); }
@@ -134,8 +136,8 @@
       dibujar();
     });
     $('b-lista').addEventListener('change', function(e){
-      var s = e.target.closest('select[data-a=estado]'); if (!s) return; var id = s.closest('.arch').getAttribute('data-id');
-      act(id, {estado: s.value}, 'Estado guardado.');
+      var s = e.target.closest('select[data-a=donde]'); if (!s) return; var id = s.closest('.arch').getAttribute('data-id');
+      act(id, s.value === 'nadie' ? {estado: 'borrador', publico: false} : {estado: 'publicado', publico: s.value === 'todos'}, s.value === 'nadie' ? 'Ahora solo tú lo ves.' : s.value === 'talleres' ? 'Disponible solo dentro de tus talleres.' : 'Ahora todos pueden verlo en la página de materiales.');
     });
     $('b-lista').addEventListener('click', function(e){
       var b = e.target.closest('button[data-a]'); if (!b) return; var id = b.closest('.arch').getAttribute('data-id'), a = porId(id), x = b.getAttribute('data-a');
