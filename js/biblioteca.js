@@ -7,7 +7,7 @@
   var MAX = 50 * 1024 * 1024;          // 50 MB por archivo
   function DIAS(){ return window.SC_DIAS || 30; }
   // «Dónde se ve»: una sola elección clara por archivo.
-  var DONDE = [['nadie', '🔒 Solo yo (nadie más lo ve)'], ['talleres', '🧩 Solo en mis talleres (con código)'], ['todos', '🌎 Todos: página de materiales y talleres']];
+  var DONDE = [['nadie', '🔒 Solo yo'], ['talleres', '🧩 Solo en mis talleres'], ['todos', '🌎 Todos (página pública)']];
   function dondeDe(a){ return a.estado === 'publicado' ? (a.publico ? 'todos' : 'talleres') : 'nadie'; }
   var TIPOS = {pdf: ['📕', 'PDF'], imagen: ['🖼️', 'Imagen'], video: ['🎬', 'Video'], documento: ['📝', 'Documento'], presentacion: ['📊', 'Presentación'], otro: ['📎', 'Archivo']};
   var sb, $ = function(id){ return document.getElementById(id); };
