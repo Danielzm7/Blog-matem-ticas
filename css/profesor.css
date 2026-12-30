@@ -96,3 +96,7 @@ input[hidden]{display:none}
 .tabla input.nt{width:70px;min-height:38px;margin:0}.tabla input.cm{min-width:240px;min-height:38px;margin:0}.tabla select{min-height:38px;border:2px solid var(--ink);border-radius:10px;font:inherit;background:#fff}
 #v-versiones[hidden]{display:none}
 #v-extras[hidden]{display:none}.item.hecha{opacity:.55}
+.gbtn{background:#fff;color:var(--ink);gap:10px;margin:6px 0 4px}
+details.otro{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}details.otro summary{cursor:pointer;font-weight:700;color:#1B5FA8;min-height:44px;display:flex;align-items:center}
+#v-solicitud textarea{display:block;width:100%;margin-top:6px;border:2px solid var(--ink);border-radius:14px;padding:10px 14px;font:inherit}
+#v-admin[hidden]{display:none}

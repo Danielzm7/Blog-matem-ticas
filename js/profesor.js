@@ -5,7 +5,7 @@
   'use strict';
   var $ = function(id){ return document.getElementById(id); };
   var cfg = window.SEMILLAS_SUPABASE, sb;
-  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-biblio', 'v-talleres', 'v-progreso', 'v-grupos', 'v-versiones', 'v-extras', 'v-nodoc', 'v-carga'];
+  var VISTAS = ['v-login', 'v-nueva', 'v-panel', 'v-editor', 'v-biblio', 'v-talleres', 'v-progreso', 'v-grupos', 'v-versiones', 'v-extras', 'v-solicitud', 'v-admin', 'v-nodoc', 'v-carga'];
   function ver(id){ VISTAS.forEach(function(v){ $(v).hidden = v !== id; }); }
   function msg(el, t){ el.textContent = t || ''; el.hidden = !t; }
   // [icono, nombre, etapa, acción (si ya funciona)]
@@ -14,17 +14,17 @@
     ['👥', 'Estudiantes y grupos', 7, '@grupos'], ['📈', 'Seguimiento del progreso', 6, '@progreso'], ['📁', 'Biblioteca de archivos', 3, '@biblioteca'], ['🎬', 'Videos y clases', 3, '@video'],
     ['📣', 'Anuncios y planeador', 9, '@extras'], ['🕘', 'Borradores y versiones', 8, '@versiones'], ['📊', 'Informes y estadísticas', 7, '@grupos'], ['🗓️', 'Planeador de clases', 9, '@extras']
   ];
-  var user = null;
+  var user = null, ADMIN = false;
   function panel(u){
     user = u; $('p-mail').textContent = u.email || '';
-    $('p-grid').innerHTML = ETAPAS.map(function(e, i){
+    $('p-grid').innerHTML = (ADMIN ? '<button type="button" class="tile on" data-adm="1"><span class="ic" aria-hidden="true">🛡️</span><b>Autores y solicitudes</b><small>Aprobar accesos</small></button>' : '') + ETAPAS.map(function(e, i){
       if (e[3]) return '<button type="button" class="tile on" data-i="' + i + '"><span class="ic" aria-hidden="true">' + e[0] + '</span><b>' + e[1] + '</b><small>Abrir</small></button>';
       return '<div class="tile off" aria-disabled="true"><span class="ic" aria-hidden="true">' + e[0] + '</span><b>' + e[1] + '</b><small>Se activa en la etapa ' + e[2] + '</small></div>';
     }).join('');
     ver('v-panel'); resumen();
     sb.from('ajustes').select('valor').eq('clave', 'dias_papelera').then(function(r){ var n = r.data && r.data[0] ? parseInt(r.data[0].valor, 10) : 30; window.SC_DIAS = n > 0 ? n : 30; });
   }
-  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (!b) return; var a = ETAPAS[+b.getAttribute('data-i')][3]; if (a === '@extras') { ver('v-extras'); window.Extras.abrir(sb); } else if (a === '@versiones') { ver('v-versiones'); window.Versiones.abrir(sb, abrirEditor); } else if (a === '@grupos') { ver('v-grupos'); window.Grupos.abrir(sb); } else if (a === '@progreso') { ver('v-progreso'); window.Progreso.abrir(sb); } else if (a === '@talleres') { ver('v-talleres'); window.Talleres.abrir(sb); } else if (a.charAt(0) === '@') { ver('v-biblio'); window.Biblioteca.abrir(sb, a === '@video' ? 'video' : ''); } else abrirEditor(a); });
+  $('p-grid').addEventListener('click', function(e){ var b = e.target.closest('.tile.on'); if (!b) return; if (b.getAttribute('data-adm')) { ver('v-admin'); window.Admin.abrir(sb, user); return; } var a = ETAPAS[+b.getAttribute('data-i')][3]; if (a === '@extras') { ver('v-extras'); window.Extras.abrir(sb); } else if (a === '@versiones') { ver('v-versiones'); window.Versiones.abrir(sb, abrirEditor); } else if (a === '@grupos') { ver('v-grupos'); window.Grupos.abrir(sb); } else if (a === '@progreso') { ver('v-progreso'); window.Progreso.abrir(sb); } else if (a === '@talleres') { ver('v-talleres'); window.Talleres.abrir(sb); } else if (a.charAt(0) === '@') { ver('v-biblio'); window.Biblioteca.abrir(sb, a === '@video' ? 'video' : ''); } else abrirEditor(a); });
   $('t-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   $('g-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   $('s-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
@@ -149,11 +149,38 @@
       var u = r.data && r.data.user; if (!u) { if (fin()) ver('v-login'); return; }
       return sb.rpc('es_docente').then(function(q){
         if (!fin()) return;
-        if (q.error || q.data !== true) { return sb.auth.signOut().then(function(){ ver('v-nodoc'); }); }
-        panel(u);
+        if (q.error || q.data !== true) { return solicitud(u); }
+        return sb.rpc('es_admin').then(function(ad){ ADMIN = !(ad.error) && ad.data === true; panel(u); }, function(){ ADMIN = false; panel(u); });
       });
     }).catch(function(){ if (fin()) ver('v-login'); });
   }
+  /* Cuenta sin permiso: puede pedir acceso; un administrador lo aprueba. */
+  function solicitud(u){
+    $('s-mail').textContent = u.email || ''; msg($('s-msg'), ''); $('s-nombre').value = (u.user_metadata && (u.user_metadata.full_name || u.user_metadata.name)) || '';
+    ver('v-solicitud'); $('s-form').hidden = true; $('s-estado').hidden = true;
+    return sb.from('solicitudes_docente').select('estado,creado_en').eq('user_id', u.id).then(function(r){
+      if (r.error) { $('s-estado').hidden = false; $('s-estado').textContent = 'No se pudo consultar tu solicitud. Intenta de nuevo en un momento.'; return; }
+      var s = r.data && r.data[0];
+      if (!s) { $('s-form').hidden = false; return; }
+      $('s-estado').hidden = false;
+      $('s-estado').textContent = s.estado === 'pendiente' ? 'Tu solicitud está en revisión. Cuando un administrador la apruebe, vuelve a entrar con Google.' : s.estado === 'rechazada' ? 'Tu solicitud no fue aprobada. Si crees que es un error, contacta al administrador.' : 'Tu solicitud fue aprobada. Cierra sesión y vuelve a entrar.';
+    });
+  }
+  $('f-solicitud').addEventListener('submit', function(e){
+    e.preventDefault(); var n = $('s-nombre').value.trim(); if (!n) { msg($('s-msg'), 'Escribe tu nombre.'); return; }
+    sb.auth.getUser().then(function(r){
+      var u = r.data && r.data.user; if (!u) { ver('v-login'); return; }
+      return sb.from('solicitudes_docente').insert({user_id: u.id, email: u.email, nombre: n.slice(0, 80), mensaje: $('s-msj').value.trim().slice(0, 300)}).then(function(q){
+        if (q.error) { msg($('s-msg'), 'No se pudo enviar la solicitud. Intenta de nuevo.'); return; } solicitud(u);
+      });
+    });
+  });
+  $('s-salir2').addEventListener('click', function(){ sb.auth.signOut().then(function(){ ver('v-login'); }); });
+  $('b-google').addEventListener('click', function(){
+    msg($('g-err'), '');
+    sb.auth.signInWithOAuth({provider: 'google', options: {redirectTo: location.origin + '/profesor/', queryParams: {prompt: 'select_account'}}}).then(function(r){ if (r.error) msg($('g-err'), 'No se pudo iniciar con Google: ' + r.error.message); });
+  });
+  $('a-salir').addEventListener('click', function(){ ver('v-panel'); resumen(); });
   function iniciar(){
     if (!window.supabase || !cfg) { $('v-carga').textContent = 'No se pudo cargar el acceso. Revisa tu conexión.'; return; }
     sb = window.supabase.createClient(cfg.url, cfg.clave, {auth: {persistSession: true, autoRefreshToken: true, detectSessionInUrl: true}});
