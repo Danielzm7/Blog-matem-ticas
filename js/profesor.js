@@ -137,13 +137,22 @@
   $('t-vp').addEventListener('click', function(){ $('v-editor').className = 'ver-prev'; $('t-vp').setAttribute('aria-selected', 'true'); $('t-ed').setAttribute('aria-selected', 'false'); });
   /* Comprueba en el servidor que hay sesión y que es docente. */
   function comprobar(){
+    // Si el navegador tiene una sesión guardada rota o bloqueada por otra pestaña, la comprobación puede quedarse esperando:
+    // pasados 8 segundos se limpia la sesión local y se muestra el acceso.
+    var listo = false, temporizador = setTimeout(function(){
+      if (listo) return; listo = true;
+      try { Object.keys(localStorage).forEach(function(k){ if (/^sb-.*-auth-token/.test(k)) localStorage.removeItem(k); }); } catch (_) {}
+      ver('v-login'); msg($('l-msg'), 'La sesión anterior no respondió. Vuelve a entrar con tu correo y contraseña.');
+    }, 8000);
+    function fin(v){ if (listo) return false; listo = true; clearTimeout(temporizador); return true; }
     return sb.auth.getUser().then(function(r){
-      var u = r.data && r.data.user; if (!u) { ver('v-login'); return; }
+      var u = r.data && r.data.user; if (!u) { if (fin()) ver('v-login'); return; }
       return sb.rpc('es_docente').then(function(q){
+        if (!fin()) return;
         if (q.error || q.data !== true) { return sb.auth.signOut().then(function(){ ver('v-nodoc'); }); }
         panel(u);
       });
-    }).catch(function(){ ver('v-login'); });
+    }).catch(function(){ if (fin()) ver('v-login'); });
   }
   function iniciar(){
     if (!window.supabase || !cfg) { $('v-carga').textContent = 'No se pudo cargar el acceso. Revisa tu conexión.'; return; }
