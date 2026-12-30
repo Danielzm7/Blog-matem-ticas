@@ -546,6 +546,17 @@ footer .brand .logo{width:64px;height:64px}
 @media(min-width:1000px){.acard:nth-child(4),.acard:nth-child(5){background-size:170px 170px,auto,auto}}
 .acard:hover{background-position:right -22px bottom -32px,0 0,0 0}
 @media(prefers-reduced-motion:reduce){.acard,.acard .ic svg{transition:none}}
+
+/* Guías de trabajo (archivos públicos de la carpeta GUIAS DE TRABAJO en la biblioteca) */
+.gt{background:var(--sun);border:2px solid var(--ink);border-radius:44px;padding:48px 24px;box-shadow:0 10px 0 rgba(32,45,74,.12);position:relative;overflow:hidden}
+@media(min-width:900px){.gt{padding:60px 56px}}
+.gt-g{display:grid;gap:18px;margin-top:36px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.gt-c{display:flex;flex-direction:column;gap:14px;background:#fff;border:2px solid var(--ink);border-radius:24px;padding:20px;box-shadow:0 5px 0 rgba(32,45,74,.14)}
+.gt-c .gt-i{width:52px;height:52px;flex:none}
+.gt-c b{font:800 19px/1.25 var(--display,'Bricolage Grotesque'),sans-serif;overflow-wrap:anywhere}
+.gt-c small{display:block;margin-top:4px;font:500 12px/1 var(--mono);letter-spacing:.08em;color:var(--ink-2)}
+.gt-c .btn{margin-top:auto;background:var(--sun-d);width:100%}
+.gt-m{margin:0;color:var(--ink-2);font-weight:600}
 </style>
 </head>
 <body>
@@ -586,7 +597,7 @@ footer .brand .logo{width:64px;height:64px}
   </div>
 </header>
 <div class="drawer" id="drawer">
-  <a href="/mis-clases/">Mis clases</a><a href="#servicios">Servicios y planes</a><a href="#contacto">Contacto</a><a href="/materiales/">Materiales</a><a href="/taller/">Mi taller</a>
+  <a href="/mis-clases/">Mis clases</a><a href="#servicios">Servicios y planes</a><a href="#contacto">Contacto</a><a href="#guias">Guías de trabajo</a><a href="/materiales/">Materiales</a><a href="/taller/">Mi taller</a>
 </div>
 
 <main>
@@ -698,6 +709,20 @@ footer .brand .logo{width:64px;height:64px}
   </div>
 </section>
 
+<!-- ============ E2 · GUÍAS DE TRABAJO ============ -->
+<section id="guias" class="sec">
+  <div class="wrap">
+    <div class="gt">
+      <div class="reveal" style="max-width:760px;position:relative">
+        <span class="eyebrow" style="--c:var(--sun-d)"><i></i>Guías de trabajo</span>
+        <h2 class="h2" data-ed="guias-titulo" data-ed-g="Guías de trabajo" data-ed-l="Título de guías de trabajo">Guías de trabajo</h2>
+        <p class="lead" style="margin-top:14px;color:#3A486A" data-ed="guias-texto" data-ed-g="Guías de trabajo" data-ed-l="Descripción de guías de trabajo">Las siguientes plantillas son guías de trabajo acordes a las necesidades de los estudiantes, teniendo en cuenta su edad, el grado y el enfoque académico de la clase. Dichas guías corresponden a los contenidos que el estudiante debe mejorar.</p>
+      </div>
+      <div class="gt-g" id="gt-g" aria-live="polite"><p class="gt-m">Cargando guías…</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ F · SERVICIOS Y PLANES ============ -->
 <section id="servicios" class="sec band bw"><div class="decos" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#p-brush"/></svg><svg viewBox="0 0 64 64"><use href="#p-palette"/></svg><svg viewBox="0 0 64 64"><use href="#p-book"/></svg></div>
   <div class="wrap">
@@ -756,7 +781,7 @@ footer .brand .logo{width:64px;height:64px}
 <footer class="foot">
   <div class="wrap">
     <a class="brand" href="#inicio"><span class="logo" aria-hidden="true"><img src="img/icono-blog.png" width="46" height="46" alt="" decoding="async"></span><span data-nombre-corto>Semillas de Conocimiento</span></a>
-    <nav aria-label="Pie"><a href="#sobre-mi">Sobre mí</a><a href="#areas">Áreas</a><a href="#trabajo">Mi trabajo</a><a href="#talleres">Talleres</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
+    <nav aria-label="Pie"><a href="#sobre-mi">Sobre mí</a><a href="#areas">Áreas</a><a href="#trabajo">Mi trabajo</a><a href="#talleres">Talleres</a><a href="#guias">Guías de trabajo</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav>
     <span class="mono" style="font-size:12px;color:var(--ink-2)">© <span id="yr">2026</span> <span data-nombre>Sharon Sánchez</span> · Docente</span>
     <span class="mono" style="font-size:12px;color:var(--ink-2)"><a href="/politica-de-privacidad/">Política de privacidad</a> · <a href="/contacto/">Contacto</a> · <a href="/sobre-nosotros/">Sobre nosotros</a> · <a href="/materiales/">Materiales</a> · <a href="/taller/">Mi taller</a> · <a href="/profesor/" rel="nofollow">Acceso docente</a></span>
   </div>
@@ -1057,5 +1082,6 @@ render(); formHref();
 </script>
 <script src="/js/supabase-config.js" defer></script>
 <script src="/js/contenido.js" defer></script>
+<script src="/js/guias.js" defer></script>
 </body>
 </html>
